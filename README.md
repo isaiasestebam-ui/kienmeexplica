@@ -17,7 +17,7 @@ Web del canal **¿Kien me explica?**: 20 temas, cada uno con un Reel corto (vert
    videos/*.mp4        ← copias comprimidas para la web
    ```
 3. En el repositorio: **Settings → Pages → Build and deployment → Deploy from a branch**, rama `main`, carpeta `/ (root)`.
-4. En uno o dos minutos la web queda en `https://TU-USUARIO.github.io/kienmeexplica/`.
+4. En uno o dos minutos la web queda en `https://isaiasestebam-ui.github.io/kienmeexplica/`.
 
 No subas la carpeta `video/salida/`: son los videos en calidad completa (para YouTube y Reels). GitHub Pages admite como máximo 1 GB por sitio; las copias de `videos/` ocupan mucho menos.
 
