@@ -1,0 +1,1510 @@
+window.TEMAS = [
+{
+"id": "microondas",
+"n": 1,
+"titulo": "El microondas",
+"cat": "Casa",
+"gancho": "¿Sabías que tu microondas no calienta la comida? ¡La hace bailar!",
+"corto": [
+"¿Sabías que tu microondas no calienta la comida?",
+"¡La hace bailar!",
+"Mira. Aquí adentro hay una pieza llamada magnetrón.",
+"Dispara ondas invisibles… que rebotan por toda la caja.",
+"Cuando chocan con el agua de tu comida, la sacuden. ¡Casi dos mil quinientos millones de veces por segundo!",
+"Tanto sacudón la calienta. Por eso la sopa quema… y el plato casi no.",
+"¿Y esos huequitos de la puerta? Son más chicos que las ondas. Tú ves la comida, pero las ondas no pueden salir.",
+"Dale like, suscríbete y comenta: ¿qué aparato abro mañana?"
+],
+"largo": [
+"¿Cómo calienta tu comida en dos minutos… sin fuego y sin nada al rojo vivo?",
+"Hoy abrimos el microondas por dentro.",
+"Mira el plano. Son cuatro partes: la fuente de alto voltaje, el magnetrón, la guía de ondas y la cavidad, la caja de metal donde pones tu plato.",
+"Todo empieza aquí, en el magnetrón. Le entran unos cuatro mil voltios… y fabrica microondas.",
+"Son ondas como la luz o la radio. Solo que tus ojos no las ven.",
+"La guía de ondas las lleva a la caja. Y ahí rebotan en el metal, una y otra vez, como en un cuarto de espejos.",
+"Ahora viene lo bueno. Cada molécula de agua tiene un lado positivo y otro negativo. Es como un imán chiquito.",
+"Las microondas cambian de dirección casi dos mil quinientos millones de veces por segundo. ¡Y el agua intenta seguirlas, girando de un lado a otro!",
+"Al girar, se frota con las moléculas de al lado. Y ese roce es calor.",
+"Por eso lo que tiene agua se calienta rápido… y un plato seco casi no.",
+"Pero las ondas que rebotan se suman en unos puntos y se cancelan en otros. Quedan zonas calientes y zonas frías. ¿La solución? El plato gira.",
+"¿Y la puerta? Tiene una lámina de metal con huequitos de unos dos milímetros.",
+"Las microondas miden unos doce centímetros. No caben, rebotan. La luz, que es muchísimo más pequeña, sí pasa. Por eso puedes mirar sin peligro.",
+"Y un dato loco: el microondas se descubrió por accidente. En mil novecientos cuarenta y cinco, el ingeniero Percy Spencer probaba un magnetrón de radar… ¡y se le derritió el chocolate del bolsillo!",
+"En resumen: el magnetrón crea las ondas, las ondas sacuden el agua, y ese roce calienta tu comida.",
+"Si te sirvió, dale like, suscríbete y comenta qué aparato abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo calienta tu comida en dos minutos… sin fuego y sin nada al rojo vivo? Hoy abrimos el microondas por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Son cuatro partes: la fuente de alto voltaje, el magnetrón, la guía de ondas y la cavidad, la caja de metal donde pones tu plato."
+},
+{
+"cue": "magnetron",
+"nombre": "Magnetrón",
+"texto": "Todo empieza aquí, en el magnetrón. Le entran unos cuatro mil voltios… y fabrica microondas. Son ondas como la luz o la radio. Solo que tus ojos no las ven."
+},
+{
+"cue": "ondas",
+"nombre": "Ondas",
+"texto": "La guía de ondas las lleva a la caja. Y ahí rebotan en el metal, una y otra vez, como en un cuarto de espejos."
+},
+{
+"cue": "moleculas",
+"nombre": "Moléculas",
+"texto": "Ahora viene lo bueno. Cada molécula de agua tiene un lado positivo y otro negativo. Es como un imán chiquito. Las microondas cambian de dirección casi dos mil quinientos millones de veces por segundo. ¡Y el agua intenta seguirlas, girando de un lado a otro!"
+},
+{
+"cue": "calor",
+"nombre": "Calor",
+"texto": "Al girar, se frota con las moléculas de al lado. Y ese roce es calor. Por eso lo que tiene agua se calienta rápido… y un plato seco casi no."
+},
+{
+"cue": "plato",
+"nombre": "Plato",
+"texto": "Pero las ondas que rebotan se suman en unos puntos y se cancelan en otros. Quedan zonas calientes y zonas frías. ¿La solución? El plato gira."
+},
+{
+"cue": "rejilla",
+"nombre": "Rejilla",
+"texto": "¿Y la puerta? Tiene una lámina de metal con huequitos de unos dos milímetros. Las microondas miden unos doce centímetros. No caben, rebotan. La luz, que es muchísimo más pequeña, sí pasa. Por eso puedes mirar sin peligro."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Y un dato loco: el microondas se descubrió por accidente. En mil novecientos cuarenta y cinco, el ingeniero Percy Spencer probaba un magnetrón de radar… ¡y se le derritió el chocolate del bolsillo!"
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el magnetrón crea las ondas, las ondas sacuden el agua, y ese roce calienta tu comida."
+}
+]
+},
+{
+"id": "refrigeradora",
+"n": 2,
+"titulo": "La refrigeradora",
+"cat": "Casa",
+"gancho": "¿Y si te digo que tu refri no fabrica frío? ¡Lo que hace es robar calor!",
+"corto": [
+"¿Y si te digo que tu refri no fabrica frío?",
+"¡Lo que hace es robar calor!",
+"Mira estos tubos. Por dentro corre un líquido que hierve a veinte grados bajo cero. Al hervir, se traga el calor de tu comida.",
+"Abajo, este motor lo aprieta. ¡Y el gas se pone caliente!",
+"Atrás, la parrilla negra bota ese calor… directo a tu cocina.",
+"Por eso, si dejas la puerta abierta, tu cocina no se enfría. ¡Se calienta!",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo enfría tu refrigeradora, si no tiene hielo ni nada frío adentro?",
+"¡La respuesta te va a sorprender: no fabrica frío, mueve calor!",
+"Miremos el plano. Es un circuito cerrado con cuatro partes: el evaporador, el compresor, el condensador y una válvula de expansión. Por dentro circula un líquido llamado refrigerante.",
+"Empecemos adentro. En el evaporador, el refrigerante está a muy baja presión y hierve a menos de veinte grados bajo cero.",
+"Al hervir, absorbe calor de los alimentos y del aire. Es lo mismo que sientes cuando el alcohol se evapora en tu mano y la enfría.",
+"Ese gas pasa al compresor, el motor que escuchas zumbar. Lo aprieta, y al apretarlo su temperatura sube mucho.",
+"El gas caliente llega al condensador, la parrilla de atrás. Allí entrega su calor al aire de la cocina y se vuelve líquido otra vez.",
+"Por último, la válvula de expansión deja pasar el líquido poco a poco. La presión cae de golpe, el refrigerante se enfría, y el ciclo vuelve a empezar.",
+"Un termostato vigila la temperatura. Cuando adentro ya hace suficiente frío, apaga el compresor. Por eso tu refri suena a ratos.",
+"Un dato: si dejas la puerta abierta, tu cocina se calienta, porque el motor trabaja más y todo ese calor sale por atrás.",
+"En resumen: el refrigerante absorbe calor adentro, el compresor lo concentra, y la parrilla lo bota afuera.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo enfría tu refrigeradora, si no tiene hielo ni nada frío adentro? ¡La respuesta te va a sorprender: no fabrica frío, mueve calor!"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Es un circuito cerrado con cuatro partes: el evaporador, el compresor, el condensador y una válvula de expansión. Por dentro circula un líquido llamado refrigerante."
+},
+{
+"cue": "evaporador",
+"nombre": "Evaporador",
+"texto": "Empecemos adentro. En el evaporador, el refrigerante está a muy baja presión y hierve a menos de veinte grados bajo cero. Al hervir, absorbe calor de los alimentos y del aire. Es lo mismo que sientes cuando el alcohol se evapora en tu mano y la enfría."
+},
+{
+"cue": "compresor",
+"nombre": "Compresor",
+"texto": "Ese gas pasa al compresor, el motor que escuchas zumbar. Lo aprieta, y al apretarlo su temperatura sube mucho."
+},
+{
+"cue": "condensador",
+"nombre": "Condensador",
+"texto": "El gas caliente llega al condensador, la parrilla de atrás. Allí entrega su calor al aire de la cocina y se vuelve líquido otra vez."
+},
+{
+"cue": "valvula",
+"nombre": "Válvula",
+"texto": "Por último, la válvula de expansión deja pasar el líquido poco a poco. La presión cae de golpe, el refrigerante se enfría, y el ciclo vuelve a empezar."
+},
+{
+"cue": "termostato",
+"nombre": "Termostato",
+"texto": "Un termostato vigila la temperatura. Cuando adentro ya hace suficiente frío, apaga el compresor. Por eso tu refri suena a ratos."
+},
+{
+"cue": "puerta",
+"nombre": "Puerta",
+"texto": "Un dato: si dejas la puerta abierta, tu cocina se calienta, porque el motor trabaja más y todo ese calor sale por atrás."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el refrigerante absorbe calor adentro, el compresor lo concentra, y la parrilla lo bota afuera."
+}
+]
+},
+{
+"id": "pantalla_tactil",
+"n": 3,
+"titulo": "La pantalla táctil",
+"cat": "Tecnología",
+"gancho": "¿Por qué tu celular te ignora cuando usas guantes?",
+"corto": [
+"¿Por qué tu celular te ignora cuando usas guantes?",
+"Porque tu pantalla no siente presión. ¡Siente electricidad! Debajo del vidrio hay una malla invisible con carga.",
+"Tu dedo conduce. Cuando tocas, le roba un poquito de carga justo ahí… y el celular sabe dónde fue.",
+"La tela del guante no conduce. Tu uña tampoco.",
+"¿Pero una salchicha? ¡Sí funciona! Haz la prueba.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo sabe tu celular exactamente dónde lo tocas, si no aprietas ningún botón?",
+"Miremos el plano. Debajo del vidrio hay una capa con dos rejillas de líneas transparentes: unas en horizontal y otras en vertical. Más abajo está la pantalla que muestra la imagen.",
+"Esas líneas están hechas de un material que conduce electricidad y deja pasar la luz. Donde se cruzan, guardan una pequeña carga eléctrica. Es como un mapa de miles de puntos.",
+"Tu cuerpo también conduce electricidad. Cuando acercas el dedo, roba un poco de esa carga en los cruces más cercanos.",
+"Un chip revisa todos los cruces más de cien veces por segundo. Donde la carga bajó, está tu dedo. Así detecta varios dedos a la vez, y por eso puedes hacer zoom.",
+"Ahora entiendes lo del guante: la tela no conduce, así que la pantalla no nota nada. La uña tampoco.",
+"Pero cualquier cosa húmeda y conductora funciona. Una salchicha, por ejemplo, desbloquea el celular. Por eso existen guantes con las puntas de hilo conductor.",
+"En resumen: una malla invisible guarda carga, tu dedo la cambia, y un chip calcula el punto exacto.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo sabe tu celular exactamente dónde lo tocas, si no aprietas ningún botón?"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Debajo del vidrio hay una capa con dos rejillas de líneas transparentes: unas en horizontal y otras en vertical. Más abajo está la pantalla que muestra la imagen."
+},
+{
+"cue": "malla",
+"nombre": "Malla",
+"texto": "Esas líneas están hechas de un material que conduce electricidad y deja pasar la luz. Donde se cruzan, guardan una pequeña carga eléctrica. Es como un mapa de miles de puntos."
+},
+{
+"cue": "toque",
+"nombre": "Toque",
+"texto": "Tu cuerpo también conduce electricidad. Cuando acercas el dedo, roba un poco de esa carga en los cruces más cercanos."
+},
+{
+"cue": "escaneo",
+"nombre": "Escaneo",
+"texto": "Un chip revisa todos los cruces más de cien veces por segundo. Donde la carga bajó, está tu dedo. Así detecta varios dedos a la vez, y por eso puedes hacer zoom."
+},
+{
+"cue": "guante",
+"nombre": "Guante",
+"texto": "Ahora entiendes lo del guante: la tela no conduce, así que la pantalla no nota nada. La uña tampoco."
+},
+{
+"cue": "salchicha",
+"nombre": "Salchicha",
+"texto": "Pero cualquier cosa húmeda y conductora funciona. Una salchicha, por ejemplo, desbloquea el celular. Por eso existen guantes con las puntas de hilo conductor."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: una malla invisible guarda carga, tu dedo la cambia, y un chip calcula el punto exacto."
+}
+]
+},
+{
+"id": "gps",
+"n": 4,
+"titulo": "El GPS",
+"cat": "Tecnología",
+"gancho": "¿Sabías que tu celular nunca le dice al satélite dónde estás? ¡Solo escucha!",
+"corto": [
+"¿Sabías que tu celular nunca le dice al satélite dónde estás?",
+"¡Solo escucha!",
+"Allá arriba, a veinte mil kilómetros, los satélites gritan sin parar: soy yo, y esta es la hora exacta.",
+"Tu celular mide cuánto tardó cada mensaje. Con cuatro satélites… ya sabe dónde estás.",
+"Pero hay un problema: allá arriba el tiempo corre más rápido. ¡Treinta y ocho millonésimas de segundo cada día!",
+"Sin corregirlo con la relatividad de Einstein, tu mapa fallaría diez kilómetros al día.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo encuentra tu ubicación el mapa en segundos, si tu celular no envía nada al espacio?",
+"¡Solo escucha!",
+"Miremos el esquema. Hay tres partes: los satélites en órbita, estaciones en tierra que los controlan, y el receptor de tu celular.",
+"Unos treinta satélites giran a unos veinte mil kilómetros de altura. Cada uno lleva relojes atómicos muy precisos.",
+"Cada satélite transmite todo el tiempo su posición y la hora exacta. La señal viaja a la velocidad de la luz y tarda unas siete centésimas de segundo en llegar.",
+"Tu celular compara la hora de envío con la hora de llegada. Ese retraso le dice a qué distancia está cada satélite. Con una sola distancia, podrías estar en cualquier punto de una esfera gigante.",
+"Con tres satélites, las esferas se cruzan en un solo punto. El cuarto satélite corrige el reloj del celular, que es mucho menos preciso. Así obtiene latitud, longitud y altura.",
+"Hay un detalle fascinante. Por la velocidad del satélite y por estar lejos de la gravedad de la Tierra, sus relojes se adelantan treinta y ocho millonésimas de segundo al día.",
+"Parece nada, pero la luz recorre once kilómetros en ese tiempo. Por eso los satélites aplican las correcciones de la relatividad de Einstein. Sin ellas, el GPS no serviría.",
+"En resumen: los satélites emiten la hora, tu celular mide los retrasos, y con cuatro distancias calcula tu posición.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo encuentra tu ubicación el mapa en segundos, si tu celular no envía nada al espacio? ¡Solo escucha!"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el esquema. Hay tres partes: los satélites en órbita, estaciones en tierra que los controlan, y el receptor de tu celular."
+},
+{
+"cue": "satelites",
+"nombre": "Satélites",
+"texto": "Unos treinta satélites giran a unos veinte mil kilómetros de altura. Cada uno lleva relojes atómicos muy precisos."
+},
+{
+"cue": "senales",
+"nombre": "Señales",
+"texto": "Cada satélite transmite todo el tiempo su posición y la hora exacta. La señal viaja a la velocidad de la luz y tarda unas siete centésimas de segundo en llegar."
+},
+{
+"cue": "esferas",
+"nombre": "Esferas",
+"texto": "Tu celular compara la hora de envío con la hora de llegada. Ese retraso le dice a qué distancia está cada satélite. Con una sola distancia, podrías estar en cualquier punto de una esfera gigante."
+},
+{
+"cue": "cruce",
+"nombre": "Cruce",
+"texto": "Con tres satélites, las esferas se cruzan en un solo punto. El cuarto satélite corrige el reloj del celular, que es mucho menos preciso. Así obtiene latitud, longitud y altura."
+},
+{
+"cue": "relojes",
+"nombre": "Relojes",
+"texto": "Hay un detalle fascinante. Por la velocidad del satélite y por estar lejos de la gravedad de la Tierra, sus relojes se adelantan treinta y ocho millonésimas de segundo al día."
+},
+{
+"cue": "einstein",
+"nombre": "Einstein",
+"texto": "Parece nada, pero la luz recorre once kilómetros en ese tiempo. Por eso los satélites aplican las correcciones de la relatividad de Einstein. Sin ellas, el GPS no serviría."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: los satélites emiten la hora, tu celular mide los retrasos, y con cuatro distancias calcula tu posición."
+}
+]
+},
+{
+"id": "codigo_qr",
+"n": 5,
+"titulo": "El código QR",
+"cat": "Tecnología",
+"gancho": "¿Sabías que puedes romper un pedazo de un código QR… y sigue funcionando?",
+"corto": [
+"¿Sabías que puedes romper un pedazo de un código QR… y sigue funcionando?",
+"Mira estos tres cuadrados. Le dicen a tu cámara dónde está el código y cómo está girado.",
+"Todo lo demás son unos y ceros. Negro es uno, blanco es cero.",
+"Y aquí está el truco: guarda la información repetida. ¡Puede perder hasta el treinta por ciento y se lee igual!",
+"Lo inventaron en Japón en mil novecientos noventa y cuatro… para fábricas de autos.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo entiende tu cámara un montón de cuadritos negros y blancos?",
+"¡Vamos a descifrarlo!",
+"Miremos el plano. Un código QR tiene zonas fijas: tres patrones de posición en las esquinas, líneas de sincronía, información del formato, y el área de datos.",
+"Los tres cuadrados grandes son lo primero que busca la cámara. Le dicen dónde empieza el código, su tamaño y su giro. Por eso funciona inclinado o de cabeza.",
+"Entre ellos hay líneas de cuadritos alternados, negro, blanco, negro. Sirven de regla para medir la cuadrícula.",
+"Cada cuadrito es un bit: negro vale uno y blanco vale cero. Leídos en un orden fijo, en zigzag, forman letras y números, como la dirección de una página web.",
+"Lo más ingenioso es la corrección de errores. Parte del código guarda información de respaldo calculada con matemáticas. En el nivel más alto, se puede perder cerca del treinta por ciento y aún se lee.",
+"Por eso las marcas pueden tapar el centro con su logo: el respaldo reconstruye lo que falta.",
+"Lo inventó en mil novecientos noventa y cuatro la empresa japonesa Denso Wave, para seguir piezas en fábricas de autos. Su nombre viene de Quick Response, respuesta rápida.",
+"En resumen: las esquinas ubican el código, los cuadritos son unos y ceros, y el respaldo lo protege de daños.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo entiende tu cámara un montón de cuadritos negros y blancos? ¡Vamos a descifrarlo!"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Un código QR tiene zonas fijas: tres patrones de posición en las esquinas, líneas de sincronía, información del formato, y el área de datos."
+},
+{
+"cue": "esquinas",
+"nombre": "Esquinas",
+"texto": "Los tres cuadrados grandes son lo primero que busca la cámara. Le dicen dónde empieza el código, su tamaño y su giro. Por eso funciona inclinado o de cabeza."
+},
+{
+"cue": "sincronia",
+"nombre": "Sincronía",
+"texto": "Entre ellos hay líneas de cuadritos alternados, negro, blanco, negro. Sirven de regla para medir la cuadrícula."
+},
+{
+"cue": "datos",
+"nombre": "Datos",
+"texto": "Cada cuadrito es un bit: negro vale uno y blanco vale cero. Leídos en un orden fijo, en zigzag, forman letras y números, como la dirección de una página web."
+},
+{
+"cue": "dano",
+"nombre": "Daño",
+"texto": "Lo más ingenioso es la corrección de errores. Parte del código guarda información de respaldo calculada con matemáticas. En el nivel más alto, se puede perder cerca del treinta por ciento y aún se lee."
+},
+{
+"cue": "logo",
+"nombre": "Logo",
+"texto": "Por eso las marcas pueden tapar el centro con su logo: el respaldo reconstruye lo que falta."
+},
+{
+"cue": "historia",
+"nombre": "Historia",
+"texto": "Lo inventó en mil novecientos noventa y cuatro la empresa japonesa Denso Wave, para seguir piezas en fábricas de autos. Su nombre viene de Quick Response, respuesta rápida."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: las esquinas ubican el código, los cuadritos son unos y ceros, y el respaldo lo protege de daños."
+}
+]
+},
+{
+"id": "audifonos",
+"n": 6,
+"titulo": "Audífonos con cancelación de ruido",
+"cat": "Tecnología",
+"gancho": "¿Cómo borran el ruido estos audífonos? ¡Con más ruido!",
+"corto": [
+"¿Cómo borran el ruido estos audífonos?",
+"¡Con más ruido!",
+"Por fuera tienen un micrófono que escucha todo lo que pasa a tu alrededor.",
+"Un chip crea al instante la onda contraria: si el ruido sube, ella baja.",
+"Se juntan… ¡y se cancelan! Silencio.",
+"Eso sí: con un motor funciona perfecto. Con un grito repentino, no tanto.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo logran unos audífonos dejarte en silencio en medio de un bus lleno de ruido?",
+"¡No es magia, es física de ondas!",
+"Miremos el plano. Cada auricular tiene un micrófono externo, un micrófono interno, un chip de procesamiento y el parlante.",
+"El sonido es una onda de presión: el aire se aprieta y se afloja muy rápido. Un ruido es solo una onda con subidas y bajadas.",
+"El micrófono externo capta esa onda antes de que llegue a tu oído.",
+"El chip la analiza y crea su imagen en espejo: donde el ruido sube, la nueva onda baja, y donde baja, sube. Se llama onda en contrafase.",
+"El parlante emite esa antionda junto con tu música. Cuando las dos ondas se encuentran, se suman y se anulan. El aire casi no se mueve, y escuchas silencio.",
+"El micrófono interno revisa lo que queda y corrige el error miles de veces por segundo.",
+"Funciona mejor con ruidos graves y constantes, como un motor de avión. Con sonidos agudos o repentinos, como una voz o un portazo, el chip no alcanza a reaccionar. Para esos, ayuda el aislamiento de las almohadillas.",
+"En resumen: escuchan el ruido, fabrican su opuesto, y los dos se cancelan.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo logran unos audífonos dejarte en silencio en medio de un bus lleno de ruido? ¡No es magia, es física de ondas!"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Cada auricular tiene un micrófono externo, un micrófono interno, un chip de procesamiento y el parlante."
+},
+{
+"cue": "onda",
+"nombre": "Onda",
+"texto": "El sonido es una onda de presión: el aire se aprieta y se afloja muy rápido. Un ruido es solo una onda con subidas y bajadas."
+},
+{
+"cue": "microfono",
+"nombre": "Micrófono",
+"texto": "El micrófono externo capta esa onda antes de que llegue a tu oído."
+},
+{
+"cue": "antionda",
+"nombre": "Antirruido",
+"texto": "El chip la analiza y crea su imagen en espejo: donde el ruido sube, la nueva onda baja, y donde baja, sube. Se llama onda en contrafase."
+},
+{
+"cue": "suma",
+"nombre": "Suma",
+"texto": "El parlante emite esa antionda junto con tu música. Cuando las dos ondas se encuentran, se suman y se anulan. El aire casi no se mueve, y escuchas silencio."
+},
+{
+"cue": "interno",
+"nombre": "Mic. interno",
+"texto": "El micrófono interno revisa lo que queda y corrige el error miles de veces por segundo."
+},
+{
+"cue": "limite",
+"nombre": "Limite",
+"texto": "Funciona mejor con ruidos graves y constantes, como un motor de avión. Con sonidos agudos o repentinos, como una voz o un portazo, el chip no alcanza a reaccionar. Para esos, ayuda el aislamiento de las almohadillas."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: escuchan el ruido, fabrican su opuesto, y los dos se cancelan."
+}
+]
+},
+{
+"id": "cables_submarinos",
+"n": 7,
+"titulo": "Internet y los cables submarinos",
+"cat": "Tecnología",
+"gancho": "¿Crees que internet está en la nube? ¡Pues está en el fondo del mar!",
+"corto": [
+"¿Crees que internet está en la nube?",
+"¡Pues está en el fondo del mar!",
+"Casi todo lo que viaja entre continentes pasa por cables en el fondo del océano.",
+"Adentro hay hilos de vidrio finitos como un pelo. Tus datos viajan como destellos de luz.",
+"Hay más de quinientos… y en el fondo del mar son del grosor de una manguera.",
+"¿Lo peor? ¡A veces un ancla los rompe!",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Por dónde viaja un video que ves de otro país?",
+"¡Casi siempre cruza el fondo del océano!",
+"Miremos el plano. Un cable submarino une dos estaciones en tierra. A lo largo del camino tiene repetidores, y por dentro, varias capas de protección.",
+"Hay más de quinientos cables en el mundo. Por ellos pasa casi todo el tráfico internacional de internet. Los satélites llevan solo una parte pequeña.",
+"Si cortamos un cable, en el centro están las fibras ópticas: hilos de vidrio muy puro, del grosor de un cabello. Alrededor hay tubos, alambres de acero, cobre para llevar energía, y plástico.",
+"Tus datos se convierten en pulsos de luz láser. La luz rebota dentro del vidrio y avanza miles de kilómetros. Cada fibra lleva muchos colores de luz a la vez, y cada color es un canal de datos.",
+"Con la distancia, la luz se debilita. Por eso, cada cierta distancia, un repetidor la amplifica. Se alimentan con la electricidad que viaja por el mismo cable.",
+"En aguas profundas, el cable es delgado, más o menos como una manguera de jardín. Cerca de la costa lleva más blindaje, porque allí hay anclas y redes de pesca.",
+"Cada año se dañan decenas de cables, casi siempre por barcos. Unas naves especiales los reparan, y mientras tanto, los datos se desvían por otras rutas.",
+"En resumen: tus datos son luz, viajan por vidrio bajo el mar, y los repetidores los mantienen fuertes.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Por dónde viaja un video que ves de otro país? ¡Casi siempre cruza el fondo del océano!"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Un cable submarino une dos estaciones en tierra. A lo largo del camino tiene repetidores, y por dentro, varias capas de protección."
+},
+{
+"cue": "mapa",
+"nombre": "Mapa",
+"texto": "Hay más de quinientos cables en el mundo. Por ellos pasa casi todo el tráfico internacional de internet. Los satélites llevan solo una parte pequeña."
+},
+{
+"cue": "corte",
+"nombre": "Corte",
+"texto": "Si cortamos un cable, en el centro están las fibras ópticas: hilos de vidrio muy puro, del grosor de un cabello. Alrededor hay tubos, alambres de acero, cobre para llevar energía, y plástico."
+},
+{
+"cue": "fibra",
+"nombre": "Fibra",
+"texto": "Tus datos se convierten en pulsos de luz láser. La luz rebota dentro del vidrio y avanza miles de kilómetros. Cada fibra lleva muchos colores de luz a la vez, y cada color es un canal de datos."
+},
+{
+"cue": "repetidor",
+"nombre": "Repetidor",
+"texto": "Con la distancia, la luz se debilita. Por eso, cada cierta distancia, un repetidor la amplifica. Se alimentan con la electricidad que viaja por el mismo cable."
+},
+{
+"cue": "grosor",
+"nombre": "Grosor",
+"texto": "En aguas profundas, el cable es delgado, más o menos como una manguera de jardín. Cerca de la costa lleva más blindaje, porque allí hay anclas y redes de pesca."
+},
+{
+"cue": "ancla",
+"nombre": "Ancla",
+"texto": "Cada año se dañan decenas de cables, casi siempre por barcos. Unas naves especiales los reparan, y mientras tanto, los datos se desvían por otras rutas."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: tus datos son luz, viajan por vidrio bajo el mar, y los repetidores los mantienen fuertes."
+}
+]
+},
+{
+"id": "avion",
+"n": 8,
+"titulo": "El avión",
+"cat": "Transporte",
+"gancho": "¿Cómo flotan trescientas toneladas en el aire?",
+"corto": [
+"¿Cómo flotan trescientas toneladas en el aire?",
+"Todo está en el ala. Es curva e inclinada… y empuja el aire hacia abajo.",
+"Y si el ala empuja el aire hacia abajo, el aire empuja el ala hacia arriba. ¡Así de simple!",
+"Pruébalo: saca la mano por la ventana del carro e inclínala. ¡Sube sola!",
+"Ahora imagina eso con alas de sesenta metros a doscientos cincuenta kilómetros por hora.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo se mantiene en el aire un avión de más de trescientas toneladas?",
+"Miremos el plano. Sobre un avión actúan cuatro fuerzas: el peso hacia abajo, la sustentación hacia arriba, el empuje de los motores hacia adelante, y la resistencia del aire hacia atrás.",
+"Los motores empujan el avión hacia adelante. Así, el aire pasa muy rápido alrededor de las alas.",
+"El ala tiene una forma especial, llamada perfil alar: redondeada adelante, curvada arriba y afilada atrás. Además, va un poco inclinada.",
+"Esa forma desvía el aire hacia abajo. Arriba del ala, el aire acelera y la presión baja. Abajo, la presión es mayor. La diferencia empuja el ala hacia arriba.",
+"Visto de otra forma: el ala lanza enormes cantidades de aire hacia abajo, y por reacción, el aire la empuja hacia arriba. Esa fuerza es la sustentación.",
+"Si el piloto inclina más el ala, la sustentación crece. Pero si exagera, el aire se despega del ala y la sustentación cae de golpe. Eso se llama entrada en pérdida.",
+"Para despegar y aterrizar lento, el avión saca los flaps: piezas que agrandan y curvan más el ala.",
+"Puedes sentirlo tú mismo: saca la mano por la ventana del carro, inclínala un poco, y la sentirás subir.",
+"En resumen: los motores dan velocidad, el ala desvía el aire hacia abajo, y el aire sostiene al avión.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo se mantiene en el aire un avión de más de trescientas toneladas?"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Sobre un avión actúan cuatro fuerzas: el peso hacia abajo, la sustentación hacia arriba, el empuje de los motores hacia adelante, y la resistencia del aire hacia atrás."
+},
+{
+"cue": "empuje",
+"nombre": "Empuje",
+"texto": "Los motores empujan el avión hacia adelante. Así, el aire pasa muy rápido alrededor de las alas."
+},
+{
+"cue": "ala",
+"nombre": "Ala",
+"texto": "El ala tiene una forma especial, llamada perfil alar: redondeada adelante, curvada arriba y afilada atrás. Además, va un poco inclinada."
+},
+{
+"cue": "flujo",
+"nombre": "Flujo",
+"texto": "Esa forma desvía el aire hacia abajo. Arriba del ala, el aire acelera y la presión baja. Abajo, la presión es mayor. La diferencia empuja el ala hacia arriba."
+},
+{
+"cue": "sustentacion",
+"nombre": "Sustentación",
+"texto": "Visto de otra forma: el ala lanza enormes cantidades de aire hacia abajo, y por reacción, el aire la empuja hacia arriba. Esa fuerza es la sustentación."
+},
+{
+"cue": "angulo",
+"nombre": "Ángulo",
+"texto": "Si el piloto inclina más el ala, la sustentación crece. Pero si exagera, el aire se despega del ala y la sustentación cae de golpe. Eso se llama entrada en pérdida."
+},
+{
+"cue": "flaps",
+"nombre": "Flaps",
+"texto": "Para despegar y aterrizar lento, el avión saca los flaps: piezas que agrandan y curvan más el ala."
+},
+{
+"cue": "mano",
+"nombre": "Mano",
+"texto": "Puedes sentirlo tú mismo: saca la mano por la ventana del carro, inclínala un poco, y la sentirás subir."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: los motores dan velocidad, el ala desvía el aire hacia abajo, y el aire sostiene al avión."
+}
+]
+},
+{
+"id": "ascensor",
+"n": 9,
+"titulo": "El ascensor",
+"cat": "Transporte",
+"gancho": "¿Qué pasa si se rompe el cable del ascensor? ¡Nada! Y no es suerte.",
+"corto": [
+"¿Qué pasa si se rompe el cable del ascensor?",
+"¡Nada! Y no es suerte.",
+"No cuelga de un cable: cuelga de varios. Y cada uno podría sostenerlo solo.",
+"Al otro lado hay un contrapeso, como en un sube y baja. El motor casi no hace fuerza.",
+"¿Y si igual cae rápido? ¡Unas cuñas muerden los rieles y lo frenan!",
+"En mil ochocientos cincuenta y cuatro, Elisha Otis se subió a una plataforma y mandó cortar la cuerda. Sobrevivió.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Qué sostiene en el aire esa caja de metal que te lleva al piso veinte?",
+"Miremos el plano. Un ascensor tiene una cabina, un contrapeso, cables de acero, una polea con motor arriba, rieles guía, y un limitador de velocidad.",
+"La cabina cuelga de varios cables de acero, normalmente entre cuatro y ocho. Cada uno, por sí solo, podría sostener la cabina llena.",
+"Los cables pasan por una polea y bajan al otro lado hasta el contrapeso. Pesa lo mismo que la cabina más o menos media carga. Así, el motor no levanta todo el peso: solo mueve la diferencia, como en un sube y baja.",
+"El motor hace girar la polea. Los cables se agarran a ella por fricción, y la cabina sube mientras el contrapeso baja.",
+"Si por alguna razón la cabina baja demasiado rápido, el limitador de velocidad lo detecta y activa unas cuñas de acero que muerden los rieles hasta frenarla.",
+"Y al fondo del pozo hay amortiguadores, como una última protección.",
+"Este freno lo presentó Elisha Otis en mil ochocientos cincuenta y cuatro, en Nueva York. Subió a una plataforma, ordenó cortar la cuerda, y la plataforma apenas bajó unos centímetros. Gracias a eso hoy existen los rascacielos.",
+"En resumen: varios cables, un contrapeso que ahorra energía, y frenos que muerden los rieles.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Qué sostiene en el aire esa caja de metal que te lleva al piso veinte?"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Un ascensor tiene una cabina, un contrapeso, cables de acero, una polea con motor arriba, rieles guía, y un limitador de velocidad."
+},
+{
+"cue": "cables",
+"nombre": "Cables",
+"texto": "La cabina cuelga de varios cables de acero, normalmente entre cuatro y ocho. Cada uno, por sí solo, podría sostener la cabina llena."
+},
+{
+"cue": "contrapeso",
+"nombre": "Contrapeso",
+"texto": "Los cables pasan por una polea y bajan al otro lado hasta el contrapeso. Pesa lo mismo que la cabina más o menos media carga. Así, el motor no levanta todo el peso: solo mueve la diferencia, como en un sube y baja."
+},
+{
+"cue": "motor",
+"nombre": "Motor",
+"texto": "El motor hace girar la polea. Los cables se agarran a ella por fricción, y la cabina sube mientras el contrapeso baja."
+},
+{
+"cue": "freno",
+"nombre": "Freno",
+"texto": "Si por alguna razón la cabina baja demasiado rápido, el limitador de velocidad lo detecta y activa unas cuñas de acero que muerden los rieles hasta frenarla."
+},
+{
+"cue": "foso",
+"nombre": "Foso",
+"texto": "Y al fondo del pozo hay amortiguadores, como una última protección."
+},
+{
+"cue": "otis",
+"nombre": "Otis",
+"texto": "Este freno lo presentó Elisha Otis en mil ochocientos cincuenta y cuatro, en Nueva York. Subió a una plataforma, ordenó cortar la cuerda, y la plataforma apenas bajó unos centímetros. Gracias a eso hoy existen los rascacielos."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: varios cables, un contrapeso que ahorra energía, y frenos que muerden los rieles."
+}
+]
+},
+{
+"id": "concreto_armado",
+"n": 10,
+"titulo": "El concreto armado",
+"cat": "Construcción",
+"gancho": "¿Sabías que el concreto es fuerte… solo a medias?",
+"corto": [
+"¿Sabías que el concreto es fuerte… solo a medias?",
+"Si lo aplastas, aguanta muchísimo.",
+"Pero si lo estiras… ¡crack! Se parte.",
+"Por eso le metemos fierro. El concreto aguanta el aplastón, y el acero, el estirón.",
+"Y la suerte: los dos se dilatan casi igual con el calor. ¡Si no, se despegarían!",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Por qué casi todo a tu alrededor está hecho de concreto con fierro adentro?",
+"¡Tu casa, los puentes, los edificios!",
+"Miremos el plano de una viga. Tiene concreto, varillas de acero abajo y arriba, estribos que las amarran, y un recubrimiento de concreto que las protege.",
+"El concreto resiste muy bien la compresión, es decir, que lo aplasten. Una columna de concreto aguanta cargas enormes.",
+"Pero resiste muy poco la tracción, es decir, que lo estiren. Aguanta más o menos la décima parte.",
+"Cuando una viga carga peso, se dobla. La parte de arriba se aprieta y la de abajo se estira. Sin acero, la parte de abajo se agrieta y la viga falla.",
+"Por eso colocamos varillas de acero donde hay tracción, abajo en el centro de la viga. El acero toma el estirón y el concreto toma la compresión. Trabajan en equipo.",
+"Los estribos son anillos de acero que amarran las varillas. Ayudan contra el corte, cerca de los apoyos, y evitan que las varillas se pandeen.",
+"Hay una coincidencia afortunada: el acero y el concreto se dilatan casi lo mismo con el calor. Así no se despegan cuando cambia la temperatura.",
+"Y el concreto protege al acero: lo cubre y crea un ambiente alcalino que frena la corrosión. Por eso es tan importante respetar el recubrimiento.",
+"En resumen: el concreto aguanta el aplastamiento, el acero aguanta el estirón, y juntos forman una pieza fuerte y durable.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Por qué casi todo a tu alrededor está hecho de concreto con fierro adentro? ¡Tu casa, los puentes, los edificios!"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano de una viga. Tiene concreto, varillas de acero abajo y arriba, estribos que las amarran, y un recubrimiento de concreto que las protege."
+},
+{
+"cue": "compresion",
+"nombre": "Compresión",
+"texto": "El concreto resiste muy bien la compresión, es decir, que lo aplasten. Una columna de concreto aguanta cargas enormes."
+},
+{
+"cue": "traccion",
+"nombre": "Tracción",
+"texto": "Pero resiste muy poco la tracción, es decir, que lo estiren. Aguanta más o menos la décima parte."
+},
+{
+"cue": "flexion",
+"nombre": "Flexión",
+"texto": "Cuando una viga carga peso, se dobla. La parte de arriba se aprieta y la de abajo se estira. Sin acero, la parte de abajo se agrieta y la viga falla."
+},
+{
+"cue": "acero",
+"nombre": "Acero",
+"texto": "Por eso colocamos varillas de acero donde hay tracción, abajo en el centro de la viga. El acero toma el estirón y el concreto toma la compresión. Trabajan en equipo."
+},
+{
+"cue": "estribos",
+"nombre": "Estribos",
+"texto": "Los estribos son anillos de acero que amarran las varillas. Ayudan contra el corte, cerca de los apoyos, y evitan que las varillas se pandeen."
+},
+{
+"cue": "dilatacion",
+"nombre": "Dilatación",
+"texto": "Hay una coincidencia afortunada: el acero y el concreto se dilatan casi lo mismo con el calor. Así no se despegan cuando cambia la temperatura."
+},
+{
+"cue": "corrosion",
+"nombre": "Corrosión",
+"texto": "Y el concreto protege al acero: lo cubre y crea un ambiente alcalino que frena la corrosión. Por eso es tan importante respetar el recubrimiento."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el concreto aguanta el aplastamiento, el acero aguanta el estirón, y juntos forman una pieza fuerte y durable."
+}
+]
+},
+{
+"id": "antisismico",
+"n": 11,
+"titulo": "Edificios antisísmicos",
+"cat": "Construcción",
+"gancho": "¿Y si un edificio no peleara con el sismo… sino que lo esquivara?",
+"corto": [
+"¿Y si un edificio no peleara con el sismo… sino que lo esquivara?",
+"En un terremoto, el suelo se sacude de un lado a otro.",
+"Este edificio se apoya en aisladores: bloques de caucho y acero.",
+"El suelo se mueve, el aislador se deforma… ¡y el edificio casi ni se entera!",
+"En el Perú ya protegen hospitales con esta tecnología.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo puede un edificio quedarse casi quieto mientras la tierra se sacude?",
+"Miremos el plano. Comparamos dos edificios: uno empotrado directo al suelo, y otro apoyado sobre aisladores sísmicos en su base.",
+"Durante un sismo, el suelo acelera hacia un lado y hacia el otro, varias veces por segundo. Esa sacudida entra al edificio por sus cimientos.",
+"En el edificio empotrado, la sacudida sube completa. Los pisos altos se balancean cada vez más, y las columnas y vigas sufren mucho.",
+"El edificio aislado se apoya sobre aisladores: bloques de capas de caucho y acero, a veces con un núcleo de plomo. Son muy firmes de arriba hacia abajo, pero flexibles de lado.",
+"Cuando el suelo se mueve, el aislador se deforma de costado. El edificio se queda casi quieto, o se mueve lento, como un bote. La sacudida que llega a los pisos puede ser varias veces menor.",
+"Además, se usan disipadores: piezas que absorben energía, como los amortiguadores de un carro.",
+"En el Perú, que está sobre una zona muy sísmica, hospitales y edificios importantes ya usan aisladores, porque deben seguir funcionando después de un terremoto.",
+"En resumen: el aislador separa el edificio del suelo, absorbe el movimiento, y protege a las personas.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo puede un edificio quedarse casi quieto mientras la tierra se sacude?"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Comparamos dos edificios: uno empotrado directo al suelo, y otro apoyado sobre aisladores sísmicos en su base."
+},
+{
+"cue": "sismo",
+"nombre": "Sismo",
+"texto": "Durante un sismo, el suelo acelera hacia un lado y hacia el otro, varias veces por segundo. Esa sacudida entra al edificio por sus cimientos."
+},
+{
+"cue": "rigido",
+"nombre": "Edificio rígido",
+"texto": "En el edificio empotrado, la sacudida sube completa. Los pisos altos se balancean cada vez más, y las columnas y vigas sufren mucho."
+},
+{
+"cue": "aisladores",
+"nombre": "Aisladores",
+"texto": "El edificio aislado se apoya sobre aisladores: bloques de capas de caucho y acero, a veces con un núcleo de plomo. Son muy firmes de arriba hacia abajo, pero flexibles de lado."
+},
+{
+"cue": "comparacion",
+"nombre": "Comparación",
+"texto": "Cuando el suelo se mueve, el aislador se deforma de costado. El edificio se queda casi quieto, o se mueve lento, como un bote. La sacudida que llega a los pisos puede ser varias veces menor."
+},
+{
+"cue": "disipadores",
+"nombre": "Disipadores",
+"texto": "Además, se usan disipadores: piezas que absorben energía, como los amortiguadores de un carro."
+},
+{
+"cue": "peru",
+"nombre": "Perú",
+"texto": "En el Perú, que está sobre una zona muy sísmica, hospitales y edificios importantes ya usan aisladores, porque deben seguir funcionando después de un terremoto."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el aislador separa el edificio del suelo, absorbe el movimiento, y protege a las personas."
+}
+]
+},
+{
+"id": "puente_colgante",
+"n": 12,
+"titulo": "El puente colgante",
+"cat": "Construcción",
+"gancho": "¿Sabías que este puente cuelga de dos cables? ¡Literalmente!",
+"corto": [
+"¿Sabías que este puente cuelga de dos cables?",
+"¡Literalmente!",
+"La pista no se apoya en el río. Cuelga de cientos de cables verticales.",
+"Esos cables bajan de dos cables gigantes que pasan por encima de las torres.",
+"Y en las puntas, se amarran a bloques de concreto enormes, enterrados en la tierra.",
+"¡Cada cable del Golden Gate tiene más de veintisiete mil alambres!",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo se mantiene en el aire una pista de más de un kilómetro, sin columnas debajo?",
+"Miremos el plano. Tiene cinco partes: el tablero, que es la pista; las péndolas; los cables principales; las torres; y los anclajes en los extremos.",
+"El tablero no descansa sobre columnas a lo largo del río. Cuelga, cada pocos metros, de cables verticales llamados péndolas.",
+"Las péndolas suben hasta los cables principales. Estos forman una curva elegante entre las torres. Todo el peso del tablero los estira: trabajan a tracción, y el acero es excelente para eso.",
+"Los cables pasan por encima de las torres. Allí, el peso se convierte en una fuerza hacia abajo que las torres llevan hasta sus cimientos. Las torres trabajan a compresión.",
+"En los extremos, los cables bajan y se amarran a los anclajes: bloques de concreto gigantes, a veces metidos en roca. Ellos evitan que los cables se suelten.",
+"El gran enemigo es el viento. En mil novecientos cuarenta, el puente de Tacoma, en Estados Unidos, empezó a ondular con el viento hasta romperse. Desde entonces, los tableros se diseñan rígidos y aerodinámicos.",
+"Un dato: cada cable principal del Golden Gate mide casi un metro de diámetro y tiene más de veintisiete mil alambres de acero.",
+"En resumen: la pista cuelga de las péndolas, las péndolas de los cables, los cables se apoyan en las torres, y los anclajes los sujetan.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo se mantiene en el aire una pista de más de un kilómetro, sin columnas debajo?"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Tiene cinco partes: el tablero, que es la pista; las péndolas; los cables principales; las torres; y los anclajes en los extremos."
+},
+{
+"cue": "tablero",
+"nombre": "Tablero",
+"texto": "El tablero no descansa sobre columnas a lo largo del río. Cuelga, cada pocos metros, de cables verticales llamados péndolas."
+},
+{
+"cue": "cables",
+"nombre": "Cables",
+"texto": "Las péndolas suben hasta los cables principales. Estos forman una curva elegante entre las torres. Todo el peso del tablero los estira: trabajan a tracción, y el acero es excelente para eso."
+},
+{
+"cue": "torres",
+"nombre": "Torres",
+"texto": "Los cables pasan por encima de las torres. Allí, el peso se convierte en una fuerza hacia abajo que las torres llevan hasta sus cimientos. Las torres trabajan a compresión."
+},
+{
+"cue": "anclajes",
+"nombre": "Anclajes",
+"texto": "En los extremos, los cables bajan y se amarran a los anclajes: bloques de concreto gigantes, a veces metidos en roca. Ellos evitan que los cables se suelten."
+},
+{
+"cue": "viento",
+"nombre": "Viento",
+"texto": "El gran enemigo es el viento. En mil novecientos cuarenta, el puente de Tacoma, en Estados Unidos, empezó a ondular con el viento hasta romperse. Desde entonces, los tableros se diseñan rígidos y aerodinámicos."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: cada cable principal del Golden Gate mide casi un metro de diámetro y tiene más de veintisiete mil alambres de acero."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: la pista cuelga de las péndolas, las péndolas de los cables, los cables se apoyan en las torres, y los anclajes los sujetan."
+}
+]
+},
+{
+"id": "inodoro",
+"n": 13,
+"titulo": "El inodoro",
+"cat": "Casa",
+"gancho": "¿Cómo funciona sin motor, sin luz y sin chip… algo que usas todos los días?",
+"corto": [
+"¿Cómo funciona sin motor, sin luz y sin chip… algo que usas todos los días?",
+"Jalas la palanca y el tanque suelta toda el agua de golpe.",
+"El agua llena este tubo curvo, el sifón… ¡y lo jala todo!",
+"Cuando entra aire, se corta. Ese es el glu glu del final.",
+"Y el agua que queda abajo tapa los malos olores del desagüe.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Qué pasa realmente cuando jalas la palanca del inodoro?",
+"¡Solo gravedad y un poco de física!",
+"Miremos el plano. Tiene un tanque con una válvula de descarga y un flotador, la taza, y un tubo curvo escondido en la base: el sifón.",
+"Al jalar la palanca, se levanta un tapón en el fondo del tanque. Toda el agua cae de golpe a la taza en unos pocos segundos.",
+"El agua sube por el sifón, pasa por la curva más alta y empieza a bajar hacia el desagüe. Cuando el tubo queda lleno, el agua que baja jala a la que viene detrás. Es el efecto sifón, y vacía la taza con fuerza.",
+"Cuando el nivel baja lo suficiente, entra aire en el sifón y la columna de agua se rompe. Ese es el gorgoteo que escuchas al final.",
+"Luego queda un poco de agua en la parte baja de la curva. Ese tapón de agua se llama sello hidráulico, y evita que los gases del desagüe suban a tu baño.",
+"Mientras tanto, el tapón cierra y el tanque se llena. Un flotador sube con el agua y, cuando llega al nivel correcto, cierra la válvula de entrada.",
+"Los inodoros modernos usan unos cuatro a seis litros por descarga. Los antiguos podían gastar más del doble.",
+"En resumen: el tanque suelta agua, el sifón la arrastra, y el sello de agua bloquea los olores.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Qué pasa realmente cuando jalas la palanca del inodoro? ¡Solo gravedad y un poco de física!"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Tiene un tanque con una válvula de descarga y un flotador, la taza, y un tubo curvo escondido en la base: el sifón."
+},
+{
+"cue": "tanque",
+"nombre": "Tanque",
+"texto": "Al jalar la palanca, se levanta un tapón en el fondo del tanque. Toda el agua cae de golpe a la taza en unos pocos segundos."
+},
+{
+"cue": "sifon",
+"nombre": "Sifón",
+"texto": "El agua sube por el sifón, pasa por la curva más alta y empieza a bajar hacia el desagüe. Cuando el tubo queda lleno, el agua que baja jala a la que viene detrás. Es el efecto sifón, y vacía la taza con fuerza."
+},
+{
+"cue": "gorgoteo",
+"nombre": "Gorgoteo",
+"texto": "Cuando el nivel baja lo suficiente, entra aire en el sifón y la columna de agua se rompe. Ese es el gorgoteo que escuchas al final."
+},
+{
+"cue": "trampa",
+"nombre": "Trampa",
+"texto": "Luego queda un poco de agua en la parte baja de la curva. Ese tapón de agua se llama sello hidráulico, y evita que los gases del desagüe suban a tu baño."
+},
+{
+"cue": "flotador",
+"nombre": "Flotador",
+"texto": "Mientras tanto, el tapón cierra y el tanque se llena. Un flotador sube con el agua y, cuando llega al nivel correcto, cierra la válvula de entrada."
+},
+{
+"cue": "ahorro",
+"nombre": "Ahorro",
+"texto": "Los inodoros modernos usan unos cuatro a seis litros por descarga. Los antiguos podían gastar más del doble."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el tanque suelta agua, el sifón la arrastra, y el sello de agua bloquea los olores."
+}
+]
+},
+{
+"id": "olla_presion",
+"n": 14,
+"titulo": "La olla a presión",
+"cat": "Casa",
+"gancho": "¿Por qué esta olla cocina en la mitad del tiempo?",
+"corto": [
+"¿Por qué esta olla cocina en la mitad del tiempo?",
+"Porque cierra tan bien que el vapor no puede escapar.",
+"La presión sube… y el agua hierve a ciento veinte grados, no a cien. ¡Más caliente, más rápido!",
+"¿Y en Cusco? Al revés: el agua hierve a menos de noventa grados. Por eso allá la olla a presión es casi obligatoria.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Por qué unos frejoles que tardan horas en una olla normal, en la olla a presión están listos mucho antes?",
+"Miremos el plano. Tiene una olla gruesa, una tapa con empaque de jebe, una válvula de presión, y una válvula de seguridad.",
+"Primero, un dato clave: el agua no siempre hierve a cien grados. Hierve cuando su vapor empuja tan fuerte como el aire que tiene encima. Con más presión encima, necesita más temperatura para hervir.",
+"La olla a presión cierra herméticamente con su empaque. Al calentar, el vapor queda atrapado y la presión adentro sube.",
+"Llega a casi el doble de la presión normal. A esa presión, el agua hierve cerca de ciento veinte grados. Y a mayor temperatura, los alimentos se cocinan mucho más rápido.",
+"La válvula de arriba deja escapar el vapor sobrante para mantener la presión estable. Por eso silba o se mueve.",
+"Si la válvula se tapa, una segunda válvula de seguridad se abre. Por eso nunca debes abrir la olla con presión: espera a que salga todo el vapor.",
+"Aquí viene el dato peruano: en Cusco, a unos tres mil cuatrocientos metros, hay menos aire encima y el agua hierve a menos de noventa grados. Cocinar papas o frejoles toma mucho más. Allí, la olla a presión es casi indispensable.",
+"En resumen: la olla atrapa el vapor, la presión sube, el agua hierve más caliente, y la comida se cocina antes.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Por qué unos frejoles que tardan horas en una olla normal, en la olla a presión están listos mucho antes?"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Tiene una olla gruesa, una tapa con empaque de jebe, una válvula de presión, y una válvula de seguridad."
+},
+{
+"cue": "hervir",
+"nombre": "Hervir",
+"texto": "Primero, un dato clave: el agua no siempre hierve a cien grados. Hierve cuando su vapor empuja tan fuerte como el aire que tiene encima. Con más presión encima, necesita más temperatura para hervir."
+},
+{
+"cue": "tapa",
+"nombre": "Tapa",
+"texto": "La olla a presión cierra herméticamente con su empaque. Al calentar, el vapor queda atrapado y la presión adentro sube."
+},
+{
+"cue": "presion",
+"nombre": "Presión",
+"texto": "Llega a casi el doble de la presión normal. A esa presión, el agua hierve cerca de ciento veinte grados. Y a mayor temperatura, los alimentos se cocinan mucho más rápido."
+},
+{
+"cue": "valvula",
+"nombre": "Válvula",
+"texto": "La válvula de arriba deja escapar el vapor sobrante para mantener la presión estable. Por eso silba o se mueve."
+},
+{
+"cue": "seguridad",
+"nombre": "Seguridad",
+"texto": "Si la válvula se tapa, una segunda válvula de seguridad se abre. Por eso nunca debes abrir la olla con presión: espera a que salga todo el vapor."
+},
+{
+"cue": "altura",
+"nombre": "Altura",
+"texto": "Aquí viene el dato peruano: en Cusco, a unos tres mil cuatrocientos metros, hay menos aire encima y el agua hierve a menos de noventa grados. Cocinar papas o frejoles toma mucho más. Allí, la olla a presión es casi indispensable."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: la olla atrapa el vapor, la presión sube, el agua hierve más caliente, y la comida se cocina antes."
+}
+]
+},
+{
+"id": "wifi",
+"n": 15,
+"titulo": "El wifi",
+"cat": "Tecnología",
+"gancho": "¿Sabías que el wifi es luz? ¡Luz que tus ojos no pueden ver!",
+"corto": [
+"¿Sabías que el wifi es luz?",
+"¡Luz que tus ojos no pueden ver!",
+"Tu router lanza ondas de radio, de la misma familia que la luz, pero mucho más largas.",
+"Las cambia millones de veces por segundo para escribir unos y ceros.",
+"Y usa casi la misma frecuencia que tu microondas… ¡pero con miles de veces menos potencia!",
+"Por eso atraviesa paredes, aunque el concreto lo debilita.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Por dónde viajan tus datos, si entre el router y tu celular no hay ningún cable?",
+"Miremos el esquema. El módem trae internet a tu casa. El router lo convierte en ondas de radio con sus antenas. Y tu celular tiene su propia antena para recibir y responder.",
+"Las ondas de radio son ondas electromagnéticas, igual que la luz. La diferencia es su tamaño: las del wifi miden entre seis y doce centímetros, y la luz, menos de una milésima de milímetro.",
+"Para enviar datos, el router modifica la onda: cambia su fuerza y su ritmo de forma muy precisa. Cada cambio representa varios unos y ceros. Tu celular lee esos cambios y reconstruye el video.",
+"El wifi usa sobre todo dos bandas: dos coma cuatro gigahercios, que llega más lejos, y cinco gigahercios, que es más rápida pero atraviesa peor las paredes.",
+"Varios aparatos comparten la misma red. El router organiza turnos de microsegundos para que los mensajes no choquen.",
+"Las paredes de ladrillo y concreto absorben parte de la señal, y el metal la refleja. Por eso conviene poner el router en un lugar alto y central.",
+"Un dato curioso: la banda de dos coma cuatro es casi la misma que usa el microondas. Pero un router emite cerca de una décima de vatio, y un microondas, unos mil vatios.",
+"En resumen: el router convierte datos en ondas de radio, tu celular las lee, y todo pasa a la velocidad de la luz.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Por dónde viajan tus datos, si entre el router y tu celular no hay ningún cable?"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el esquema. El módem trae internet a tu casa. El router lo convierte en ondas de radio con sus antenas. Y tu celular tiene su propia antena para recibir y responder."
+},
+{
+"cue": "ondas",
+"nombre": "Ondas",
+"texto": "Las ondas de radio son ondas electromagnéticas, igual que la luz. La diferencia es su tamaño: las del wifi miden entre seis y doce centímetros, y la luz, menos de una milésima de milímetro."
+},
+{
+"cue": "bits",
+"nombre": "Bits",
+"texto": "Para enviar datos, el router modifica la onda: cambia su fuerza y su ritmo de forma muy precisa. Cada cambio representa varios unos y ceros. Tu celular lee esos cambios y reconstruye el video."
+},
+{
+"cue": "bandas",
+"nombre": "Bandas",
+"texto": "El wifi usa sobre todo dos bandas: dos coma cuatro gigahercios, que llega más lejos, y cinco gigahercios, que es más rápida pero atraviesa peor las paredes."
+},
+{
+"cue": "turnos",
+"nombre": "Turnos",
+"texto": "Varios aparatos comparten la misma red. El router organiza turnos de microsegundos para que los mensajes no choquen."
+},
+{
+"cue": "paredes",
+"nombre": "Paredes",
+"texto": "Las paredes de ladrillo y concreto absorben parte de la señal, y el metal la refleja. Por eso conviene poner el router en un lugar alto y central."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato curioso: la banda de dos coma cuatro es casi la misma que usa el microondas. Pero un router emite cerca de una décima de vatio, y un microondas, unos mil vatios."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el router convierte datos en ondas de radio, tu celular las lee, y todo pasa a la velocidad de la luz."
+}
+]
+},
+{
+"id": "pago_sin_contacto",
+"n": 16,
+"titulo": "El pago sin contacto",
+"cat": "Tecnología",
+"gancho": "Si tu tarjeta no tiene batería… ¿de dónde saca energía para pagar?",
+"corto": [
+"Si tu tarjeta no tiene batería… ¿de dónde saca energía para pagar?",
+"Adentro tiene una antena enrollada, una bobina, pegada a un chip.",
+"El aparato crea un campo magnético. Acercas la tarjeta… ¡y se genera electricidad!",
+"El chip despierta, manda un código secreto y se apaga. Todo en un instante.",
+"Por eso tienes que acercarla a pocos centímetros.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo puede pagar una tarjeta que no tiene pila, con solo acercarla?",
+"Miremos el plano. Dentro de la tarjeta hay una antena en forma de bobina que da varias vueltas por el borde, y un chip. El terminal tiene su propia bobina.",
+"El terminal hace pasar corriente por su bobina, y eso crea un campo magnético que cambia más de trece millones de veces por segundo.",
+"Cuando la tarjeta entra en ese campo, en su bobina se genera una corriente eléctrica. Es inducción, el mismo principio de los cargadores inalámbricos.",
+"Esa pequeña energía basta para encender el chip. El chip y el terminal se comunican modulando el mismo campo.",
+"El chip no envía tu clave. Genera un código único para esa compra, firmado con una llave secreta que nunca sale de la tarjeta. Si alguien copia ese código, no le sirve para otra compra.",
+"El campo se debilita muy rápido con la distancia. Por eso solo funciona a unos cuatro centímetros, y eso también ayuda a la seguridad.",
+"Tu celular puede hacer lo mismo: tiene una bobina NFC y guarda una tarjeta virtual protegida.",
+"En resumen: el terminal crea un campo, la tarjeta se alimenta de él, y el chip responde con un código único.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo puede pagar una tarjeta que no tiene pila, con solo acercarla?"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Dentro de la tarjeta hay una antena en forma de bobina que da varias vueltas por el borde, y un chip. El terminal tiene su propia bobina."
+},
+{
+"cue": "campo",
+"nombre": "Campo",
+"texto": "El terminal hace pasar corriente por su bobina, y eso crea un campo magnético que cambia más de trece millones de veces por segundo."
+},
+{
+"cue": "bobina",
+"nombre": "Bobina",
+"texto": "Cuando la tarjeta entra en ese campo, en su bobina se genera una corriente eléctrica. Es inducción, el mismo principio de los cargadores inalámbricos."
+},
+{
+"cue": "chip",
+"nombre": "Chip",
+"texto": "Esa pequeña energía basta para encender el chip. El chip y el terminal se comunican modulando el mismo campo."
+},
+{
+"cue": "cifrado",
+"nombre": "Cifrado",
+"texto": "El chip no envía tu clave. Genera un código único para esa compra, firmado con una llave secreta que nunca sale de la tarjeta. Si alguien copia ese código, no le sirve para otra compra."
+},
+{
+"cue": "distancia",
+"nombre": "Distancia",
+"texto": "El campo se debilita muy rápido con la distancia. Por eso solo funciona a unos cuatro centímetros, y eso también ayuda a la seguridad."
+},
+{
+"cue": "celular",
+"nombre": "Celular",
+"texto": "Tu celular puede hacer lo mismo: tiene una bobina NFC y guarda una tarjeta virtual protegida."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el terminal crea un campo, la tarjeta se alimenta de él, y el chip responde con un código único."
+}
+]
+},
+{
+"id": "camara_celular",
+"n": 17,
+"titulo": "La cámara del celular",
+"cat": "Tecnología",
+"gancho": "¿Sabías que tu cámara no toma una foto? ¡Toma varias y las mezcla!",
+"corto": [
+"¿Sabías que tu cámara no toma una foto?",
+"¡Toma varias y las mezcla!",
+"La luz entra por un lente diminuto y cae en un sensor con millones de puntitos.",
+"Antes de que presiones, ya estaba tomando fotos: unas oscuras, otras claras.",
+"Un chip las junta y se queda con lo mejor de cada una. ¡En una fracción de segundo!",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo una cámara del tamaño de un grano de arroz toma fotos increíbles?",
+"¡El secreto no está solo en el lente!",
+"Miremos el plano. Tiene un grupo de lentes, un filtro, un sensor de imagen, y un procesador que trabaja la foto.",
+"Los lentes juntan la luz y la enfocan sobre el sensor. Un pequeño motor los mueve para enfocar, y en muchos celulares, un estabilizador compensa el temblor de tu mano.",
+"El sensor tiene millones de fotodiodos, uno por píxel. Cada uno convierte la luz en una pequeña carga eléctrica: más luz, más carga.",
+"Pero el sensor no ve colores. Encima tiene un mosaico de filtros rojos, verdes y azules. El procesador mezcla los vecinos para calcular el color de cada punto.",
+"Aquí viene lo moderno. Mientras apuntas, la cámara ya está tomando fotos sin parar. Cuando presionas, usa varias: unas cortas para las luces, otras largas para las sombras.",
+"El procesador alinea esas fotos, quita el ruido y combina lo mejor de cada una. Así logra detalles en el cielo y en las sombras a la vez. Esto se llama fotografía computacional.",
+"En el modo noche hace lo mismo durante varios segundos. Junta tanta luz que parece de día.",
+"En resumen: el lente enfoca, el sensor mide la luz, y el procesador mezcla varias fotos en una.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo una cámara del tamaño de un grano de arroz toma fotos increíbles? ¡El secreto no está solo en el lente!"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Tiene un grupo de lentes, un filtro, un sensor de imagen, y un procesador que trabaja la foto."
+},
+{
+"cue": "lente",
+"nombre": "Lente",
+"texto": "Los lentes juntan la luz y la enfocan sobre el sensor. Un pequeño motor los mueve para enfocar, y en muchos celulares, un estabilizador compensa el temblor de tu mano."
+},
+{
+"cue": "sensor",
+"nombre": "Sensor",
+"texto": "El sensor tiene millones de fotodiodos, uno por píxel. Cada uno convierte la luz en una pequeña carga eléctrica: más luz, más carga."
+},
+{
+"cue": "color",
+"nombre": "Color",
+"texto": "Pero el sensor no ve colores. Encima tiene un mosaico de filtros rojos, verdes y azules. El procesador mezcla los vecinos para calcular el color de cada punto."
+},
+{
+"cue": "rafaga",
+"nombre": "Ráfaga",
+"texto": "Aquí viene lo moderno. Mientras apuntas, la cámara ya está tomando fotos sin parar. Cuando presionas, usa varias: unas cortas para las luces, otras largas para las sombras."
+},
+{
+"cue": "fusion",
+"nombre": "Fusión",
+"texto": "El procesador alinea esas fotos, quita el ruido y combina lo mejor de cada una. Así logra detalles en el cielo y en las sombras a la vez. Esto se llama fotografía computacional."
+},
+{
+"cue": "noche",
+"nombre": "Noche",
+"texto": "En el modo noche hace lo mismo durante varios segundos. Junta tanta luz que parece de día."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el lente enfoca, el sensor mide la luz, y el procesador mezcla varias fotos en una."
+}
+]
+},
+{
+"id": "bateria_litio",
+"n": 18,
+"titulo": "La batería de litio",
+"cat": "Tecnología",
+"gancho": "¿Por qué tu batería dura menos cada año?",
+"corto": [
+"¿Por qué tu batería dura menos cada año?",
+"Adentro, unas partículas de litio viajan de lado a lado. Al cargar van para allá, al usar el celular regresan.",
+"Pero en cada viaje… algunas se quedan atrapadas para siempre.",
+"El calor y tenerla siempre al cien por ciento la gastan más rápido.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo guarda energía la batería de tu celular, y por qué se gasta con el tiempo?",
+"Miremos el plano de una celda. Tiene dos electrodos: el ánodo, de grafito, y el cátodo, de un óxido con litio. Entre ellos hay un separador y un líquido llamado electrolito.",
+"Al cargar, el cargador empuja electrones hacia el ánodo por el cable. Al mismo tiempo, los iones de litio cruzan el electrolito y se meten entre las capas del grafito. Así se guarda la energía.",
+"Al usar el celular, pasa al revés. Los iones regresan al cátodo por dentro, y los electrones viajan por fuera, a través del circuito del celular. Esa corriente lo hace funcionar.",
+"El separador es una lámina con poros diminutos: deja pasar los iones pero evita que los electrodos se toquen. Si se tocan, hay un cortocircuito.",
+"Con cada ciclo, algunos iones de litio quedan atrapados en una capa que crece sobre el grafito. Hay menos litio disponible, y la batería guarda menos energía. Después de unos cientos de ciclos, es normal que quede cerca del ochenta por ciento.",
+"El calor acelera ese desgaste, y también pasar mucho tiempo al cien por ciento o en cero. Por eso muchos celulares limitan la carga al ochenta por ciento.",
+"En resumen: los iones de litio viajan entre dos electrodos, los electrones mueven tu celular, y con el tiempo, el litio se va atrapando.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo guarda energía la batería de tu celular, y por qué se gasta con el tiempo?"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano de una celda. Tiene dos electrodos: el ánodo, de grafito, y el cátodo, de un óxido con litio. Entre ellos hay un separador y un líquido llamado electrolito."
+},
+{
+"cue": "carga",
+"nombre": "Carga",
+"texto": "Al cargar, el cargador empuja electrones hacia el ánodo por el cable. Al mismo tiempo, los iones de litio cruzan el electrolito y se meten entre las capas del grafito. Así se guarda la energía."
+},
+{
+"cue": "descarga",
+"nombre": "Descarga",
+"texto": "Al usar el celular, pasa al revés. Los iones regresan al cátodo por dentro, y los electrones viajan por fuera, a través del circuito del celular. Esa corriente lo hace funcionar."
+},
+{
+"cue": "separador",
+"nombre": "Separador",
+"texto": "El separador es una lámina con poros diminutos: deja pasar los iones pero evita que los electrodos se toquen. Si se tocan, hay un cortocircuito."
+},
+{
+"cue": "desgaste",
+"nombre": "Desgaste",
+"texto": "Con cada ciclo, algunos iones de litio quedan atrapados en una capa que crece sobre el grafito. Hay menos litio disponible, y la batería guarda menos energía. Después de unos cientos de ciclos, es normal que quede cerca del ochenta por ciento."
+},
+{
+"cue": "consejo",
+"nombre": "Consejo",
+"texto": "El calor acelera ese desgaste, y también pasar mucho tiempo al cien por ciento o en cero. Por eso muchos celulares limitan la carga al ochenta por ciento."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: los iones de litio viajan entre dos electrodos, los electrones mueven tu celular, y con el tiempo, el litio se va atrapando."
+}
+]
+},
+{
+"id": "semaforo",
+"n": 19,
+"titulo": "El semáforo",
+"cat": "Transporte",
+"gancho": "¿Quién decide cuánto dura la luz roja?",
+"corto": [
+"¿Quién decide cuánto dura la luz roja?",
+"En muchos cruces, una caja sigue un plan fijo según la hora.",
+"En otros, sensores en la pista detectan los carros… ¡y cambian la luz!",
+"Y si están sincronizados, vas a la velocidad justa y te tocan todos en verde. ¡La ola verde!",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Por qué a veces esperas en rojo y no viene nadie?",
+"¿Quién programa los semáforos?",
+"Miremos el plano de un cruce. Hay semáforos en cada acceso, un controlador en una caja al costado de la pista, y a veces sensores en el pavimento o cámaras.",
+"El controlador reparte el tiempo en un ciclo: verde para una calle, amarillo, rojo para todos un instante, y luego verde para la otra. Ese rojo total da tiempo a vaciar el cruce.",
+"El amarillo no es decorativo. Dura entre tres y cinco segundos, según la velocidad de la vía, para que alcances a frenar o terminar de cruzar.",
+"En muchos cruces, el plan es fijo y cambia según la hora del día: en hora punta, la avenida principal recibe más verde.",
+"En cruces más modernos, espiras metálicas bajo el asfalto o cámaras detectan los carros. Si no viene nadie por una calle, el controlador le quita el verde.",
+"Además, los semáforos de una avenida pueden coordinarse. Si vas a la velocidad indicada, encuentras todos en verde: es la ola verde.",
+"Un dato: el primer semáforo eléctrico para carros se instaló en Cleveland, Estados Unidos, en mil novecientos catorce.",
+"En resumen: un controlador reparte el tiempo, los sensores lo ajustan, y la coordinación crea olas verdes.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Por qué a veces esperas en rojo y no viene nadie? ¿Quién programa los semáforos?"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano de un cruce. Hay semáforos en cada acceso, un controlador en una caja al costado de la pista, y a veces sensores en el pavimento o cámaras."
+},
+{
+"cue": "ciclo",
+"nombre": "Ciclo",
+"texto": "El controlador reparte el tiempo en un ciclo: verde para una calle, amarillo, rojo para todos un instante, y luego verde para la otra. Ese rojo total da tiempo a vaciar el cruce."
+},
+{
+"cue": "amarillo",
+"nombre": "Amarillo",
+"texto": "El amarillo no es decorativo. Dura entre tres y cinco segundos, según la velocidad de la vía, para que alcances a frenar o terminar de cruzar."
+},
+{
+"cue": "temporizador",
+"nombre": "Temporizador",
+"texto": "En muchos cruces, el plan es fijo y cambia según la hora del día: en hora punta, la avenida principal recibe más verde."
+},
+{
+"cue": "sensores",
+"nombre": "Sensores",
+"texto": "En cruces más modernos, espiras metálicas bajo el asfalto o cámaras detectan los carros. Si no viene nadie por una calle, el controlador le quita el verde."
+},
+{
+"cue": "ola",
+"nombre": "Ola",
+"texto": "Además, los semáforos de una avenida pueden coordinarse. Si vas a la velocidad indicada, encuentras todos en verde: es la ola verde."
+},
+{
+"cue": "historia",
+"nombre": "Historia",
+"texto": "Un dato: el primer semáforo eléctrico para carros se instaló en Cleveland, Estados Unidos, en mil novecientos catorce."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: un controlador reparte el tiempo, los sensores lo ajustan, y la coordinación crea olas verdes."
+}
+]
+},
+{
+"id": "tren_electrico",
+"n": 20,
+"titulo": "El tren eléctrico",
+"cat": "Transporte",
+"gancho": "¿Sabías que este tren frena… y fabrica electricidad?",
+"corto": [
+"¿Sabías que este tren frena… y fabrica electricidad?",
+"Toma la energía de un cable de arriba, la catenaria.",
+"Pero al frenar, sus motores giran al revés y se vuelven generadores.",
+"¡Esa energía vuelve al cable y la usa otro tren que está arrancando!",
+"El metro de Lima, por ejemplo, también toma su energía de una catenaria.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo mueve un tren a cientos de personas sin quemar combustible?",
+"¡Y tiene un truco: al frenar, genera electricidad!",
+"Miremos el plano. Están las subestaciones, la catenaria, que es el cable aéreo, el pantógrafo sobre el techo, los motores en las ruedas, y los rieles, que cierran el circuito.",
+"Las subestaciones toman electricidad de la red y la transforman a la tensión que usa el tren.",
+"Esa electricidad viaja por la catenaria. El pantógrafo, el brazo articulado del techo, la toca y la lleva al tren. La corriente regresa por las ruedas y los rieles.",
+"Dentro, unos equipos electrónicos controlan cuánta energía va a los motores. Más energía, más fuerza para acelerar.",
+"Al frenar, el control invierte el papel de los motores: las ruedas los hacen girar y se convierten en generadores. Eso frena el tren y produce electricidad. Se llama frenado regenerativo.",
+"Esa electricidad vuelve a la catenaria. Si cerca hay otro tren arrancando, la aprovecha. Así se ahorra una buena parte de la energía.",
+"La Línea uno del metro de Lima, por ejemplo, también toma su energía de una catenaria. En un metro, con muchas paradas, cada frenada es energía que se puede recuperar.",
+"En resumen: la catenaria lleva la energía, los motores mueven el tren, y al frenar, la devuelven a la red.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo mueve un tren a cientos de personas sin quemar combustible? ¡Y tiene un truco: al frenar, genera electricidad!"
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Miremos el plano. Están las subestaciones, la catenaria, que es el cable aéreo, el pantógrafo sobre el techo, los motores en las ruedas, y los rieles, que cierran el circuito."
+},
+{
+"cue": "subestacion",
+"nombre": "Subestación",
+"texto": "Las subestaciones toman electricidad de la red y la transforman a la tensión que usa el tren."
+},
+{
+"cue": "catenaria",
+"nombre": "Catenaria",
+"texto": "Esa electricidad viaja por la catenaria. El pantógrafo, el brazo articulado del techo, la toca y la lleva al tren. La corriente regresa por las ruedas y los rieles."
+},
+{
+"cue": "motor",
+"nombre": "Motor",
+"texto": "Dentro, unos equipos electrónicos controlan cuánta energía va a los motores. Más energía, más fuerza para acelerar."
+},
+{
+"cue": "frenado",
+"nombre": "Frenado",
+"texto": "Al frenar, el control invierte el papel de los motores: las ruedas los hacen girar y se convierten en generadores. Eso frena el tren y produce electricidad. Se llama frenado regenerativo."
+},
+{
+"cue": "devuelve",
+"nombre": "Devuelve",
+"texto": "Esa electricidad vuelve a la catenaria. Si cerca hay otro tren arrancando, la aprovecha. Así se ahorra una buena parte de la energía."
+},
+{
+"cue": "lima",
+"nombre": "Lima",
+"texto": "La Línea uno del metro de Lima, por ejemplo, también toma su energía de una catenaria. En un metro, con muchas paradas, cada frenada es energía que se puede recuperar."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: la catenaria lleva la energía, los motores mueven el tren, y al frenar, la devuelven a la red."
+}
+]
+}
+];

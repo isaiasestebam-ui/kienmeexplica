@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Kien me explica? · Cómo funcionan las cosas</title>
+<meta name="description" content="Videos, planos y simuladores 3D que explican cómo funcionan las cosas por dentro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fira+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: curioso y directo, como un amigo que desarma aparatos.
+   IDEA: un manual técnico de taller, con planos azules y la tapa abierta.
+   PICTURE: el simulador 3D funcionando, grande, en la primera pantalla.
+   COLOUR and TYPE: noche azul #151a22, plano #0f3a66, amarillo #ffd23f; Anton para títulos, Fira Sans para texto.
+   LAYOUT: cabecera con simulador, filtros, rejilla de temas; cada tema en su vista (#id). */
+:root{color-scheme:dark;--bg:#151a22;--bg2:#1d2430;--plano:#0f3a66;--ink:#eef2f7;--mute:#9aa7b8;--acc:#ffd23f;--rojo:#e0453c;--linea:#2c3646}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+button{font:inherit;cursor:pointer}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.marca{font-family:Anton,Impact,sans-serif;letter-spacing:.02em;color:var(--acc);text-decoration:none;font-size:22px;white-space:nowrap}
+header.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(5vw,16px);background:rgba(21,26,34,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--linea)}
+header.top a.btnyt{flex:none;font-weight:600;font-size:14px;color:var(--ink);background:var(--rojo);padding:8px 14px;border-radius:999px;text-decoration:none;white-space:nowrap}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,48px);align-items:center;background:linear-gradient(var(--plano),#0b2c4e);background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:32px 32px;background-color:var(--plano)}
+.hero h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(44px,8vw,88px);line-height:1;margin:0;color:var(--acc);text-wrap:balance}
+.hero p{font-size:clamp(17px,2.2vw,20px);max-width:34ch;margin:14px 0 22px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--linea);background:var(--bg2);color:var(--ink);font-weight:600;text-decoration:none}
+.btn.acc{background:var(--acc);color:#1a1a1a;border-color:var(--acc)}
+.btn:focus-visible,.chip:focus-visible,.card:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.sim{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:#151a22;border:1px solid rgba(255,255,255,.18)}
+.sim iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.sim .pista{position:absolute;left:10px;bottom:10px;font-size:13px;background:rgba(0,0,0,.55);padding:4px 10px;border-radius:999px;pointer-events:none}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.chip{min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--linea);background:transparent;color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--acc);color:#1a1a1a;border-color:var(--acc)}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:14px;background:var(--bg2);border:1px solid var(--linea);color:var(--ink);text-decoration:none;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--acc)}
+.card .num{font-family:Anton,Impact,sans-serif;font-size:28px;color:var(--acc);line-height:1}
+.card h3{margin:0;font-size:20px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.tag{align-self:flex-start;font-size:12px;padding:3px 10px;border-radius:999px;background:rgba(255,210,63,.14);color:var(--acc)}
+.tema h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(36px,6vw,60px);line-height:1.05;margin:6px 0 8px;color:var(--acc)}
+.gancho{font-size:clamp(18px,2.4vw,22px);max-width:46ch;margin:0 0 20px}
+.videos{display:grid;grid-template-columns:minmax(0,.42fr) minmax(0,1fr);gap:16px;align-items:start}
+.vid{border-radius:14px;overflow:hidden;background:#0d1117;border:1px solid var(--linea)}
+.vid video{display:block;width:100%;background:#000}
+.vid .cap{padding:8px 12px;font-size:14px;color:var(--mute);display:flex;justify-content:space-between;gap:8px}
+.falta{display:grid;place-items:center;text-align:center;color:var(--mute);padding:24px;font-size:14px}
+.vert{aspect-ratio:9/16}.hor{aspect-ratio:16/9}
+h3.sec{font-size:22px;margin:34px 0 12px}
+.pasos{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.paso{min-height:40px;padding:8px 12px;border-radius:10px;border:1px solid var(--linea);background:var(--bg2);color:var(--ink);font-size:14px}
+.paso.on{border-color:var(--acc);color:var(--acc)}
+.subt{min-height:3.2em;margin:10px 0 0;font-size:17px;max-width:70ch}
+details{background:var(--bg2);border:1px solid var(--linea);border-radius:12px;padding:12px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+details ol{padding-left:22px;margin:10px 0}
+details li{margin:6px 0}
+.fila{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--linea)}
+.oculto{display:none}
+.card.bloq{opacity:.55;cursor:default}.card.bloq:hover{transform:none;border-color:var(--linea)}
+.card .fecha{font-size:13px;color:var(--acc);font-weight:600}
+.yt{position:relative;width:100%;background:#000}.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.estreno{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:var(--mute);margin:0 0 14px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.videos{grid-template-columns:minmax(0,1fr)}.videos .vid:first-child{max-width:320px;width:100%;margin:0 auto}.tema .sim{aspect-ratio:4/5}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="marca" href="#">¿KIEN ME EXPLICA?</a>
+  <a class="btnyt" href="https://www.youtube.com/@KienMeExplica" target="_blank" rel="noopener">Suscríbete en YouTube</a>
+</header>
+
+<main id="inicio">
+  <section class="band hero">
+    <div>
+      <h1>¿Cómo funcionan las cosas por dentro?</h1>
+      <p>Abrimos aparatos, edificios y máquinas con videos cortos, planos y simuladores 3D. Todo explicado en simple.</p>
+      <div class="fila"><a class="btn acc" id="ctaUltimo" href="#temas">Ver el último estreno</a><a class="btn" href="#temas">Ver los 20 temas</a></div>
+    </div>
+    <div class="sim"><iframe id="simHero" title="Simulador 3D del microondas" loading="lazy"></iframe><span class="pista">Arrastra para girar</span></div>
+  </section>
+  <section class="band" id="temas">
+    <div class="filtros" id="filtros"></div>
+    <div class="rejilla" id="rejilla"></div>
+  </section>
+</main>
+
+<main id="vistaTema" class="oculto band tema">
+  <a href="#temas">← Todos los temas</a>
+  <div id="cabTema"></div>
+  <div class="videos">
+    <div class="vid"><div id="vidCorto"></div><div class="cap"><span>Reel · vertical</span><span id="durC"></span></div></div>
+    <div class="vid"><div id="vidLargo"></div><div class="cap"><span>Versión detallada</span><span id="durL"></span></div></div>
+  </div>
+  <h3 class="sec">Simulador 3D y plano</h3>
+  <div class="fila">
+    <button class="btn acc" id="btnVoz">▶ Escuchar explicación</button>
+    <button class="btn" id="btnPlano">Ver plano</button>
+  </div>
+  <div class="pasos" id="pasos"></div>
+  <div class="sim"><iframe id="simTema" title="Simulador 3D"></iframe><span class="pista">Arrastra para girar · toca un paso</span></div>
+  <p class="subt" id="subt"></p>
+  <h3 class="sec">Guiones</h3>
+  <details><summary>Reel corto</summary><ol id="gCorto"></ol><button class="btn" data-copiar="gCorto">Copiar guion</button></details>
+  <details><summary>Versión detallada</summary><ol id="gLargo"></ol><button class="btn" data-copiar="gLargo">Copiar guion</button></details>
+</main>
+
+<footer class="band">
+  <p><strong class="marca" style="font-size:18px">¿KIEN ME EXPLICA?</strong> · Cómo funcionan las cosas. Si te gustó, dale like, suscríbete y comenta qué quieres que abramos.</p>
+  <p>Las cifras son de divulgación y están redondeadas. La voz del simulador usa la voz de tu navegador.</p>
+</footer>
+
+<script src="js/datos.js"></script>
+<script src="js/calendario.js"></script>
+<script>
+{
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const CAL = Object.fromEntries((window.CALENDARIO || []).map(c => [c.id, c]));
+  const TODOS = window.TEMAS || [];
+  const estreno = id => { const c = CAL[id]; return c ? new Date(`${c.fecha}T${c.hora || '19:00'}:00-05:00`) : new Date(0); };
+  const libre = id => Date.now() >= estreno(id).getTime();
+  const fechaTxt = d => d.toLocaleDateString('es-PE', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'America/Lima' }) + ' · ' + d.toLocaleTimeString('es-PE', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Lima' });
+  const T = TODOS;
+  const CATS = ['Todos', 'Casa', 'Tecnología', 'Transporte', 'Construcción'];
+  let filtro = 'Todos';
+  try { filtro = localStorage.getItem('pd-filtro') || 'Todos'; } catch (e) {}
+
+  function pintarFiltros() {
+    $('#filtros').innerHTML = CATS.map(c => `<button class="chip" aria-pressed="${c === filtro}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+    $('#rejilla').innerHTML = T.filter(t => filtro === 'Todos' || t.cat === filtro).map(t => libre(t.id) ? `
+      <a class="card" href="#${esc(t.id)}"><span class="num">${String(t.n).padStart(2, '0')}</span><h3>${esc(t.titulo)}</h3><p>${esc(t.gancho)}</p><span class="tag">${esc(t.cat)}</span></a>` : `
+      <div class="card bloq" aria-disabled="true"><span class="num">${String(t.n).padStart(2, '0')}</span><h3>${esc(t.titulo)}</h3><p>Próximo estreno en YouTube.</p><span class="fecha">Se libera el ${esc(fechaTxt(estreno(t.id)))}</span></div>`).join('');
+  }
+  $('#filtros').addEventListener('click', ev => {
+    const b = ev.target.closest('[data-cat]'); if (!b) return;
+    filtro = b.dataset.cat; try { localStorage.setItem('pd-filtro', filtro); } catch (e) {}
+    pintarFiltros();
+  });
+
+  // ---------- voz en off (Web Speech) ----------
+  const voz = window.speechSynthesis;
+  let vozES = null, hablando = false;
+  function elegirVoz() {
+    const vs = voz ? voz.getVoices() : [];
+    vozES = vs.find(v => /es[-_](PE|419|MX|US|CO|AR)/i.test(v.lang)) || vs.find(v => /^es/i.test(v.lang)) || null;
+  }
+  if (voz) { elegirVoz(); voz.onvoiceschanged = elegirVoz; }
+  function parar() { if (voz) voz.cancel(); hablando = false; $('#btnVoz').textContent = '▶ Escuchar explicación'; }
+
+  // ---------- vista de tema ----------
+  let actual = null;
+  const sim = () => $('#simTema').contentWindow;
+  function irPaso(cue) {
+    try { sim().postMessage({ irA: cue }, '*'); } catch (e) {}
+    document.querySelectorAll('.paso').forEach(b => b.classList.toggle('on', b.dataset.cue === cue));
+  }
+  function video(id, tipo) {
+    const yt = (CAL[id] || {})['yt_' + tipo];
+    if (yt) return `<div class="yt ${tipo === 'corto' ? 'vert' : 'hor'}"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(yt)}" title="Video en YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+    const src = `videos/${id}_${tipo}.mp4`;
+    return `<video class="${tipo === 'corto' ? 'vert' : 'hor'}" src="${src}" controls playsinline preload="metadata" onerror="this.outerHTML='<div class=&quot;falta ${tipo === 'corto' ? 'vert' : 'hor'}&quot;>Video en preparación</div>'"></video>`;
+  }
+  function mostrarTema(t) {
+    actual = t; parar();
+    const c = CAL[t.id] || {}, ytUrl = c.yt_largo ? `https://www.youtube.com/watch?v=${encodeURIComponent(c.yt_largo)}` : (c.yt_corto ? `https://www.youtube.com/shorts/${encodeURIComponent(c.yt_corto)}` : '');
+    $('#cabTema').innerHTML = `<span class="tag">${esc(t.cat)} · ${String(t.n).padStart(2, '0')}</span><h2>${esc(t.titulo)}</h2><p class="gancho">${esc(t.gancho)}</p><p class="estreno">Estrenado el ${esc(fechaTxt(estreno(t.id)))}${ytUrl ? ` · <a href="${ytUrl}" target="_blank" rel="noopener">Ver en YouTube</a>` : ''}</p>`;
+    $('#vidCorto').innerHTML = video(t.id, 'corto'); $('#vidLargo').innerHTML = video(t.id, 'largo');
+    $('#pasos').innerHTML = t.pasos.map(p => `<button class="paso" data-cue="${esc(p.cue)}">${esc(p.nombre)}</button>`).join('');
+    $('#simTema').src = `video/escena.html?escena=${encodeURIComponent(t.id)}&interactivo=1&cue=intro`;
+    $('#subt').textContent = t.pasos[0] ? t.pasos[0].texto : '';
+    $('#gCorto').innerHTML = t.corto.map(x => `<li>${esc(x)}</li>`).join('');
+    $('#gLargo').innerHTML = t.largo.map(x => `<li>${esc(x)}</li>`).join('');
+    document.title = `${t.titulo} · ¿Kien me explica?`;
+  }
+  $('#pasos').addEventListener('click', ev => {
+    const b = ev.target.closest('.paso'); if (!b || !actual) return;
+    parar(); irPaso(b.dataset.cue);
+    const p = actual.pasos.find(x => x.cue === b.dataset.cue); $('#subt').textContent = p ? p.texto : '';
+  });
+  $('#btnPlano').addEventListener('click', () => { if (!actual) return; parar(); irPaso('plano'); const p = actual.pasos.find(x => x.cue === 'plano'); $('#subt').textContent = p ? p.texto : 'Vista de plano'; });
+  $('#btnVoz').addEventListener('click', () => {
+    if (!actual) return;
+    if (!voz) { $('#subt').textContent = 'Tu navegador no tiene voz. Lee el guion abajo.'; return; }
+    if (hablando) { parar(); return; }
+    hablando = true; $('#btnVoz').textContent = '■ Detener';
+    const pasos = actual.pasos.concat([{ cue: 'cierre', texto: 'Si te sirvió, dale like, suscríbete y comenta qué quieres que abramos en el próximo video.' }]);
+    pasos.forEach((p, i) => {
+      const u = new SpeechSynthesisUtterance(p.texto);
+      u.lang = vozES ? vozES.lang : 'es-PE'; if (vozES) u.voice = vozES; u.rate = 1.02; u.pitch = 1.05;
+      u.onstart = () => { irPaso(p.cue); $('#subt').textContent = p.texto; };
+      if (i === pasos.length - 1) u.onend = () => parar();
+      voz.speak(u);
+    });
+  });
+  document.querySelectorAll('[data-copiar]').forEach(b => b.addEventListener('click', async () => {
+    const txt = [...document.querySelectorAll('#' + b.dataset.copiar + ' li')].map(li => li.textContent).join('\n');
+    try { await navigator.clipboard.writeText(txt); b.textContent = 'Copiado'; } catch (e) { b.textContent = 'No se pudo copiar'; }
+    setTimeout(() => b.textContent = 'Copiar guion', 1600);
+  }));
+
+  // ---------- rutas por #id ----------
+  function ruta() {
+    const id = location.hash.slice(1);
+    let t = T.find(x => x.id === id);
+    if (t && !libre(t.id)) { t = null; history.replaceState(null, '', '#temas'); }
+    $('#inicio').classList.toggle('oculto', !!t); $('#vistaTema').classList.toggle('oculto', !t);
+    if (t) { mostrarTema(t); scrollTo(0, 0); }
+    else { parar(); document.title = '¿Kien me explica? · Cómo funcionan las cosas'; if (!$('#simHero').src) $('#simHero').src = 'video/escena.html?escena=microondas&interactivo=1&cue=ondas'; if (id) { const el = document.getElementById(id); if (el) el.scrollIntoView(); } }
+  }
+  addEventListener('hashchange', ruta);
+  const libres = T.filter(t => libre(t.id));
+  if (libres.length) { const u = libres[libres.length - 1]; $('#ctaUltimo').href = '#' + u.id; $('#ctaUltimo').textContent = 'Último estreno: ' + u.titulo; }
+  else { const p = T[0]; $('#ctaUltimo').textContent = 'Primer estreno: ' + fechaTxt(estreno(p.id)); }
+  setInterval(() => { pintarFiltros(); }, 60000);
+  pintarFiltros(); ruta();
+}
+</script>
+</body>
+</html>

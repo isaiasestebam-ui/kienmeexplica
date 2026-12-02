@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel de publicación · ¿Kien me explica?</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fira+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#151a22;--bg2:#1d2430;--ink:#eef2f7;--mute:#9aa7b8;--acc:#ffd23f;--linea:#2c3646}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Fira Sans",system-ui,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:20px 16px 60px}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;color:var(--acc);font-size:40px;margin:0 0 4px}
+h2{font-size:20px;margin:28px 0 10px}
+p.nota{color:var(--mute);margin:4px 0 16px}
+label{display:block;font-size:14px;color:var(--mute);margin:10px 0 4px}
+input,textarea{width:100%;font:16px "Fira Sans",sans-serif;background:#0e131a;color:var(--ink);border:1px solid var(--linea);border-radius:8px;padding:10px}
+textarea{min-height:120px}
+button{font:600 14px "Fira Sans",sans-serif;min-height:40px;padding:8px 14px;border-radius:8px;border:1px solid var(--linea);background:var(--bg2);color:var(--ink);cursor:pointer}
+button.acc{background:var(--acc);color:#1a1a1a;border-color:var(--acc)}
+.tema{background:var(--bg2);border:1px solid var(--linea);border-radius:12px;padding:14px 16px;margin:12px 0}
+.tema header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between}
+.tema h3{margin:0;font-size:19px}
+.fecha{color:var(--acc);font-weight:600;font-size:14px}
+.vid{border-top:1px solid var(--linea);margin-top:12px;padding-top:10px}
+.vid b{font-size:14px;color:var(--mute)}
+.campo{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+.campo pre{flex:1;margin:0;white-space:pre-wrap;background:#0e131a;border:1px solid var(--linea);border-radius:8px;padding:8px 10px;font:14px/1.45 "Fira Sans",sans-serif}
+.ids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+@media(max-width:600px){.ids{grid-template-columns:minmax(0,1fr)}.campo{flex-direction:column}.campo button{align-self:flex-end}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Panel de publicación</h1>
+  <p class="nota">Textos listos para YouTube y el archivo de calendario de la web. Este panel no se publica en ningún lado: es solo para ti.</p>
+
+  <h2>1. Tus datos</h2>
+  <label for="usuario">Usuario de GitHub (la web queda en usuario.github.io/kienmeexplica)</label>
+  <input id="usuario" placeholder="tuusuario" autocomplete="off">
+  <label for="handle">@ del canal de YouTube</label>
+  <input id="handle" value="@KienMeExplica" autocomplete="off">
+
+  <h2>2. Canal</h2>
+  <div class="campo"><pre id="descCanal"></pre><button data-c="descCanal">Copiar</button></div>
+
+  <h2>3. Videos (programa cada uno en YouTube para la fecha indicada)</h2>
+  <p class="nota">Sube el video, pega título, descripción y etiquetas, y prográmalo para la fecha y hora indicadas (hora de Lima). Luego copia su ID en las casillas.</p>
+  <div id="lista"></div>
+
+  <h2>4. Calendario para la web</h2>
+  <p class="nota">Cuando tengas los ID, copia este texto y reemplaza con él el archivo <b>js/calendario.js</b> de tu repositorio. Cada tema aparecerá en la web en la misma fecha y hora de su estreno en YouTube.</p>
+  <div class="campo"><pre id="calOut"></pre><button class="acc" data-c="calOut">Copiar calendario.js</button></div>
+</main>
+<script src="js/datos.js"></script>
+<script src="js/calendario.js"></script>
+<script>
+{
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const T = window.TEMAS || [], CAL = (window.CALENDARIO || []).map(c => ({ ...c }));
+  const porId = Object.fromEntries(CAL.map(c => [c.id, c]));
+  const guardar = () => { try { localStorage.setItem('pd-panel', JSON.stringify({ u: $('#usuario').value, h: $('#handle').value, ids: CAL.map(c => [c.id, c.yt_corto, c.yt_largo]) })); } catch (e) {} };
+  try { const g = JSON.parse(localStorage.getItem('pd-panel') || 'null'); if (g) { $('#usuario').value = g.u || ''; $('#handle').value = g.h || '@KienMeExplica'; (g.ids || []).forEach(([id, a, b]) => { if (porId[id]) { porId[id].yt_corto = a || porId[id].yt_corto; porId[id].yt_largo = b || porId[id].yt_largo; } }); } } catch (e) {}
+  const web = () => `https://${($('#usuario').value || 'tuusuario').trim()}.github.io/kienmeexplica/`;
+  const fechaTxt = c => new Date(`${c.fecha}T${c.hora}:00-05:00`).toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Lima' }) + ', ' + c.hora + ' (Lima)';
+  const TAGS = 'cómo funciona, quién me explica, kien me explica, por dentro, animación 3D, ciencia, ingeniería, tecnología, explicación sencilla, curiosidades, Perú, educación';
+  function textos(t, c) {
+    const url = web() + '#' + t.id, h = $('#handle').value.trim() || '@KienMeExplica';
+    const corto = {
+      titulo: `${t.corto[0].replace(/\s*$/, '')} #shorts`,
+      desc: `${t.gancho}\n\n▶ Explicación completa, simulador 3D y plano: ${url}\n${c.yt_largo ? '▶ Versión detallada: https://youtu.be/' + c.yt_largo + '\n' : ''}\nSuscríbete a ${h}: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts`,
+    };
+    const largo = {
+      titulo: `Cómo funciona ${t.titulo.charAt(0).toLowerCase() + t.titulo.slice(1)} por dentro | Animación 3D`,
+      desc: `${t.gancho}\n\nEn este video abrimos ${t.titulo.charAt(0).toLowerCase() + t.titulo.slice(1)} por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: ${url}\n${c.yt_corto ? '▶ Versión corta: https://youtube.com/shorts/' + c.yt_corto + '\n' : ''}\nCapítulos:\n${t.pasos.map(p => '· ' + p.nombre).join('\n')}\n\nSi te sirvió, dale like, suscríbete a ${h} y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria`,
+    };
+    return { corto, largo };
+  }
+  function pintar() {
+    $('#descCanal').textContent = `¿Cómo funcionan las cosas por dentro? En ¿Kien me explica? abrimos aparatos, edificios y máquinas con animaciones 3D y lo explicamos en simple, en español.\n\nCada tema tiene un Short de menos de un minuto y una versión detallada. Un tema nuevo cada 2 días.\n\nSimuladores 3D, planos y guiones de cada video: ${web()}\n\nIdeas para el próximo video: déjalas en los comentarios.`;
+    $('#lista').innerHTML = T.map(t => {
+      const c = porId[t.id], x = textos(t, c);
+      const bloque = (tipo, v, et) => `<div class="vid"><b>${et}</b>
+        <div class="campo"><pre id="t_${t.id}_${tipo}">${esc(v.titulo)}</pre><button data-c="t_${t.id}_${tipo}">Copiar título</button></div>
+        <div class="campo"><pre id="d_${t.id}_${tipo}">${esc(v.desc)}</pre><button data-c="d_${t.id}_${tipo}">Copiar descripción</button></div></div>`;
+      return `<section class="tema"><header><h3>${String(t.n).padStart(2, '0')}. ${esc(t.titulo)}</h3><span class="fecha">Estreno: ${esc(fechaTxt(c))}</span></header>
+        ${bloque('corto', x.corto, 'Short (vertical) · archivo ' + t.id + '_corto.mp4')}
+        ${bloque('largo', x.largo, 'Versión detallada (horizontal) · archivo ' + t.id + '_largo.mp4')}
+        <div class="campo"><pre id="g_${t.id}">${esc(TAGS + ', ' + t.titulo.toLowerCase())}</pre><button data-c="g_${t.id}">Copiar etiquetas</button></div>
+        <div class="ids"><div><label for="c_${t.id}">ID del Short</label><input id="c_${t.id}" data-id="${t.id}" data-k="yt_corto" value="${esc(c.yt_corto)}" placeholder="por ejemplo dQw4w9WgXcQ"></div>
+        <div><label for="l_${t.id}">ID de la versión detallada</label><input id="l_${t.id}" data-id="${t.id}" data-k="yt_largo" value="${esc(c.yt_largo)}" placeholder="por ejemplo dQw4w9WgXcQ"></div></div></section>`;
+    }).join('');
+    calendario();
+  }
+  function calendario() {
+    $('#calOut').textContent = '// Calendario de estrenos de ¿Kien me explica? (generado desde el panel).\nwindow.CALENDARIO = ' + JSON.stringify(CAL, null, 1) + ';\n';
+  }
+  const idDe = v => { const m = String(v).trim().match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/); return m ? m[1] : String(v).trim(); };
+  $('#lista').addEventListener('change', ev => {
+    const i = ev.target.closest('input[data-id]'); if (!i) return;
+    i.value = idDe(i.value); porId[i.dataset.id][i.dataset.k] = i.value; guardar(); pintar();
+  });
+  ['#usuario', '#handle'].forEach(s => $(s).addEventListener('change', () => { guardar(); pintar(); }));
+  document.addEventListener('click', async ev => {
+    const b = ev.target.closest('button[data-c]'); if (!b) return;
+    const txt = document.getElementById(b.dataset.c).textContent, antes = b.textContent;
+    try { await navigator.clipboard.writeText(txt); b.textContent = 'Copiado'; } catch (e) { b.textContent = 'No se pudo copiar'; }
+    setTimeout(() => b.textContent = antes, 1400);
+  });
+  pintar();
+}
+</script>
+</body>
+</html>
