@@ -236,5 +236,32 @@ window.CALENDARIO = [
   "yt_largo": "",
   "pub_corto": "2026-12-29T13:00:00-05:00",
   "pub_largo": "2026-12-29T19:00:00-05:00"
+ },
+ {
+  "id": "termostato_plancha",
+  "fecha": "2026-12-30",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2026-12-30T13:00:00-05:00",
+  "pub_largo": "2026-12-30T19:00:00-05:00"
+ },
+ {
+  "id": "tostadora",
+  "fecha": "2026-12-31",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2026-12-31T13:00:00-05:00",
+  "pub_largo": "2026-12-31T19:00:00-05:00"
+ },
+ {
+  "id": "extintor",
+  "fecha": "2027-01-01",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-01T13:00:00-05:00",
+  "pub_largo": "2027-01-01T19:00:00-05:00"
  }
 ];

@@ -1042,7 +1042,7 @@ window.TEMAS = [
 },
 {
 "cue": "presion",
-"nombre": "Presión",
+"nombre": "Gas a presión",
 "texto": "Llega a casi el doble de la presión normal. A esa presión, el agua hierve cerca de ciento veinte grados. Y a mayor temperatura, los alimentos se cocinan mucho más rápido."
 },
 {
@@ -1989,6 +1989,240 @@ window.TEMAS = [
 "cue": "resumen",
 "nombre": "Resumen",
 "texto": "En resumen: el driver prepara la corriente, el chip la convierte en luz azul, y el fósforo la vuelve blanca."
+}
+]
+},
+{
+"id": "termostato_plancha",
+"n": 27,
+"titulo": "La plancha",
+"cat": "Casa",
+"gancho": "¿Qué es ese clic que hace tu plancha?",
+"corto": [
+"¿Qué es ese clic que hace tu plancha?",
+"Dentro de la suela hay una resistencia que la calienta.",
+"Y cerca hay una lámina hecha de dos metales pegados. Con el calor, uno se estira más que el otro… y la lámina se dobla.",
+"Al doblarse, separa un contacto y corta la corriente: ¡clic! Cuando se enfría, vuelve a su sitio y conecta otra vez.",
+"La perilla solo decide cuánto tiene que doblarse antes de cortar.",
+"Dale like, suscríbete y comenta: ¿qué aparato abro mañana?"
+],
+"largo": [
+"¿Cómo sabe tu plancha cuándo dejar de calentar?",
+"Hoy abrimos la plancha por dentro.",
+"Mira el plano. Abajo, la suela de metal con una resistencia adentro. Encima, el termostato y su perilla. Y adelante, el depósito de agua.",
+"La resistencia es un alambre que se calienta cuando pasa la corriente. Está metida en la suela, que reparte ese calor de forma pareja.",
+"El control lo hace una pieza muy simple: una lámina bimetálica. Son dos metales distintos, pegados uno sobre otro.",
+"Con el calor, los dos se estiran, pero uno más que el otro. Como están pegados, la lámina no tiene otra salida que doblarse.",
+"Al doblarse lo suficiente, separa un contacto y la corriente se corta. La suela se enfría un poco, la lámina se endereza y vuelve a conectar. Ese es el clic que escuchas.",
+"¿Y la perilla? Mueve un tornillo que acerca o aleja el contacto. Para lino, la lámina debe doblarse mucho antes de cortar. Para sintéticos, corta mucho antes.",
+"El vapor es aún más simple. Unas gotas de agua caen del depósito sobre la suela caliente, hierven al instante y salen por los agujeros.",
+"Un dato: el lino se plancha cerca de doscientos grados, y las telas sintéticas alrededor de ciento diez. Por eso conviene empezar por las más delicadas.",
+"En resumen: la resistencia calienta, la lámina bimetálica prende y apaga, y el agua se vuelve vapor en la suela.",
+"Si te sirvió, dale like, suscríbete y comenta qué aparato abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo sabe tu plancha cuándo dejar de calentar? Hoy abrimos la plancha por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Abajo, la suela de metal con una resistencia adentro. Encima, el termostato y su perilla. Y adelante, el depósito de agua."
+},
+{
+"cue": "resistencia",
+"nombre": "Resistencia",
+"texto": "La resistencia es un alambre que se calienta cuando pasa la corriente. Está metida en la suela, que reparte ese calor de forma pareja."
+},
+{
+"cue": "bimetal",
+"nombre": "Lámina bimetálica",
+"texto": "El control lo hace una pieza muy simple: una lámina bimetálica. Son dos metales distintos, pegados uno sobre otro. Con el calor, los dos se estiran, pero uno más que el otro. Como están pegados, la lámina no tiene otra salida que doblarse."
+},
+{
+"cue": "ciclo",
+"nombre": "Ciclo",
+"texto": "Al doblarse lo suficiente, separa un contacto y la corriente se corta. La suela se enfría un poco, la lámina se endereza y vuelve a conectar. Ese es el clic que escuchas."
+},
+{
+"cue": "perilla",
+"nombre": "Perilla",
+"texto": "¿Y la perilla? Mueve un tornillo que acerca o aleja el contacto. Para lino, la lámina debe doblarse mucho antes de cortar. Para sintéticos, corta mucho antes."
+},
+{
+"cue": "vapor",
+"nombre": "Vapor",
+"texto": "El vapor es aún más simple. Unas gotas de agua caen del depósito sobre la suela caliente, hierven al instante y salen por los agujeros."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: el lino se plancha cerca de doscientos grados, y las telas sintéticas alrededor de ciento diez. Por eso conviene empezar por las más delicadas."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: la resistencia calienta, la lámina bimetálica prende y apaga, y el agua se vuelve vapor en la suela."
+}
+]
+},
+{
+"id": "tostadora",
+"n": 28,
+"titulo": "La tostadora",
+"cat": "Casa",
+"gancho": "¿Cómo sabe tu tostadora cuándo botar el pan?",
+"corto": [
+"¿Cómo sabe tu tostadora cuándo botar el pan?",
+"Cuando bajas la palanca, estiras un resorte.",
+"Y un electroimán la atrapa abajo.",
+"Se encienden unos alambres de nicrom, que se ponen al rojo y doran el pan.",
+"Un temporizador cuenta. Cuando termina, corta la corriente… y el imán se apaga.",
+"Sin imán, el resorte dispara el pan hacia arriba.",
+"Dale like, suscríbete y comenta: ¿qué aparato abro mañana?"
+],
+"largo": [
+"¿Qué pasa dentro de tu tostadora en esos dos minutos?",
+"Hoy abrimos la tostadora por dentro.",
+"Mira el plano. A los lados de cada ranura hay láminas con alambres. Abajo, un carro que sostiene el pan, unido a una palanca y a un resorte. Y a un costado, un electroimán y un temporizador.",
+"Todo empieza con tu mano. Al bajar la palanca, el carro desciende con el pan y el resorte se estira, guardando energía.",
+"Abajo, la palanca cierra el circuito. Eso enciende un electroimán que atrapa una placa metálica del carro y lo mantiene abajo.",
+"Al mismo tiempo, la corriente pasa por los alambres. Son de nicrom, una mezcla de níquel y cromo que aguanta estar al rojo sin derretirse ni oxidarse.",
+"A esa temperatura emiten radiación infrarroja, que calienta la superficie del pan sin tocarlo.",
+"Primero el pan pierde agua. Luego, sus azúcares y proteínas reaccionan con el calor: se doran y aparecen aromas nuevos. Es la misma reacción que dora la carne.",
+"Mientras tanto, un circuito temporizador cuenta. La perilla define cuánto. Al terminar, corta la corriente del electroimán.",
+"Sin imán, nada sujeta al carro. El resorte se recoge de golpe y el pan salta. Y como el circuito se abrió, los alambres se apagan.",
+"Un dato: la tostadora que expulsa el pan sola la inventó Charles Strite en mil novecientos diecinueve, cansado del pan quemado en el comedor de su fábrica.",
+"En resumen: la palanca y el imán sujetan el pan, el nicrom lo dora, y el temporizador suelta el resorte.",
+"Si te sirvió, dale like, suscríbete y comenta qué aparato abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Qué pasa dentro de tu tostadora en esos dos minutos? Hoy abrimos la tostadora por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. A los lados de cada ranura hay láminas con alambres. Abajo, un carro que sostiene el pan, unido a una palanca y a un resorte. Y a un costado, un electroimán y un temporizador."
+},
+{
+"cue": "palanca",
+"nombre": "Palanca",
+"texto": "Todo empieza con tu mano. Al bajar la palanca, el carro desciende con el pan y el resorte se estira, guardando energía."
+},
+{
+"cue": "iman",
+"nombre": "Electroimán",
+"texto": "Abajo, la palanca cierra el circuito. Eso enciende un electroimán que atrapa una placa metálica del carro y lo mantiene abajo."
+},
+{
+"cue": "nicrom",
+"nombre": "Alambres de nicrom",
+"texto": "Al mismo tiempo, la corriente pasa por los alambres. Son de nicrom, una mezcla de níquel y cromo que aguanta estar al rojo sin derretirse ni oxidarse. A esa temperatura emiten radiación infrarroja, que calienta la superficie del pan sin tocarlo."
+},
+{
+"cue": "tostado",
+"nombre": "Tostado",
+"texto": "Primero el pan pierde agua. Luego, sus azúcares y proteínas reaccionan con el calor: se doran y aparecen aromas nuevos. Es la misma reacción que dora la carne."
+},
+{
+"cue": "temporizador",
+"nombre": "Temporizador",
+"texto": "Mientras tanto, un circuito temporizador cuenta. La perilla define cuánto. Al terminar, corta la corriente del electroimán."
+},
+{
+"cue": "salto",
+"nombre": "El salto",
+"texto": "Sin imán, nada sujeta al carro. El resorte se recoge de golpe y el pan salta. Y como el circuito se abrió, los alambres se apagan."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: la tostadora que expulsa el pan sola la inventó Charles Strite en mil novecientos diecinueve, cansado del pan quemado en el comedor de su fábrica."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: la palanca y el imán sujetan el pan, el nicrom lo dora, y el temporizador suelta el resorte."
+}
+]
+},
+{
+"id": "extintor",
+"n": 29,
+"titulo": "El extintor",
+"cat": "Casa",
+"gancho": "¿Sabías que un extintor se vacía en menos de veinte segundos?",
+"corto": [
+"¿Sabías que un extintor se vacía en menos de veinte segundos?",
+"Adentro hay polvo… y un gas a presión que lo empuja.",
+"Primero jalas el seguro.",
+"Al apretar la palanca, se abre una válvula y el polvo sube por un tubo hasta la manguera.",
+"Y ojo: no apuntes a las llamas. Apunta a la base del fuego y barre de lado a lado.",
+"Dale like, suscríbete y comenta: ¿sabías usarlo?"
+],
+"largo": [
+"¿Qué hay dentro de un extintor… y cómo apaga el fuego?",
+"Hoy abrimos el extintor por dentro.",
+"Mira el plano. Es un cilindro de acero. Abajo tiene polvo químico; arriba, gas a presión. Un tubo, llamado sifón, baja casi hasta el fondo. Y en el cabezal están la válvula, las palancas, el seguro y el manómetro.",
+"El gas suele ser nitrógeno. Está comprimido y empuja al polvo en todas direcciones. Pero mientras la válvula esté cerrada, no tiene por dónde salir.",
+"El seguro es un pasador que traba la palanca para que no se dispare por accidente. Lo primero es jalarlo.",
+"Al apretar, la palanca empuja un vástago que abre la válvula. Ahora sí hay salida: el gas empuja el polvo hacia abajo, y el polvo sube por el sifón y sale por la manguera.",
+"¿Y cómo apaga? El fuego necesita combustible, oxígeno y calor, y una reacción en cadena que lo mantiene vivo. El polvo cubre el material y corta esa reacción.",
+"La técnica importa. Apunta a la base del fuego, no a las llamas, y barre de lado a lado, a unos dos o tres metros de distancia.",
+"Un dato: un extintor portátil se descarga en unos diez a veinte segundos. Y mira el manómetro: si la aguja no está en la zona verde, ya no sirve.",
+"En resumen: el gas a presión empuja el polvo, el polvo sube por el sifón, y corta la reacción del fuego.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Qué hay dentro de un extintor… y cómo apaga el fuego? Hoy abrimos el extintor por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Es un cilindro de acero. Abajo tiene polvo químico; arriba, gas a presión. Un tubo, llamado sifón, baja casi hasta el fondo. Y en el cabezal están la válvula, las palancas, el seguro y el manómetro."
+},
+{
+"cue": "presion",
+"nombre": "Gas a presión",
+"texto": "El gas suele ser nitrógeno. Está comprimido y empuja al polvo en todas direcciones. Pero mientras la válvula esté cerrada, no tiene por dónde salir."
+},
+{
+"cue": "seguro",
+"nombre": "El seguro",
+"texto": "El seguro es un pasador que traba la palanca para que no se dispare por accidente. Lo primero es jalarlo."
+},
+{
+"cue": "palanca",
+"nombre": "Palanca",
+"texto": "Al apretar, la palanca empuja un vástago que abre la válvula. Ahora sí hay salida: el gas empuja el polvo hacia abajo, y el polvo sube por el sifón y sale por la manguera."
+},
+{
+"cue": "polvo",
+"nombre": "El polvo",
+"texto": "¿Y cómo apaga? El fuego necesita combustible, oxígeno y calor, y una reacción en cadena que lo mantiene vivo. El polvo cubre el material y corta esa reacción."
+},
+{
+"cue": "tecnica",
+"nombre": "Cómo usarlo",
+"texto": "La técnica importa. Apunta a la base del fuego, no a las llamas, y barre de lado a lado, a unos dos o tres metros de distancia."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: un extintor portátil se descarga en unos diez a veinte segundos. Y mira el manómetro: si la aguja no está en la zona verde, ya no sirve."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el gas a presión empuja el polvo, el polvo sube por el sifón, y corta la reacción del fuego."
 }
 ]
 }
