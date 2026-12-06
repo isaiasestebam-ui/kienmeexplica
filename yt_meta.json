@@ -1,8 +1,9 @@
 {
  "microondas_corto": {
   "titulo": "¿Sabías que tu microondas no calienta la comida? #shorts",
-  "desc": "¿Sabías que tu microondas no calienta la comida? ¡La hace bailar!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#microondas\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-03"
+  "desc": "▶ Video completo en YouTube: https://youtu.be/yCHyPy6IRR4\n\n¿Sabías que tu microondas no calienta la comida? ¡La hace bailar!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#microondas\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-03",
+  "largo": "microondas_largo"
  },
  "microondas_largo": {
   "titulo": "Cómo funciona el microondas por dentro | Animación 3D",
@@ -11,8 +12,9 @@
  },
  "refrigeradora_corto": {
   "titulo": "¿Y si te digo que tu refri no fabrica frío? #shorts",
-  "desc": "¿Y si te digo que tu refri no fabrica frío? ¡Lo que hace es robar calor!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#refrigeradora\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-05"
+  "desc": "▶ Video completo en YouTube: https://youtu.be/TgrQ72ROszs\n\n¿Y si te digo que tu refri no fabrica frío? ¡Lo que hace es robar calor!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#refrigeradora\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-05",
+  "largo": "refrigeradora_largo"
  },
  "refrigeradora_largo": {
   "titulo": "Cómo funciona la refrigeradora por dentro | Animación 3D",
@@ -21,8 +23,9 @@
  },
  "pantalla_tactil_corto": {
   "titulo": "¿Por qué tu celular te ignora cuando usas guantes? #shorts",
-  "desc": "¿Por qué tu celular te ignora cuando usas guantes?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#pantalla_tactil\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-07"
+  "desc": "▶ Video completo en YouTube: https://youtu.be/CuVecjRcXDI\n\n¿Por qué tu celular te ignora cuando usas guantes?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#pantalla_tactil\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-07",
+  "largo": "pantalla_tactil_largo"
  },
  "pantalla_tactil_largo": {
   "titulo": "Cómo funciona la pantalla táctil por dentro | Animación 3D",
@@ -31,8 +34,9 @@
  },
  "gps_corto": {
   "titulo": "¿Sabías que tu celular nunca le dice al satélite dónde estás? #shorts",
-  "desc": "¿Sabías que tu celular nunca le dice al satélite dónde estás? ¡Solo escucha!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#gps\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-09"
+  "desc": "▶ Video completo en YouTube: https://youtu.be/ntDgyNVR5v8\n\n¿Sabías que tu celular nunca le dice al satélite dónde estás? ¡Solo escucha!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#gps\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-09",
+  "largo": "gps_largo"
  },
  "gps_largo": {
   "titulo": "Cómo funciona el GPS por dentro | Animación 3D",
@@ -41,8 +45,9 @@
  },
  "codigo_qr_corto": {
   "titulo": "¿Sabías que puedes romper un pedazo de un código QR… y sigue funcionando? #shorts",
-  "desc": "¿Sabías que puedes romper un pedazo de un código QR… y sigue funcionando?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#codigo_qr\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-11"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que puedes romper un pedazo de un código QR… y sigue funcionando?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#codigo_qr\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-11",
+  "largo": "codigo_qr_largo"
  },
  "codigo_qr_largo": {
   "titulo": "Cómo funciona el código QR por dentro | Animación 3D",
@@ -51,8 +56,9 @@
  },
  "audifonos_corto": {
   "titulo": "¿Cómo borran el ruido estos audífonos? #shorts",
-  "desc": "¿Cómo borran el ruido estos audífonos? ¡Con más ruido!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#audifonos\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-13"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo borran el ruido estos audífonos? ¡Con más ruido!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#audifonos\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-13",
+  "largo": "audifonos_largo"
  },
  "audifonos_largo": {
   "titulo": "Cómo funciona audífonos con cancelación de ruido por dentro | Animación 3D",
@@ -61,8 +67,9 @@
  },
  "cables_submarinos_corto": {
   "titulo": "¿Crees que internet está en la nube? #shorts",
-  "desc": "¿Crees que internet está en la nube? ¡Pues está en el fondo del mar!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#cables_submarinos\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-15"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Crees que internet está en la nube? ¡Pues está en el fondo del mar!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#cables_submarinos\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-15",
+  "largo": "cables_submarinos_largo"
  },
  "cables_submarinos_largo": {
   "titulo": "Cómo funciona internet y los cables submarinos por dentro | Animación 3D",
@@ -71,8 +78,9 @@
  },
  "avion_corto": {
   "titulo": "¿Cómo flotan trescientas toneladas en el aire? #shorts",
-  "desc": "¿Cómo flotan trescientas toneladas en el aire?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#avion\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-17"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo flotan trescientas toneladas en el aire?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#avion\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-17",
+  "largo": "avion_largo"
  },
  "avion_largo": {
   "titulo": "Cómo funciona el avión por dentro | Animación 3D",
@@ -81,8 +89,9 @@
  },
  "ascensor_corto": {
   "titulo": "¿Qué pasa si se rompe el cable del ascensor? #shorts",
-  "desc": "¿Qué pasa si se rompe el cable del ascensor? ¡Nada! Y no es suerte.\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#ascensor\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-19"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Qué pasa si se rompe el cable del ascensor? ¡Nada! Y no es suerte.\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#ascensor\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-19",
+  "largo": "ascensor_largo"
  },
  "ascensor_largo": {
   "titulo": "Cómo funciona el ascensor por dentro | Animación 3D",
@@ -91,8 +100,9 @@
  },
  "concreto_armado_corto": {
   "titulo": "¿Sabías que el concreto es fuerte… solo a medias? #shorts",
-  "desc": "¿Sabías que el concreto es fuerte… solo a medias?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#concreto_armado\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-21"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que el concreto es fuerte… solo a medias?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#concreto_armado\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-21",
+  "largo": "concreto_armado_largo"
  },
  "concreto_armado_largo": {
   "titulo": "Cómo funciona el concreto armado por dentro | Animación 3D",
@@ -101,8 +111,9 @@
  },
  "antisismico_corto": {
   "titulo": "¿Y si un edificio no peleara con el sismo… sino que lo esquivara? #shorts",
-  "desc": "¿Y si un edificio no peleara con el sismo… sino que lo esquivara?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#antisismico\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-23"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Y si un edificio no peleara con el sismo… sino que lo esquivara?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#antisismico\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-23",
+  "largo": "antisismico_largo"
  },
  "antisismico_largo": {
   "titulo": "Cómo funciona edificios antisísmicos por dentro | Animación 3D",
@@ -111,8 +122,9 @@
  },
  "puente_colgante_corto": {
   "titulo": "¿Sabías que este puente cuelga de dos cables? #shorts",
-  "desc": "¿Sabías que este puente cuelga de dos cables? ¡Literalmente!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#puente_colgante\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-25"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que este puente cuelga de dos cables? ¡Literalmente!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#puente_colgante\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-25",
+  "largo": "puente_colgante_largo"
  },
  "puente_colgante_largo": {
   "titulo": "Cómo funciona el puente colgante por dentro | Animación 3D",
@@ -121,8 +133,9 @@
  },
  "inodoro_corto": {
   "titulo": "¿Cómo funciona sin motor, sin luz y sin chip… algo que usas todos los días? #shorts",
-  "desc": "¿Cómo funciona sin motor, sin luz y sin chip… algo que usas todos los días?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#inodoro\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-27"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo funciona sin motor, sin luz y sin chip… algo que usas todos los días?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#inodoro\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-27",
+  "largo": "inodoro_largo"
  },
  "inodoro_largo": {
   "titulo": "Cómo funciona el inodoro por dentro | Animación 3D",
@@ -131,8 +144,9 @@
  },
  "olla_presion_corto": {
   "titulo": "¿Por qué esta olla cocina en la mitad del tiempo? #shorts",
-  "desc": "¿Por qué esta olla cocina en la mitad del tiempo?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#olla_presion\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-29"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué esta olla cocina en la mitad del tiempo?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#olla_presion\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-29",
+  "largo": "olla_presion_largo"
  },
  "olla_presion_largo": {
   "titulo": "Cómo funciona la olla a presión por dentro | Animación 3D",
@@ -141,8 +155,9 @@
  },
  "wifi_corto": {
   "titulo": "¿Sabías que el wifi es luz? #shorts",
-  "desc": "¿Sabías que el wifi es luz? ¡Luz que tus ojos no pueden ver!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#wifi\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-31"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que el wifi es luz? ¡Luz que tus ojos no pueden ver!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#wifi\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-31",
+  "largo": "wifi_largo"
  },
  "wifi_largo": {
   "titulo": "Cómo funciona el wifi por dentro | Animación 3D",
@@ -151,8 +166,9 @@
  },
  "pago_sin_contacto_corto": {
   "titulo": "Si tu tarjeta no tiene batería… ¿de dónde saca energía para pagar? #shorts",
-  "desc": "Si tu tarjeta no tiene batería… ¿de dónde saca energía para pagar?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#pago_sin_contacto\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2027-01-02"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\nSi tu tarjeta no tiene batería… ¿de dónde saca energía para pagar?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#pago_sin_contacto\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2027-01-02",
+  "largo": "pago_sin_contacto_largo"
  },
  "pago_sin_contacto_largo": {
   "titulo": "Cómo funciona el pago sin contacto por dentro | Animación 3D",
@@ -161,8 +177,9 @@
  },
  "camara_celular_corto": {
   "titulo": "¿Sabías que tu cámara no toma una foto? #shorts",
-  "desc": "¿Sabías que tu cámara no toma una foto? ¡Toma varias y las mezcla!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#camara_celular\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2027-01-04"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que tu cámara no toma una foto? ¡Toma varias y las mezcla!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#camara_celular\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2027-01-04",
+  "largo": "camara_celular_largo"
  },
  "camara_celular_largo": {
   "titulo": "Cómo funciona la cámara del celular por dentro | Animación 3D",
@@ -171,8 +188,9 @@
  },
  "bateria_litio_corto": {
   "titulo": "¿Por qué tu batería dura menos cada año? #shorts",
-  "desc": "¿Por qué tu batería dura menos cada año?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#bateria_litio\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2027-01-06"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué tu batería dura menos cada año?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#bateria_litio\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2027-01-06",
+  "largo": "bateria_litio_largo"
  },
  "bateria_litio_largo": {
   "titulo": "Cómo funciona la batería de litio por dentro | Animación 3D",
@@ -181,8 +199,9 @@
  },
  "semaforo_corto": {
   "titulo": "¿Quién decide cuánto dura la luz roja? #shorts",
-  "desc": "¿Quién decide cuánto dura la luz roja?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#semaforo\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2027-01-08"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Quién decide cuánto dura la luz roja?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#semaforo\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2027-01-08",
+  "largo": "semaforo_largo"
  },
  "semaforo_largo": {
   "titulo": "Cómo funciona el semáforo por dentro | Animación 3D",
@@ -191,8 +210,9 @@
  },
  "tren_electrico_corto": {
   "titulo": "¿Sabías que este tren frena… y fabrica electricidad? #shorts",
-  "desc": "¿Sabías que este tren frena… y fabrica electricidad?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#tren_electrico\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2027-01-10"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que este tren frena… y fabrica electricidad?\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#tren_electrico\n\nSuscríbete a @KienMeExplica: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2027-01-10",
+  "largo": "tren_electrico_largo"
  },
  "tren_electrico_largo": {
   "titulo": "Cómo funciona el tren eléctrico por dentro | Animación 3D",
@@ -201,8 +221,9 @@
  },
  "lavadora_corto": {
   "titulo": "¿Tu lavadora lava a golpes? #shorts",
-  "desc": "¿Tu lavadora lava a golpes? ¡Literalmente sí!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#lavadora\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-18"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Tu lavadora lava a golpes? ¡Literalmente sí!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#lavadora\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-18",
+  "largo": "lavadora_largo"
  },
  "lavadora_largo": {
   "titulo": "Cómo funciona la lavadora por dentro | Animación 3D",
@@ -211,8 +232,9 @@
  },
  "licuadora_corto": {
   "titulo": "¿Sabías que las cuchillas de tu licuadora casi no cortan? #shorts",
-  "desc": "¿Sabías que las cuchillas de tu licuadora casi no cortan? ¡El que hace el trabajo es un remolino!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#licuadora\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-19"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que las cuchillas de tu licuadora casi no cortan? ¡El que hace el trabajo es un remolino!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#licuadora\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-19",
+  "largo": "licuadora_largo"
  },
  "licuadora_largo": {
   "titulo": "Cómo funciona la licuadora por dentro | Animación 3D",
@@ -221,8 +243,9 @@
  },
  "terma_corto": {
   "titulo": "¿Por qué tu terma te da agua caliente aunque le entre agua fría? #shorts",
-  "desc": "¿Por qué tu terma te da agua caliente aunque le entre agua fría? ¡Porque el agua caliente flota!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#terma\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-19"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué tu terma te da agua caliente aunque le entre agua fría? ¡Porque el agua caliente flota!\n\n▶ Explicación completa, simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#terma\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-19",
+  "largo": "terma_largo"
  },
  "terma_largo": {
   "titulo": "Cómo funciona la terma eléctrica por dentro | Animación 3D",
@@ -231,202 +254,269 @@
  },
  "microondas_s1_corto": {
   "titulo": "¿Por qué gira el plato de tu microondas? #shorts",
-  "desc": "¿Por qué gira el plato de tu microondas?\n\n▶ Video completo, simulador 3D y plano de el microondas: https://isaiasestebam-ui.github.io/kienmeexplica/#microondas\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-07"
+  "desc": "▶ Video completo en YouTube: https://youtu.be/yCHyPy6IRR4\n\n¿Por qué gira el plato de tu microondas?\n\n▶ Video completo, simulador 3D y plano de el microondas: https://isaiasestebam-ui.github.io/kienmeexplica/#microondas\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-07",
+  "largo": "microondas_largo"
  },
  "refrigeradora_s1_corto": {
   "titulo": "¿Sabías que dentro de tu refri hay un líquido hirviendo? #shorts",
-  "desc": "¿Sabías que dentro de tu refri hay un líquido hirviendo?\n\n▶ Video completo, simulador 3D y plano de la refrigeradora: https://isaiasestebam-ui.github.io/kienmeexplica/#refrigeradora\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-07"
+  "desc": "▶ Video completo en YouTube: https://youtu.be/TgrQ72ROszs\n\n¿Sabías que dentro de tu refri hay un líquido hirviendo?\n\n▶ Video completo, simulador 3D y plano de la refrigeradora: https://isaiasestebam-ui.github.io/kienmeexplica/#refrigeradora\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-07",
+  "largo": "refrigeradora_largo"
  },
  "pantalla_tactil_s1_corto": {
   "titulo": "¿Se puede desbloquear un celular con una salchicha? #shorts",
-  "desc": "¿Se puede desbloquear un celular con una salchicha?\n\n▶ Video completo, simulador 3D y plano de la pantalla táctil: https://isaiasestebam-ui.github.io/kienmeexplica/#pantalla_tactil\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-07"
+  "desc": "▶ Video completo en YouTube: https://youtu.be/CuVecjRcXDI\n\n¿Se puede desbloquear un celular con una salchicha?\n\n▶ Video completo, simulador 3D y plano de la pantalla táctil: https://isaiasestebam-ui.github.io/kienmeexplica/#pantalla_tactil\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-07",
+  "largo": "pantalla_tactil_largo"
  },
  "gps_s1_corto": {
   "titulo": "¿Sabías que sin Einstein tu GPS te mandaría a otro distrito? #shorts",
-  "desc": "¿Sabías que sin Einstein tu GPS te mandaría a otro distrito?\n\n▶ Video completo, simulador 3D y plano de el GPS: https://isaiasestebam-ui.github.io/kienmeexplica/#gps\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-08"
+  "desc": "▶ Video completo en YouTube: https://youtu.be/ntDgyNVR5v8\n\n¿Sabías que sin Einstein tu GPS te mandaría a otro distrito?\n\n▶ Video completo, simulador 3D y plano de el GPS: https://isaiasestebam-ui.github.io/kienmeexplica/#gps\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-08",
+  "largo": "gps_largo"
  },
  "codigo_qr_s1_corto": {
   "titulo": "¿Para qué sirven los tres cuadrados grandes de un código QR? #shorts",
-  "desc": "¿Para qué sirven los tres cuadrados grandes de un código QR?\n\n▶ Video completo, simulador 3D y plano de el código QR: https://isaiasestebam-ui.github.io/kienmeexplica/#codigo_qr\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-08"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Para qué sirven los tres cuadrados grandes de un código QR?\n\n▶ Video completo, simulador 3D y plano de el código QR: https://isaiasestebam-ui.github.io/kienmeexplica/#codigo_qr\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-08",
+  "largo": "codigo_qr_largo"
  },
  "audifonos_s1_corto": {
   "titulo": "¿Se puede apagar un ruido… con otro ruido? #shorts",
-  "desc": "¿Se puede apagar un ruido… con otro ruido?\n\n▶ Video completo, simulador 3D y plano de audífonos con cancelación de ruido: https://isaiasestebam-ui.github.io/kienmeexplica/#audifonos\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-08"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Se puede apagar un ruido… con otro ruido?\n\n▶ Video completo, simulador 3D y plano de audífonos con cancelación de ruido: https://isaiasestebam-ui.github.io/kienmeexplica/#audifonos\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-08",
+  "largo": "audifonos_largo"
  },
  "cables_submarinos_s1_corto": {
   "titulo": "¿Crees que tu internet viaja por satélite? #shorts",
-  "desc": "¿Crees que tu internet viaja por satélite?\n\n▶ Video completo, simulador 3D y plano de internet y los cables submarinos: https://isaiasestebam-ui.github.io/kienmeexplica/#cables_submarinos\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-09"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Crees que tu internet viaja por satélite?\n\n▶ Video completo, simulador 3D y plano de internet y los cables submarinos: https://isaiasestebam-ui.github.io/kienmeexplica/#cables_submarinos\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-09",
+  "largo": "cables_submarinos_largo"
  },
  "avion_s1_corto": {
   "titulo": "¿Quieres sentir cómo vuela un avión… desde un carro? #shorts",
-  "desc": "¿Quieres sentir cómo vuela un avión… desde un carro?\n\n▶ Video completo, simulador 3D y plano de el avión: https://isaiasestebam-ui.github.io/kienmeexplica/#avion\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-09"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Quieres sentir cómo vuela un avión… desde un carro?\n\n▶ Video completo, simulador 3D y plano de el avión: https://isaiasestebam-ui.github.io/kienmeexplica/#avion\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-09",
+  "largo": "avion_largo"
  },
  "ascensor_s1_corto": {
   "titulo": "¿Qué pasa si se cortan los cables del ascensor? #shorts",
-  "desc": "¿Qué pasa si se cortan los cables del ascensor?\n\n▶ Video completo, simulador 3D y plano de el ascensor: https://isaiasestebam-ui.github.io/kienmeexplica/#ascensor\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-09"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Qué pasa si se cortan los cables del ascensor?\n\n▶ Video completo, simulador 3D y plano de el ascensor: https://isaiasestebam-ui.github.io/kienmeexplica/#ascensor\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-09",
+  "largo": "ascensor_largo"
  },
  "concreto_armado_s1_corto": {
   "titulo": "¿Por qué el concreto solo… se rompe? #shorts",
-  "desc": "¿Por qué el concreto solo… se rompe?\n\n▶ Video completo, simulador 3D y plano de el concreto armado: https://isaiasestebam-ui.github.io/kienmeexplica/#concreto_armado\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-10"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué el concreto solo… se rompe?\n\n▶ Video completo, simulador 3D y plano de el concreto armado: https://isaiasestebam-ui.github.io/kienmeexplica/#concreto_armado\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-10",
+  "largo": "concreto_armado_largo"
  },
  "antisismico_s1_corto": {
   "titulo": "¿Cómo se queda quieto un edificio en pleno terremoto? #shorts",
-  "desc": "¿Cómo se queda quieto un edificio en pleno terremoto?\n\n▶ Video completo, simulador 3D y plano de edificios antisísmicos: https://isaiasestebam-ui.github.io/kienmeexplica/#antisismico\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-10"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo se queda quieto un edificio en pleno terremoto?\n\n▶ Video completo, simulador 3D y plano de edificios antisísmicos: https://isaiasestebam-ui.github.io/kienmeexplica/#antisismico\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-10",
+  "largo": "antisismico_largo"
  },
  "puente_colgante_s1_corto": {
   "titulo": "¿Puede el viento tumbar un puente de acero? #shorts",
-  "desc": "¿Puede el viento tumbar un puente de acero?\n\n▶ Video completo, simulador 3D y plano de el puente colgante: https://isaiasestebam-ui.github.io/kienmeexplica/#puente_colgante\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-10"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Puede el viento tumbar un puente de acero?\n\n▶ Video completo, simulador 3D y plano de el puente colgante: https://isaiasestebam-ui.github.io/kienmeexplica/#puente_colgante\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-10",
+  "largo": "puente_colgante_largo"
  },
  "inodoro_s1_corto": {
   "titulo": "¿Por qué siempre queda agua en el fondo del inodoro? #shorts",
-  "desc": "¿Por qué siempre queda agua en el fondo del inodoro?\n\n▶ Video completo, simulador 3D y plano de el inodoro: https://isaiasestebam-ui.github.io/kienmeexplica/#inodoro\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-11"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué siempre queda agua en el fondo del inodoro?\n\n▶ Video completo, simulador 3D y plano de el inodoro: https://isaiasestebam-ui.github.io/kienmeexplica/#inodoro\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-11",
+  "largo": "inodoro_largo"
  },
  "olla_presion_s1_corto": {
   "titulo": "¿Por qué en Cusco los frejoles demoran más en cocinarse? #shorts",
-  "desc": "¿Por qué en Cusco los frejoles demoran más en cocinarse?\n\n▶ Video completo, simulador 3D y plano de la olla a presión: https://isaiasestebam-ui.github.io/kienmeexplica/#olla_presion\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-11"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué en Cusco los frejoles demoran más en cocinarse?\n\n▶ Video completo, simulador 3D y plano de la olla a presión: https://isaiasestebam-ui.github.io/kienmeexplica/#olla_presion\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-11",
+  "largo": "olla_presion_largo"
  },
  "wifi_s1_corto": {
   "titulo": "¿Dónde pones tu router? Puede que lo estés matando. #shorts",
-  "desc": "¿Dónde pones tu router? Puede que lo estés matando.\n\n▶ Video completo, simulador 3D y plano de el wifi: https://isaiasestebam-ui.github.io/kienmeexplica/#wifi\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-11"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Dónde pones tu router? Puede que lo estés matando.\n\n▶ Video completo, simulador 3D y plano de el wifi: https://isaiasestebam-ui.github.io/kienmeexplica/#wifi\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-11",
+  "largo": "wifi_largo"
  },
  "pago_sin_contacto_s1_corto": {
   "titulo": "¿Cómo funciona tu tarjeta si no tiene batería? #shorts",
-  "desc": "¿Cómo funciona tu tarjeta si no tiene batería?\n\n▶ Video completo, simulador 3D y plano de el pago sin contacto: https://isaiasestebam-ui.github.io/kienmeexplica/#pago_sin_contacto\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-12"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo funciona tu tarjeta si no tiene batería?\n\n▶ Video completo, simulador 3D y plano de el pago sin contacto: https://isaiasestebam-ui.github.io/kienmeexplica/#pago_sin_contacto\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-12",
+  "largo": "pago_sin_contacto_largo"
  },
  "camara_celular_s1_corto": {
   "titulo": "¿Sabías que la cámara de tu celular no ve colores? #shorts",
-  "desc": "¿Sabías que la cámara de tu celular no ve colores?\n\n▶ Video completo, simulador 3D y plano de la cámara del celular: https://isaiasestebam-ui.github.io/kienmeexplica/#camara_celular\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-12"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que la cámara de tu celular no ve colores?\n\n▶ Video completo, simulador 3D y plano de la cámara del celular: https://isaiasestebam-ui.github.io/kienmeexplica/#camara_celular\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-12",
+  "largo": "camara_celular_largo"
  },
  "bateria_litio_s1_corto": {
   "titulo": "¿Por qué tu batería ya no dura como antes? #shorts",
-  "desc": "¿Por qué tu batería ya no dura como antes?\n\n▶ Video completo, simulador 3D y plano de la batería de litio: https://isaiasestebam-ui.github.io/kienmeexplica/#bateria_litio\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-12"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué tu batería ya no dura como antes?\n\n▶ Video completo, simulador 3D y plano de la batería de litio: https://isaiasestebam-ui.github.io/kienmeexplica/#bateria_litio\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-12",
+  "largo": "bateria_litio_largo"
  },
  "semaforo_s1_corto": {
   "titulo": "¿Sabes cómo agarrar todos los semáforos en verde? #shorts",
-  "desc": "¿Sabes cómo agarrar todos los semáforos en verde?\n\n▶ Video completo, simulador 3D y plano de el semáforo: https://isaiasestebam-ui.github.io/kienmeexplica/#semaforo\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-13"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabes cómo agarrar todos los semáforos en verde?\n\n▶ Video completo, simulador 3D y plano de el semáforo: https://isaiasestebam-ui.github.io/kienmeexplica/#semaforo\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-13",
+  "largo": "semaforo_largo"
  },
  "tren_electrico_s1_corto": {
   "titulo": "¿Sabías que el tren fabrica electricidad cuando frena? #shorts",
-  "desc": "¿Sabías que el tren fabrica electricidad cuando frena?\n\n▶ Video completo, simulador 3D y plano de el tren eléctrico: https://isaiasestebam-ui.github.io/kienmeexplica/#tren_electrico\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-13"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que el tren fabrica electricidad cuando frena?\n\n▶ Video completo, simulador 3D y plano de el tren eléctrico: https://isaiasestebam-ui.github.io/kienmeexplica/#tren_electrico\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-13",
+  "largo": "tren_electrico_largo"
  },
  "microondas_s2_corto": {
   "titulo": "¿Por qué puedes mirar dentro del microondas sin que te cocine? #shorts",
-  "desc": "¿Por qué puedes mirar dentro del microondas sin que te cocine?\n\n▶ Video completo, simulador 3D y plano de el microondas: https://isaiasestebam-ui.github.io/kienmeexplica/#microondas\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-13"
+  "desc": "▶ Video completo en YouTube: https://youtu.be/yCHyPy6IRR4\n\n¿Por qué puedes mirar dentro del microondas sin que te cocine?\n\n▶ Video completo, simulador 3D y plano de el microondas: https://isaiasestebam-ui.github.io/kienmeexplica/#microondas\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-13",
+  "largo": "microondas_largo"
  },
  "refrigeradora_s2_corto": {
   "titulo": "¿Puedes enfriar tu cocina dejando la refri abierta? #shorts",
-  "desc": "¿Puedes enfriar tu cocina dejando la refri abierta?\n\n▶ Video completo, simulador 3D y plano de la refrigeradora: https://isaiasestebam-ui.github.io/kienmeexplica/#refrigeradora\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-14"
+  "desc": "▶ Video completo en YouTube: https://youtu.be/TgrQ72ROszs\n\n¿Puedes enfriar tu cocina dejando la refri abierta?\n\n▶ Video completo, simulador 3D y plano de la refrigeradora: https://isaiasestebam-ui.github.io/kienmeexplica/#refrigeradora\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-14",
+  "largo": "refrigeradora_largo"
  },
  "pantalla_tactil_s2_corto": {
   "titulo": "¿Cómo sabe tu celular que lo tocas con dos dedos? #shorts",
-  "desc": "¿Cómo sabe tu celular que lo tocas con dos dedos?\n\n▶ Video completo, simulador 3D y plano de la pantalla táctil: https://isaiasestebam-ui.github.io/kienmeexplica/#pantalla_tactil\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-14"
+  "desc": "▶ Video completo en YouTube: https://youtu.be/CuVecjRcXDI\n\n¿Cómo sabe tu celular que lo tocas con dos dedos?\n\n▶ Video completo, simulador 3D y plano de la pantalla táctil: https://isaiasestebam-ui.github.io/kienmeexplica/#pantalla_tactil\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-14",
+  "largo": "pantalla_tactil_largo"
  },
  "gps_s2_corto": {
   "titulo": "¿Por qué tu celular necesita cuatro satélites para ubicarte? #shorts",
-  "desc": "¿Por qué tu celular necesita cuatro satélites para ubicarte?\n\n▶ Video completo, simulador 3D y plano de el GPS: https://isaiasestebam-ui.github.io/kienmeexplica/#gps\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-14"
+  "desc": "▶ Video completo en YouTube: https://youtu.be/ntDgyNVR5v8\n\n¿Por qué tu celular necesita cuatro satélites para ubicarte?\n\n▶ Video completo, simulador 3D y plano de el GPS: https://isaiasestebam-ui.github.io/kienmeexplica/#gps\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-14",
+  "largo": "gps_largo"
  },
  "codigo_qr_s2_corto": {
   "titulo": "¿Cómo funciona un QR con un logo tapándole el centro? #shorts",
-  "desc": "¿Cómo funciona un QR con un logo tapándole el centro?\n\n▶ Video completo, simulador 3D y plano de el código QR: https://isaiasestebam-ui.github.io/kienmeexplica/#codigo_qr\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-15"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo funciona un QR con un logo tapándole el centro?\n\n▶ Video completo, simulador 3D y plano de el código QR: https://isaiasestebam-ui.github.io/kienmeexplica/#codigo_qr\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-15",
+  "largo": "codigo_qr_largo"
  },
  "audifonos_s2_corto": {
   "titulo": "¿Por qué tus audífonos callan el motor del avión, pero no al que habla a tu lado? #shorts",
-  "desc": "¿Por qué tus audífonos callan el motor del avión, pero no al que habla a tu lado?\n\n▶ Video completo, simulador 3D y plano de audífonos con cancelación de ruido: https://isaiasestebam-ui.github.io/kienmeexplica/#audifonos\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-15"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué tus audífonos callan el motor del avión, pero no al que habla a tu lado?\n\n▶ Video completo, simulador 3D y plano de audífonos con cancelación de ruido: https://isaiasestebam-ui.github.io/kienmeexplica/#audifonos\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-15",
+  "largo": "audifonos_largo"
  },
  "cables_submarinos_s2_corto": {
   "titulo": "¿Qué pasa si un barco rompe el cable de internet? #shorts",
-  "desc": "¿Qué pasa si un barco rompe el cable de internet?\n\n▶ Video completo, simulador 3D y plano de internet y los cables submarinos: https://isaiasestebam-ui.github.io/kienmeexplica/#cables_submarinos\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-15"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Qué pasa si un barco rompe el cable de internet?\n\n▶ Video completo, simulador 3D y plano de internet y los cables submarinos: https://isaiasestebam-ui.github.io/kienmeexplica/#cables_submarinos\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-15",
+  "largo": "cables_submarinos_largo"
  },
  "avion_s2_corto": {
   "titulo": "¿Por qué las alas del avión se abren antes de aterrizar? #shorts",
-  "desc": "¿Por qué las alas del avión se abren antes de aterrizar?\n\n▶ Video completo, simulador 3D y plano de el avión: https://isaiasestebam-ui.github.io/kienmeexplica/#avion\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-16"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué las alas del avión se abren antes de aterrizar?\n\n▶ Video completo, simulador 3D y plano de el avión: https://isaiasestebam-ui.github.io/kienmeexplica/#avion\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-16",
+  "largo": "avion_largo"
  },
  "ascensor_s2_corto": {
   "titulo": "¿Sabías que el motor del ascensor casi no carga tu peso? #shorts",
-  "desc": "¿Sabías que el motor del ascensor casi no carga tu peso?\n\n▶ Video completo, simulador 3D y plano de el ascensor: https://isaiasestebam-ui.github.io/kienmeexplica/#ascensor\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-16"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que el motor del ascensor casi no carga tu peso?\n\n▶ Video completo, simulador 3D y plano de el ascensor: https://isaiasestebam-ui.github.io/kienmeexplica/#ascensor\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-16",
+  "largo": "ascensor_largo"
  },
  "concreto_armado_s2_corto": {
   "titulo": "¿Por qué el fierro no se oxida dentro del concreto? #shorts",
-  "desc": "¿Por qué el fierro no se oxida dentro del concreto?\n\n▶ Video completo, simulador 3D y plano de el concreto armado: https://isaiasestebam-ui.github.io/kienmeexplica/#concreto_armado\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-16"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué el fierro no se oxida dentro del concreto?\n\n▶ Video completo, simulador 3D y plano de el concreto armado: https://isaiasestebam-ui.github.io/kienmeexplica/#concreto_armado\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-16",
+  "largo": "concreto_armado_largo"
  },
  "antisismico_s2_corto": {
   "titulo": "¿Sabías que hay edificios con amortiguadores, como los carros? #shorts",
-  "desc": "¿Sabías que hay edificios con amortiguadores, como los carros?\n\n▶ Video completo, simulador 3D y plano de edificios antisísmicos: https://isaiasestebam-ui.github.io/kienmeexplica/#antisismico\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-17"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que hay edificios con amortiguadores, como los carros?\n\n▶ Video completo, simulador 3D y plano de edificios antisísmicos: https://isaiasestebam-ui.github.io/kienmeexplica/#antisismico\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-17",
+  "largo": "antisismico_largo"
  },
  "puente_colgante_s2_corto": {
   "titulo": "¿Qué sostiene en realidad a un puente colgante? #shorts",
-  "desc": "¿Qué sostiene en realidad a un puente colgante?\n\n▶ Video completo, simulador 3D y plano de el puente colgante: https://isaiasestebam-ui.github.io/kienmeexplica/#puente_colgante\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-17"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Qué sostiene en realidad a un puente colgante?\n\n▶ Video completo, simulador 3D y plano de el puente colgante: https://isaiasestebam-ui.github.io/kienmeexplica/#puente_colgante\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-17",
+  "largo": "puente_colgante_largo"
  },
  "inodoro_s2_corto": {
   "titulo": "¿Por qué el inodoro hace ese ruido al final? #shorts",
-  "desc": "¿Por qué el inodoro hace ese ruido al final?\n\n▶ Video completo, simulador 3D y plano de el inodoro: https://isaiasestebam-ui.github.io/kienmeexplica/#inodoro\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-17"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué el inodoro hace ese ruido al final?\n\n▶ Video completo, simulador 3D y plano de el inodoro: https://isaiasestebam-ui.github.io/kienmeexplica/#inodoro\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-17",
+  "largo": "inodoro_largo"
  },
  "olla_presion_s2_corto": {
   "titulo": "¿Por qué silba la olla a presión? #shorts",
-  "desc": "¿Por qué silba la olla a presión?\n\n▶ Video completo, simulador 3D y plano de la olla a presión: https://isaiasestebam-ui.github.io/kienmeexplica/#olla_presion\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-18"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué silba la olla a presión?\n\n▶ Video completo, simulador 3D y plano de la olla a presión: https://isaiasestebam-ui.github.io/kienmeexplica/#olla_presion\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-18",
+  "largo": "olla_presion_largo"
  },
  "wifi_s2_corto": {
   "titulo": "¿Tu wifi se pone lento cuando prendes el microondas? #shorts",
-  "desc": "¿Tu wifi se pone lento cuando prendes el microondas?\n\n▶ Video completo, simulador 3D y plano de el wifi: https://isaiasestebam-ui.github.io/kienmeexplica/#wifi\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-18"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Tu wifi se pone lento cuando prendes el microondas?\n\n▶ Video completo, simulador 3D y plano de el wifi: https://isaiasestebam-ui.github.io/kienmeexplica/#wifi\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-18",
+  "largo": "wifi_largo"
  },
  "pago_sin_contacto_s2_corto": {
   "titulo": "¿Te pueden robar la tarjeta copiando un pago sin contacto? #shorts",
-  "desc": "¿Te pueden robar la tarjeta copiando un pago sin contacto?\n\n▶ Video completo, simulador 3D y plano de el pago sin contacto: https://isaiasestebam-ui.github.io/kienmeexplica/#pago_sin_contacto\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-18"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Te pueden robar la tarjeta copiando un pago sin contacto?\n\n▶ Video completo, simulador 3D y plano de el pago sin contacto: https://isaiasestebam-ui.github.io/kienmeexplica/#pago_sin_contacto\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-18",
+  "largo": "pago_sin_contacto_largo"
  },
  "camara_celular_s2_corto": {
   "titulo": "¿Cómo saca tu celular fotos de noche que parecen de día? #shorts",
-  "desc": "¿Cómo saca tu celular fotos de noche que parecen de día?\n\n▶ Video completo, simulador 3D y plano de la cámara del celular: https://isaiasestebam-ui.github.io/kienmeexplica/#camara_celular\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-19"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo saca tu celular fotos de noche que parecen de día?\n\n▶ Video completo, simulador 3D y plano de la cámara del celular: https://isaiasestebam-ui.github.io/kienmeexplica/#camara_celular\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-19",
+  "largo": "camara_celular_largo"
  },
  "bateria_litio_s2_corto": {
   "titulo": "¿Por qué una batería de celular puede incendiarse? #shorts",
-  "desc": "¿Por qué una batería de celular puede incendiarse?\n\n▶ Video completo, simulador 3D y plano de la batería de litio: https://isaiasestebam-ui.github.io/kienmeexplica/#bateria_litio\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-19"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué una batería de celular puede incendiarse?\n\n▶ Video completo, simulador 3D y plano de la batería de litio: https://isaiasestebam-ui.github.io/kienmeexplica/#bateria_litio\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-19",
+  "largo": "bateria_litio_largo"
  },
  "semaforo_s2_corto": {
   "titulo": "¿Cuánto dura la luz amarilla… y quién lo decide? #shorts",
-  "desc": "¿Cuánto dura la luz amarilla… y quién lo decide?\n\n▶ Video completo, simulador 3D y plano de el semáforo: https://isaiasestebam-ui.github.io/kienmeexplica/#semaforo\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-19"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cuánto dura la luz amarilla… y quién lo decide?\n\n▶ Video completo, simulador 3D y plano de el semáforo: https://isaiasestebam-ui.github.io/kienmeexplica/#semaforo\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-19",
+  "largo": "semaforo_largo"
  },
  "tren_electrico_s2_corto": {
   "titulo": "¿Por dónde le entra la electricidad al tren? #shorts",
-  "desc": "¿Por dónde le entra la electricidad al tren?\n\n▶ Video completo, simulador 3D y plano de el tren eléctrico: https://isaiasestebam-ui.github.io/kienmeexplica/#tren_electrico\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
-  "fecha": "2026-12-20"
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por dónde le entra la electricidad al tren?\n\n▶ Video completo, simulador 3D y plano de el tren eléctrico: https://isaiasestebam-ui.github.io/kienmeexplica/#tren_electrico\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "fecha": "2026-12-20",
+  "largo": "tren_electrico_largo"
+ },
+ "aire_acondicionado_corto": {
+  "titulo": "¿Sabías que tu aire acondicionado no fabrica frío? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que tu aire acondicionado no fabrica frío? ¡Lo que hace es sacar el calor a la calle!\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#aire_acondicionado\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "aire_acondicionado_largo"
+ },
+ "aire_acondicionado_largo": {
+  "titulo": "Cómo funciona el aire acondicionado por dentro | Animación 3D",
+  "desc": "¿Sabías que tu aire acondicionado no fabrica frío? ¡Lo que hace es sacar el calor a la calle!\n\nEn este video abrimos el aire acondicionado por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#aire_acondicionado\n\nCapítulos:\n· Inicio\n· Plano\n· Evaporador\n· Compresor\n· Condensador\n· Válvula\n· Agua que gotea\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "cerradura_corto": {
+  "titulo": "¿Por qué tu llave abre tu puerta… y la de tu vecino no? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué tu llave abre tu puerta… y la de tu vecino no?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#cerradura\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "cerradura_largo"
+ },
+ "cerradura_largo": {
+  "titulo": "Cómo funciona la cerradura de llave por dentro | Animación 3D",
+  "desc": "¿Por qué tu llave abre tu puerta… y la de tu vecino no?\n\nEn este video abrimos la cerradura de llave por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#cerradura\n\nCapítulos:\n· Inicio\n· Plano\n· Pines\n· Llave\n· Línea de corte\n· Giro\n· Llave equivocada\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "foco_led_corto": {
+  "titulo": "¿Sabías que tu foco LED blanco… en realidad es azul? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que tu foco LED blanco… en realidad es azul?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#foco_led\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "foco_led_largo"
+ },
+ "foco_led_largo": {
+  "titulo": "Cómo funciona el foco LED por dentro | Animación 3D",
+  "desc": "¿Sabías que tu foco LED blanco… en realidad es azul?\n\nEn este video abrimos el foco LED por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#foco_led\n\nCapítulos:\n· Inicio\n· Plano\n· Driver\n· Chip\n· Luz azul a blanca\n· Comparación\n· Calor\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
  }
 }
