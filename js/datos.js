@@ -1506,5 +1506,261 @@ window.TEMAS = [
 "texto": "En resumen: la catenaria lleva la energía, los motores mueven el tren, y al frenar, la devuelven a la red."
 }
 ]
+},
+{
+"id": "lavadora",
+"n": 21,
+"titulo": "La lavadora",
+"cat": "Casa",
+"gancho": "¿Tu lavadora lava a golpes? ¡Literalmente sí!",
+"corto": [
+"¿Tu lavadora lava a golpes?",
+"¡Literalmente sí!",
+"Primero una válvula deja entrar agua… y la arrastra por el cajón del detergente.",
+"El tambor gira lento. Sus paletas suben tu ropa… y la dejan caer. Ese golpe contra el agua es el que saca la mugre.",
+"Al final gira a más de mil vueltas por minuto. La ropa se pega a la pared… y el agua sale disparada por los huequitos.",
+"¿Y por qué no sale caminando? Lleva un bloque de concreto de contrapeso y amortiguadores como los de un carro.",
+"Dale like, suscríbete y comenta: ¿qué aparato abro mañana?"
+],
+"largo": [
+"¿Cómo deja limpia tu ropa una caja que solo da vueltas?",
+"Hoy abrimos la lavadora por dentro.",
+"Mira el plano. Adentro hay dos cilindros: la tina, que es fija y guarda el agua, y el tambor perforado, que es el que gira con tu ropa. Atrás están el motor y la correa, y abajo la bomba.",
+"Cuando la prendes, la puerta se traba y se abre una válvula eléctrica. El agua pasa primero por el cajón del detergente y se lleva el jabón hacia la tina.",
+"Ahora el lavado. El tambor gira despacio, a un lado y al otro. Sus paletas levantan la ropa… y la dejan caer.",
+"Ese golpe y el roce entre prendas, junto con el jabón, despegan la suciedad de las fibras.",
+"¿Quién mueve todo? Un motor eléctrico. Con una correa hace girar una polea grande unida al eje del tambor. Polea chica, polea grande: así gana fuerza.",
+"Terminado el lavado, una bomba saca el agua sucia por la manguera de desagüe. Luego entra agua limpia para enjuagar.",
+"Y el final: el centrifugado. El tambor acelera hasta unas mil doscientas vueltas por minuto.",
+"La ropa queda pegada a la pared, pero el agua no tiene de dónde agarrarse: sale disparada por los agujeros hacia la tina, y la bomba la saca.",
+"Tanta velocidad haría saltar la máquina. Por eso la tina cuelga de resortes, abajo tiene amortiguadores, y lleva un contrapeso de concreto que la mantiene firme.",
+"Y un dato: antes de las lavadoras eléctricas, a inicios del siglo veinte, lavar la ropa de una familia podía tomar un día entero de trabajo a mano.",
+"En resumen: agua con jabón, golpes suaves para soltar la mugre, y un centrifugado que expulsa el agua.",
+"Si te sirvió, dale like, suscríbete y comenta qué aparato abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo deja limpia tu ropa una caja que solo da vueltas? Hoy abrimos la lavadora por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Adentro hay dos cilindros: la tina, que es fija y guarda el agua, y el tambor perforado, que es el que gira con tu ropa. Atrás están el motor y la correa, y abajo la bomba."
+},
+{
+"cue": "agua",
+"nombre": "Agua",
+"texto": "Cuando la prendes, la puerta se traba y se abre una válvula eléctrica. El agua pasa primero por el cajón del detergente y se lleva el jabón hacia la tina."
+},
+{
+"cue": "tambor",
+"nombre": "Tambor",
+"texto": "Ahora el lavado. El tambor gira despacio, a un lado y al otro. Sus paletas levantan la ropa… y la dejan caer. Ese golpe y el roce entre prendas, junto con el jabón, despegan la suciedad de las fibras."
+},
+{
+"cue": "motor",
+"nombre": "Motor",
+"texto": "¿Quién mueve todo? Un motor eléctrico. Con una correa hace girar una polea grande unida al eje del tambor. Polea chica, polea grande: así gana fuerza."
+},
+{
+"cue": "desague",
+"nombre": "Desagüe",
+"texto": "Terminado el lavado, una bomba saca el agua sucia por la manguera de desagüe. Luego entra agua limpia para enjuagar."
+},
+{
+"cue": "centrifugado",
+"nombre": "Centrifugado",
+"texto": "Y el final: el centrifugado. El tambor acelera hasta unas mil doscientas vueltas por minuto. La ropa queda pegada a la pared, pero el agua no tiene de dónde agarrarse: sale disparada por los agujeros hacia la tina, y la bomba la saca."
+},
+{
+"cue": "estabilidad",
+"nombre": "Estabilidad",
+"texto": "Tanta velocidad haría saltar la máquina. Por eso la tina cuelga de resortes, abajo tiene amortiguadores, y lleva un contrapeso de concreto que la mantiene firme."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Y un dato: antes de las lavadoras eléctricas, a inicios del siglo veinte, lavar la ropa de una familia podía tomar un día entero de trabajo a mano."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: agua con jabón, golpes suaves para soltar la mugre, y un centrifugado que expulsa el agua."
+}
+]
+},
+{
+"id": "licuadora",
+"n": 22,
+"titulo": "La licuadora",
+"cat": "Casa",
+"gancho": "¿Sabías que las cuchillas de tu licuadora casi no cortan? ¡El que hace el trabajo es un remolino!",
+"corto": [
+"¿Sabías que las cuchillas de tu licuadora casi no cortan?",
+"¡El que hace el trabajo es un remolino!",
+"Abajo hay un motor con bobinas de cobre que hacen girar un eje.",
+"Y gira rapidísimo: miles de vueltas por minuto.",
+"Las cuchillas empujan todo hacia afuera, sube por las paredes… y vuelve a caer por el centro, directo a las cuchillas. Una y otra vez.",
+"Abajo, un ventilador enfría el motor para que no se queme.",
+"Dale like, suscríbete y comenta: ¿qué aparato abro mañana?"
+],
+"largo": [
+"¿Cómo convierte tu licuadora una fruta entera en jugo en segundos?",
+"Hoy abrimos la licuadora por dentro.",
+"Mira el plano. Arriba, el vaso con las cuchillas. Abajo, la base con el motor, un acople que los une y un ventilador.",
+"El motor tiene bobinas de cobre. Cuando pasa la corriente, se vuelven imanes que se encienden por turnos y arrastran al rotor, que gira en el centro.",
+"Y gira muy rápido: una licuadora potente puede pasar las veinte mil vueltas por minuto sin carga.",
+"¿Cómo pasa ese giro al vaso, si se puede sacar? Con un acople dentado: una pieza en forma de estrella que encaja como engranaje.",
+"Las cuchillas no son planas. Unas apuntan hacia arriba y otras hacia abajo, en ángulo. Así golpean la fruta en distintas alturas.",
+"Y aquí está el secreto. Al girar, empujan el líquido hacia afuera. Sube por las paredes, se forma un embudo en el centro… y todo vuelve a caer sobre las cuchillas.",
+"Ese remolino lleva cada pedazo a las cuchillas una y otra vez. Por eso, si echas muy poco líquido, la licuadora gira en vacío.",
+"Tanto esfuerzo calienta el motor. Por eso abajo tiene un ventilador que mete aire y lo enfría.",
+"Un dato: si la licuas mucho tiempo, la bebida se entibia. El roce de tanto giro también calienta lo que está adentro.",
+"En resumen: el motor gira, las cuchillas golpean, y el remolino trae todo de vuelta hasta dejarlo líquido.",
+"Si te sirvió, dale like, suscríbete y comenta qué aparato abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo convierte tu licuadora una fruta entera en jugo en segundos? Hoy abrimos la licuadora por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Arriba, el vaso con las cuchillas. Abajo, la base con el motor, un acople que los une y un ventilador."
+},
+{
+"cue": "motor",
+"nombre": "Motor",
+"texto": "El motor tiene bobinas de cobre. Cuando pasa la corriente, se vuelven imanes que se encienden por turnos y arrastran al rotor, que gira en el centro."
+},
+{
+"cue": "velocidad",
+"nombre": "Velocidad",
+"texto": "Y gira muy rápido: una licuadora potente puede pasar las veinte mil vueltas por minuto sin carga."
+},
+{
+"cue": "acople",
+"nombre": "Acople",
+"texto": "¿Cómo pasa ese giro al vaso, si se puede sacar? Con un acople dentado: una pieza en forma de estrella que encaja como engranaje."
+},
+{
+"cue": "cuchillas",
+"nombre": "Cuchillas",
+"texto": "Las cuchillas no son planas. Unas apuntan hacia arriba y otras hacia abajo, en ángulo. Así golpean la fruta en distintas alturas."
+},
+{
+"cue": "remolino",
+"nombre": "Remolino",
+"texto": "Y aquí está el secreto. Al girar, empujan el líquido hacia afuera. Sube por las paredes, se forma un embudo en el centro… y todo vuelve a caer sobre las cuchillas. Ese remolino lleva cada pedazo a las cuchillas una y otra vez. Por eso, si echas muy poco líquido, la licuadora gira en vacío."
+},
+{
+"cue": "calor",
+"nombre": "Calor",
+"texto": "Tanto esfuerzo calienta el motor. Por eso abajo tiene un ventilador que mete aire y lo enfría."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: si la licuas mucho tiempo, la bebida se entibia. El roce de tanto giro también calienta lo que está adentro."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el motor gira, las cuchillas golpean, y el remolino trae todo de vuelta hasta dejarlo líquido."
+}
+]
+},
+{
+"id": "terma",
+"n": 23,
+"titulo": "La terma eléctrica",
+"cat": "Casa",
+"gancho": "¿Por qué tu terma te da agua caliente aunque le entre agua fría? ¡Porque el agua caliente flota!",
+"corto": [
+"¿Por qué tu terma te da agua caliente aunque le entre agua fría?",
+"¡Porque el agua caliente flota!",
+"Abajo hay una resistencia: la corriente la pone al rojo y calienta el agua.",
+"El agua caliente pesa menos, así que sube. La fría se queda abajo.",
+"Por eso el agua fría entra por un tubo hasta el fondo… y la caliente sale por arriba, directo a tu ducha.",
+"Y adentro hay una barra de magnesio que se oxida a propósito para que el tanque no se pique.",
+"Dale like, suscríbete y comenta: ¿qué aparato abro mañana?"
+],
+"largo": [
+"¿Cómo tiene tu terma agua caliente lista… a cualquier hora?",
+"Hoy abrimos la terma eléctrica por dentro.",
+"Mira el plano. Es un tanque de acero forrado con espuma aislante. Adentro tiene una resistencia, un termostato, una barra llamada ánodo y una válvula de seguridad arriba.",
+"Todo empieza abajo, en la resistencia. Es un tubo metálico que se calienta cuando pasa la corriente, como la de una plancha, pero sumergida en el agua.",
+"El agua que toca la resistencia se calienta, se vuelve más liviana y sube. La fría baja a ocupar su lugar.",
+"Así el tanque queda en capas: caliente arriba, más fría abajo.",
+"¿Y cómo sabe cuándo parar? El termostato mide la temperatura. Cuando llega a la que elegiste con la perilla, corta la corriente. Cuando se enfría, la vuelve a dar.",
+"Ahora abres la ducha. El agua fría entra por un tubo largo que la suelta en el fondo, y empuja hacia arriba a la caliente, que sale por el tubo de arriba.",
+"Entre el tanque y la cubierta hay espuma aislante. Funciona como un termo: guarda el calor durante horas.",
+"Y un detalle clave: el ánodo de magnesio. Es un metal que se corroe más fácil que el acero. Se sacrifica para que el tanque no se oxide.",
+"Si algo falla y la presión sube demasiado, la válvula de seguridad se abre y deja escapar agua o vapor.",
+"Un dato: si tu terma suena como un hervidor, puede ser sarro acumulado sobre la resistencia. El sarro la aísla y gasta más luz.",
+"En resumen: la resistencia calienta abajo, el agua caliente sube y se guarda, y sale por arriba cuando la necesitas.",
+"Si te sirvió, dale like, suscríbete y comenta qué aparato abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo tiene tu terma agua caliente lista… a cualquier hora? Hoy abrimos la terma eléctrica por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Es un tanque de acero forrado con espuma aislante. Adentro tiene una resistencia, un termostato, una barra llamada ánodo y una válvula de seguridad arriba."
+},
+{
+"cue": "resistencia",
+"nombre": "Resistencia",
+"texto": "Todo empieza abajo, en la resistencia. Es un tubo metálico que se calienta cuando pasa la corriente, como la de una plancha, pero sumergida en el agua."
+},
+{
+"cue": "estratificacion",
+"nombre": "Agua en capas",
+"texto": "El agua que toca la resistencia se calienta, se vuelve más liviana y sube. La fría baja a ocupar su lugar. Así el tanque queda en capas: caliente arriba, más fría abajo."
+},
+{
+"cue": "termostato",
+"nombre": "Termostato",
+"texto": "¿Y cómo sabe cuándo parar? El termostato mide la temperatura. Cuando llega a la que elegiste con la perilla, corta la corriente. Cuando se enfría, la vuelve a dar."
+},
+{
+"cue": "tubos",
+"nombre": "Tubos",
+"texto": "Ahora abres la ducha. El agua fría entra por un tubo largo que la suelta en el fondo, y empuja hacia arriba a la caliente, que sale por el tubo de arriba."
+},
+{
+"cue": "aislante",
+"nombre": "Aislante",
+"texto": "Entre el tanque y la cubierta hay espuma aislante. Funciona como un termo: guarda el calor durante horas."
+},
+{
+"cue": "anodo",
+"nombre": "Ánodo",
+"texto": "Y un detalle clave: el ánodo de magnesio. Es un metal que se corroe más fácil que el acero. Se sacrifica para que el tanque no se oxide."
+},
+{
+"cue": "seguridad",
+"nombre": "Seguridad",
+"texto": "Si algo falla y la presión sube demasiado, la válvula de seguridad se abre y deja escapar agua o vapor."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: si tu terma suena como un hervidor, puede ser sarro acumulado sobre la resistencia. El sarro la aísla y gasta más luz."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: la resistencia calienta abajo, el agua caliente sube y se guarda, y sale por arriba cuando la necesitas."
+}
+]
 }
 ];
