@@ -1,0 +1,433 @@
+[
+ {
+  "video": "microondas_largo",
+  "fecha": "2026-12-05",
+  "hora": "22:45",
+  "ya": true
+ },
+ {
+  "video": "microondas_corto",
+  "fecha": "2026-12-05",
+  "hora": "22:50"
+ },
+ {
+  "video": "refrigeradora_corto",
+  "fecha": "2026-12-05",
+  "hora": "22:55"
+ },
+ {
+  "video": "refrigeradora_largo",
+  "fecha": "2026-12-06",
+  "hora": "11:00"
+ },
+ {
+  "video": "pantalla_tactil_corto",
+  "fecha": "2026-12-06",
+  "hora": "15:00"
+ },
+ {
+  "video": "pantalla_tactil_largo",
+  "fecha": "2026-12-06",
+  "hora": "19:00"
+ },
+ {
+  "video": "microondas_s1_corto",
+  "fecha": "2026-12-07",
+  "hora": "07:00"
+ },
+ {
+  "video": "gps_corto",
+  "fecha": "2026-12-07",
+  "hora": "11:00"
+ },
+ {
+  "video": "gps_largo",
+  "fecha": "2026-12-07",
+  "hora": "15:00"
+ },
+ {
+  "video": "refrigeradora_s1_corto",
+  "fecha": "2026-12-07",
+  "hora": "15:00"
+ },
+ {
+  "video": "codigo_qr_corto",
+  "fecha": "2026-12-07",
+  "hora": "19:00"
+ },
+ {
+  "video": "pantalla_tactil_s1_corto",
+  "fecha": "2026-12-07",
+  "hora": "23:00"
+ },
+ {
+  "video": "gps_s1_corto",
+  "fecha": "2026-12-08",
+  "hora": "07:00"
+ },
+ {
+  "video": "codigo_qr_largo",
+  "fecha": "2026-12-08",
+  "hora": "11:00"
+ },
+ {
+  "video": "audifonos_corto",
+  "fecha": "2026-12-08",
+  "hora": "15:00"
+ },
+ {
+  "video": "codigo_qr_s1_corto",
+  "fecha": "2026-12-08",
+  "hora": "15:00"
+ },
+ {
+  "video": "audifonos_largo",
+  "fecha": "2026-12-08",
+  "hora": "19:00"
+ },
+ {
+  "video": "audifonos_s1_corto",
+  "fecha": "2026-12-08",
+  "hora": "23:00"
+ },
+ {
+  "video": "cables_submarinos_s1_corto",
+  "fecha": "2026-12-09",
+  "hora": "07:00"
+ },
+ {
+  "video": "cables_submarinos_corto",
+  "fecha": "2026-12-09",
+  "hora": "11:00"
+ },
+ {
+  "video": "cables_submarinos_largo",
+  "fecha": "2026-12-09",
+  "hora": "15:00"
+ },
+ {
+  "video": "avion_s1_corto",
+  "fecha": "2026-12-09",
+  "hora": "15:00"
+ },
+ {
+  "video": "avion_corto",
+  "fecha": "2026-12-09",
+  "hora": "19:00"
+ },
+ {
+  "video": "ascensor_s1_corto",
+  "fecha": "2026-12-09",
+  "hora": "23:00"
+ },
+ {
+  "video": "concreto_armado_s1_corto",
+  "fecha": "2026-12-10",
+  "hora": "07:00"
+ },
+ {
+  "video": "avion_largo",
+  "fecha": "2026-12-10",
+  "hora": "11:00"
+ },
+ {
+  "video": "ascensor_corto",
+  "fecha": "2026-12-10",
+  "hora": "15:00"
+ },
+ {
+  "video": "antisismico_s1_corto",
+  "fecha": "2026-12-10",
+  "hora": "15:00"
+ },
+ {
+  "video": "ascensor_largo",
+  "fecha": "2026-12-10",
+  "hora": "19:00"
+ },
+ {
+  "video": "puente_colgante_s1_corto",
+  "fecha": "2026-12-10",
+  "hora": "23:00"
+ },
+ {
+  "video": "inodoro_s1_corto",
+  "fecha": "2026-12-11",
+  "hora": "07:00"
+ },
+ {
+  "video": "concreto_armado_corto",
+  "fecha": "2026-12-11",
+  "hora": "11:00"
+ },
+ {
+  "video": "concreto_armado_largo",
+  "fecha": "2026-12-11",
+  "hora": "15:00"
+ },
+ {
+  "video": "olla_presion_s1_corto",
+  "fecha": "2026-12-11",
+  "hora": "15:00"
+ },
+ {
+  "video": "antisismico_corto",
+  "fecha": "2026-12-11",
+  "hora": "19:00"
+ },
+ {
+  "video": "wifi_s1_corto",
+  "fecha": "2026-12-11",
+  "hora": "23:00"
+ },
+ {
+  "video": "pago_sin_contacto_s1_corto",
+  "fecha": "2026-12-12",
+  "hora": "07:00"
+ },
+ {
+  "video": "antisismico_largo",
+  "fecha": "2026-12-12",
+  "hora": "11:00"
+ },
+ {
+  "video": "puente_colgante_corto",
+  "fecha": "2026-12-12",
+  "hora": "15:00"
+ },
+ {
+  "video": "camara_celular_s1_corto",
+  "fecha": "2026-12-12",
+  "hora": "15:00"
+ },
+ {
+  "video": "puente_colgante_largo",
+  "fecha": "2026-12-12",
+  "hora": "19:00"
+ },
+ {
+  "video": "bateria_litio_s1_corto",
+  "fecha": "2026-12-12",
+  "hora": "23:00"
+ },
+ {
+  "video": "semaforo_s1_corto",
+  "fecha": "2026-12-13",
+  "hora": "07:00"
+ },
+ {
+  "video": "inodoro_corto",
+  "fecha": "2026-12-13",
+  "hora": "11:00"
+ },
+ {
+  "video": "inodoro_largo",
+  "fecha": "2026-12-13",
+  "hora": "15:00"
+ },
+ {
+  "video": "tren_electrico_s1_corto",
+  "fecha": "2026-12-13",
+  "hora": "15:00"
+ },
+ {
+  "video": "olla_presion_corto",
+  "fecha": "2026-12-13",
+  "hora": "19:00"
+ },
+ {
+  "video": "microondas_s2_corto",
+  "fecha": "2026-12-13",
+  "hora": "23:00"
+ },
+ {
+  "video": "refrigeradora_s2_corto",
+  "fecha": "2026-12-14",
+  "hora": "07:00"
+ },
+ {
+  "video": "olla_presion_largo",
+  "fecha": "2026-12-14",
+  "hora": "11:00"
+ },
+ {
+  "video": "wifi_corto",
+  "fecha": "2026-12-14",
+  "hora": "15:00"
+ },
+ {
+  "video": "pantalla_tactil_s2_corto",
+  "fecha": "2026-12-14",
+  "hora": "15:00"
+ },
+ {
+  "video": "wifi_largo",
+  "fecha": "2026-12-14",
+  "hora": "19:00"
+ },
+ {
+  "video": "gps_s2_corto",
+  "fecha": "2026-12-14",
+  "hora": "23:00"
+ },
+ {
+  "video": "codigo_qr_s2_corto",
+  "fecha": "2026-12-15",
+  "hora": "07:00"
+ },
+ {
+  "video": "pago_sin_contacto_corto",
+  "fecha": "2026-12-15",
+  "hora": "11:00"
+ },
+ {
+  "video": "pago_sin_contacto_largo",
+  "fecha": "2026-12-15",
+  "hora": "15:00"
+ },
+ {
+  "video": "audifonos_s2_corto",
+  "fecha": "2026-12-15",
+  "hora": "15:00"
+ },
+ {
+  "video": "camara_celular_corto",
+  "fecha": "2026-12-15",
+  "hora": "19:00"
+ },
+ {
+  "video": "cables_submarinos_s2_corto",
+  "fecha": "2026-12-15",
+  "hora": "23:00"
+ },
+ {
+  "video": "avion_s2_corto",
+  "fecha": "2026-12-16",
+  "hora": "07:00"
+ },
+ {
+  "video": "camara_celular_largo",
+  "fecha": "2026-12-16",
+  "hora": "11:00"
+ },
+ {
+  "video": "bateria_litio_corto",
+  "fecha": "2026-12-16",
+  "hora": "15:00"
+ },
+ {
+  "video": "ascensor_s2_corto",
+  "fecha": "2026-12-16",
+  "hora": "15:00"
+ },
+ {
+  "video": "bateria_litio_largo",
+  "fecha": "2026-12-16",
+  "hora": "19:00"
+ },
+ {
+  "video": "concreto_armado_s2_corto",
+  "fecha": "2026-12-16",
+  "hora": "23:00"
+ },
+ {
+  "video": "antisismico_s2_corto",
+  "fecha": "2026-12-17",
+  "hora": "07:00"
+ },
+ {
+  "video": "semaforo_corto",
+  "fecha": "2026-12-17",
+  "hora": "11:00"
+ },
+ {
+  "video": "semaforo_largo",
+  "fecha": "2026-12-17",
+  "hora": "15:00"
+ },
+ {
+  "video": "puente_colgante_s2_corto",
+  "fecha": "2026-12-17",
+  "hora": "15:00"
+ },
+ {
+  "video": "tren_electrico_corto",
+  "fecha": "2026-12-17",
+  "hora": "19:00"
+ },
+ {
+  "video": "inodoro_s2_corto",
+  "fecha": "2026-12-17",
+  "hora": "23:00"
+ },
+ {
+  "video": "olla_presion_s2_corto",
+  "fecha": "2026-12-18",
+  "hora": "07:00"
+ },
+ {
+  "video": "tren_electrico_largo",
+  "fecha": "2026-12-18",
+  "hora": "11:00"
+ },
+ {
+  "video": "lavadora_corto",
+  "fecha": "2026-12-18",
+  "hora": "15:00"
+ },
+ {
+  "video": "wifi_s2_corto",
+  "fecha": "2026-12-18",
+  "hora": "15:00"
+ },
+ {
+  "video": "lavadora_largo",
+  "fecha": "2026-12-18",
+  "hora": "19:00"
+ },
+ {
+  "video": "pago_sin_contacto_s2_corto",
+  "fecha": "2026-12-18",
+  "hora": "23:00"
+ },
+ {
+  "video": "camara_celular_s2_corto",
+  "fecha": "2026-12-19",
+  "hora": "07:00"
+ },
+ {
+  "video": "licuadora_corto",
+  "fecha": "2026-12-19",
+  "hora": "11:00"
+ },
+ {
+  "video": "licuadora_largo",
+  "fecha": "2026-12-19",
+  "hora": "15:00"
+ },
+ {
+  "video": "bateria_litio_s2_corto",
+  "fecha": "2026-12-19",
+  "hora": "15:00"
+ },
+ {
+  "video": "terma_corto",
+  "fecha": "2026-12-19",
+  "hora": "19:00"
+ },
+ {
+  "video": "semaforo_s2_corto",
+  "fecha": "2026-12-19",
+  "hora": "23:00"
+ },
+ {
+  "video": "tren_electrico_s2_corto",
+  "fecha": "2026-12-20",
+  "hora": "07:00"
+ },
+ {
+  "video": "terma_largo",
+  "fecha": "2026-12-20",
+  "hora": "11:00"
+ }
+]
