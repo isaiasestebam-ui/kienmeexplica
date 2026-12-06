@@ -8,139 +8,179 @@ window.CALENDARIO = [
   "fecha": "2026-12-05",
   "hora": "22:45",
   "yt_corto": "UiJfpxVcWP0",
-  "yt_largo": "yCHyPy6IRR4"
+  "yt_largo": "yCHyPy6IRR4",
+  "pub_corto": "2026-12-05T22:50:00-05:00",
+  "pub_largo": "2026-12-05T22:45:00-05:00"
  },
  {
   "id": "refrigeradora",
   "fecha": "2026-12-05",
   "hora": "22:55",
   "yt_corto": "tWr9Ahngh-w",
-  "yt_largo": "TgrQ72ROszs"
+  "yt_largo": "TgrQ72ROszs",
+  "pub_corto": "2026-12-05T22:55:00-05:00",
+  "pub_largo": "2026-12-06T11:00:00-05:00"
  },
  {
   "id": "pantalla_tactil",
   "fecha": "2026-12-06",
   "hora": "15:00",
   "yt_corto": "f4dd_GF0S0M",
-  "yt_largo": "CuVecjRcXDI"
+  "yt_largo": "CuVecjRcXDI",
+  "pub_corto": "2026-12-06T15:00:00-05:00",
+  "pub_largo": "2026-12-06T19:00:00-05:00"
  },
  {
   "id": "gps",
   "fecha": "2026-12-07",
   "hora": "11:00",
   "yt_corto": "g3p22X2VQ9g",
-  "yt_largo": "ntDgyNVR5v8"
+  "yt_largo": "ntDgyNVR5v8",
+  "pub_corto": "2026-12-07T11:00:00-05:00",
+  "pub_largo": "2026-12-07T15:00:00-05:00"
  },
  {
   "id": "codigo_qr",
   "fecha": "2026-12-07",
   "hora": "19:00",
   "yt_corto": "g8n7tqbJUdc",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-07T19:00:00-05:00",
+  "pub_largo": "2026-12-08T11:00:00-05:00"
  },
  {
   "id": "audifonos",
   "fecha": "2026-12-08",
   "hora": "15:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-08T15:00:00-05:00",
+  "pub_largo": "2026-12-08T19:00:00-05:00"
  },
  {
   "id": "cables_submarinos",
   "fecha": "2026-12-09",
   "hora": "11:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-09T11:00:00-05:00",
+  "pub_largo": "2026-12-09T15:00:00-05:00"
  },
  {
   "id": "avion",
   "fecha": "2026-12-09",
   "hora": "19:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-09T19:00:00-05:00",
+  "pub_largo": "2026-12-10T11:00:00-05:00"
  },
  {
   "id": "ascensor",
   "fecha": "2026-12-10",
   "hora": "15:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-10T15:00:00-05:00",
+  "pub_largo": "2026-12-10T19:00:00-05:00"
  },
  {
   "id": "concreto_armado",
   "fecha": "2026-12-11",
   "hora": "11:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-11T11:00:00-05:00",
+  "pub_largo": "2026-12-11T15:00:00-05:00"
  },
  {
   "id": "antisismico",
   "fecha": "2026-12-11",
   "hora": "19:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-11T19:00:00-05:00",
+  "pub_largo": "2026-12-12T11:00:00-05:00"
  },
  {
   "id": "puente_colgante",
   "fecha": "2026-12-12",
   "hora": "15:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-12T15:00:00-05:00",
+  "pub_largo": "2026-12-12T19:00:00-05:00"
  },
  {
   "id": "inodoro",
   "fecha": "2026-12-13",
   "hora": "11:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-13T11:00:00-05:00",
+  "pub_largo": "2026-12-13T15:00:00-05:00"
  },
  {
   "id": "olla_presion",
   "fecha": "2026-12-13",
   "hora": "19:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-13T19:00:00-05:00",
+  "pub_largo": "2026-12-14T11:00:00-05:00"
  },
  {
   "id": "wifi",
   "fecha": "2026-12-14",
   "hora": "15:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-14T15:00:00-05:00",
+  "pub_largo": "2026-12-14T19:00:00-05:00"
  },
  {
   "id": "pago_sin_contacto",
   "fecha": "2026-12-15",
   "hora": "11:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-15T11:00:00-05:00",
+  "pub_largo": "2026-12-15T15:00:00-05:00"
  },
  {
   "id": "camara_celular",
   "fecha": "2026-12-15",
   "hora": "19:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-15T19:00:00-05:00",
+  "pub_largo": "2026-12-16T11:00:00-05:00"
  },
  {
   "id": "bateria_litio",
   "fecha": "2026-12-16",
   "hora": "15:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-16T15:00:00-05:00",
+  "pub_largo": "2026-12-16T19:00:00-05:00"
  },
  {
   "id": "semaforo",
   "fecha": "2026-12-17",
   "hora": "11:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-17T11:00:00-05:00",
+  "pub_largo": "2026-12-17T15:00:00-05:00"
  },
  {
   "id": "tren_electrico",
   "fecha": "2026-12-17",
   "hora": "19:00",
   "yt_corto": "",
-  "yt_largo": ""
+  "yt_largo": "",
+  "pub_corto": "2026-12-17T19:00:00-05:00",
+  "pub_largo": "2026-12-18T11:00:00-05:00"
  }
 ];

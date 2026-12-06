@@ -163,14 +163,15 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--linea)}
     document.querySelectorAll('.paso').forEach(b => b.classList.toggle('on', b.dataset.cue === cue));
   }
   function video(id, tipo) {
-    const yt = (CAL[id] || {})['yt_' + tipo];
+    const c = CAL[id] || {}, pub = c['pub_' + tipo];
+    const yt = (!pub || new Date(pub) <= new Date()) ? c['yt_' + tipo] : '';
     if (yt) return `<div class="yt ${tipo === 'corto' ? 'vert' : 'hor'}"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(yt)}" title="Video en YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
     const src = `videos/${id}_${tipo}.mp4`;
     return `<video class="${tipo === 'corto' ? 'vert' : 'hor'}" src="${src}" controls playsinline preload="metadata" onerror="this.outerHTML='<div class=&quot;falta ${tipo === 'corto' ? 'vert' : 'hor'}&quot;>Video en preparación</div>'"></video>`;
   }
   function mostrarTema(t) {
     actual = t; parar();
-    const c = CAL[t.id] || {}, ytUrl = c.yt_largo ? `https://www.youtube.com/watch?v=${encodeURIComponent(c.yt_largo)}` : (c.yt_corto ? `https://www.youtube.com/shorts/${encodeURIComponent(c.yt_corto)}` : '');
+    const c = CAL[t.id] || {}, ya = k => !c['pub_' + k] || new Date(c['pub_' + k]) <= new Date(), ytUrl = (c.yt_largo && ya('largo')) ? `https://www.youtube.com/watch?v=${encodeURIComponent(c.yt_largo)}` : ((c.yt_corto && ya('corto')) ? `https://www.youtube.com/shorts/${encodeURIComponent(c.yt_corto)}` : '');
     $('#cabTema').innerHTML = `<span class="tag">${esc(t.cat)} · ${String(t.n).padStart(2, '0')}</span><h2>${esc(t.titulo)}</h2><p class="gancho">${esc(t.gancho)}</p><p class="estreno">Estrenado el ${esc(fechaTxt(estreno(t.id)))}${ytUrl ? ` · <a href="${ytUrl}" target="_blank" rel="noopener">Ver en YouTube</a>` : ''}</p>`;
     $('#vidCorto').innerHTML = video(t.id, 'corto'); $('#vidLargo').innerHTML = video(t.id, 'largo');
     $('#pasos').innerHTML = t.pasos.map(p => `<button class="paso" data-cue="${esc(p.cue)}">${esc(p.nombre)}</button>`).join('');
