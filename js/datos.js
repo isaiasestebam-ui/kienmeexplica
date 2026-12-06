@@ -1551,7 +1551,7 @@ window.TEMAS = [
 },
 {
 "cue": "agua",
-"nombre": "Agua",
+"nombre": "Agua que gotea",
 "texto": "Cuando la prendes, la puerta se traba y se abre una válvula eléctrica. El agua pasa primero por el cajón del detergente y se lleva el jabón hacia la tina."
 },
 {
@@ -1760,6 +1760,235 @@ window.TEMAS = [
 "cue": "resumen",
 "nombre": "Resumen",
 "texto": "En resumen: la resistencia calienta abajo, el agua caliente sube y se guarda, y sale por arriba cuando la necesitas."
+}
+]
+},
+{
+"id": "aire_acondicionado",
+"n": 24,
+"titulo": "El aire acondicionado",
+"cat": "Casa",
+"gancho": "¿Sabías que tu aire acondicionado no fabrica frío? ¡Lo que hace es sacar el calor a la calle!",
+"corto": [
+"¿Sabías que tu aire acondicionado no fabrica frío?",
+"¡Lo que hace es sacar el calor a la calle!",
+"Adentro hay un serpentín helado. El aire caliente de tu cuarto pasa por ahí… y le deja su calor.",
+"Un gas se lleva ese calor por tubos de cobre hasta afuera, donde un compresor lo aprieta y lo pone todavía más caliente.",
+"Y un ventilador lo bota a la calle. Por eso la caja de afuera sopla aire caliente.",
+"¿Y el agua que gotea? Es la humedad de tu cuarto, que se condensa en el serpentín frío.",
+"Dale like, suscríbete y comenta: ¿qué aparato abro mañana?"
+],
+"largo": [
+"¿Cómo enfría tu cuarto una caja colgada en la pared?",
+"Hoy abrimos el aire acondicionado por dentro.",
+"Mira el plano. Un equipo split tiene dos partes: la unidad interior, dentro del cuarto, y la unidad exterior, en la calle. Las unen dos tubos de cobre por donde circula un refrigerante.",
+"Empecemos adentro. El refrigerante llega muy frío al serpentín de la unidad interior. Una turbina hace pasar por ahí el aire del cuarto.",
+"El aire le entrega su calor al refrigerante y sale frío. El refrigerante, al recibir ese calor, se evapora y se vuelve gas.",
+"Ese gas viaja por el tubo hasta la unidad exterior. Allí lo recibe el compresor, que lo aprieta. Al apretarlo, su temperatura sube mucho, más que la del aire de la calle.",
+"Ahora pasa por el serpentín exterior. Como está más caliente que el aire de afuera, le entrega su calor. Un ventilador ayuda a botarlo, y el gas vuelve a ser líquido.",
+"Antes de regresar, el líquido pasa por la válvula de expansión. Es un paso muy angosto: la presión cae de golpe y el refrigerante se enfría. Y el ciclo vuelve a empezar.",
+"¿Y por qué gotea? El aire tibio trae humedad. Al tocar el serpentín frío, esa humedad se condensa en gotas, como en un vaso con hielo. Una manguera la lleva afuera.",
+"Un dato: el aire acondicionado moderno lo inventó Willis Carrier en mil novecientos dos. Y no era para dar frío: era para controlar la humedad en una imprenta.",
+"En resumen: roba el calor del cuarto, lo lleva por los tubos, y lo bota en la calle.",
+"Si te sirvió, dale like, suscríbete y comenta qué aparato abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo enfría tu cuarto una caja colgada en la pared? Hoy abrimos el aire acondicionado por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Un equipo split tiene dos partes: la unidad interior, dentro del cuarto, y la unidad exterior, en la calle. Las unen dos tubos de cobre por donde circula un refrigerante."
+},
+{
+"cue": "evaporador",
+"nombre": "Evaporador",
+"texto": "Empecemos adentro. El refrigerante llega muy frío al serpentín de la unidad interior. Una turbina hace pasar por ahí el aire del cuarto. El aire le entrega su calor al refrigerante y sale frío. El refrigerante, al recibir ese calor, se evapora y se vuelve gas."
+},
+{
+"cue": "compresor",
+"nombre": "Compresor",
+"texto": "Ese gas viaja por el tubo hasta la unidad exterior. Allí lo recibe el compresor, que lo aprieta. Al apretarlo, su temperatura sube mucho, más que la del aire de la calle."
+},
+{
+"cue": "condensador",
+"nombre": "Condensador",
+"texto": "Ahora pasa por el serpentín exterior. Como está más caliente que el aire de afuera, le entrega su calor. Un ventilador ayuda a botarlo, y el gas vuelve a ser líquido."
+},
+{
+"cue": "valvula",
+"nombre": "Válvula",
+"texto": "Antes de regresar, el líquido pasa por la válvula de expansión. Es un paso muy angosto: la presión cae de golpe y el refrigerante se enfría. Y el ciclo vuelve a empezar."
+},
+{
+"cue": "agua",
+"nombre": "Agua que gotea",
+"texto": "¿Y por qué gotea? El aire tibio trae humedad. Al tocar el serpentín frío, esa humedad se condensa en gotas, como en un vaso con hielo. Una manguera la lleva afuera."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: el aire acondicionado moderno lo inventó Willis Carrier en mil novecientos dos. Y no era para dar frío: era para controlar la humedad en una imprenta."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: roba el calor del cuarto, lo lleva por los tubos, y lo bota en la calle."
+}
+]
+},
+{
+"id": "cerradura",
+"n": 25,
+"titulo": "La cerradura de llave",
+"cat": "Casa",
+"gancho": "¿Por qué tu llave abre tu puerta… y la de tu vecino no?",
+"corto": [
+"¿Por qué tu llave abre tu puerta… y la de tu vecino no?",
+"Dentro de la cerradura hay unos pines empujados por resortes. Cruzan el cilindro y no lo dejan girar.",
+"Cuando metes tu llave, cada diente levanta un pin a una altura distinta.",
+"Con la llave correcta, todos quedan alineados justo en el borde.",
+"Y recién ahí el cilindro gira y mueve el pestillo.",
+"Con otra llave, basta que un solo pin quede mal… y no gira.",
+"Dale like, suscríbete y comenta: ¿qué abro mañana?"
+],
+"largo": [
+"¿Cómo sabe una cerradura cuál es su llave?",
+"Hoy abrimos la cerradura por dentro.",
+"Mira el plano. Hay una carcasa fija y, adentro, un cilindro que gira, llamado rotor. Encima van cinco columnas, y en cada una hay un pin, un contrapin y un resorte.",
+"Sin llave, los resortes empujan todo hacia abajo. Los contrapines quedan cruzados entre la carcasa y el rotor, como cinco trancas. Así, el rotor no puede girar.",
+"Ahora entra la llave. Sus dientes son rampas: al pasar, suben y bajan cada pin. Y cada pin tiene un largo distinto.",
+"Con la llave correcta, cada diente levanta su pin exactamente hasta el borde del rotor. Ese borde se llama línea de corte. Los cinco quedan alineados al mismo tiempo.",
+"Ya nada cruza la línea. El rotor queda libre, gira con la llave y, por atrás, una leva mueve el pestillo. La puerta abre.",
+"¿Y con otra llave? Sus dientes tienen otras alturas. Algunos pines quedan muy arriba y otros muy abajo. Basta que uno cruce la línea para trabar el giro.",
+"Un dato: la idea tiene unos cuatro mil años. En el antiguo Egipto ya había cerraduras de madera con pasadores. La versión moderna la patentó Linus Yale hijo, en la década de mil ochocientos sesenta.",
+"En resumen: los pines traban el rotor, la llave correcta los alinea, y el rotor gira y mueve el pestillo.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo sabe una cerradura cuál es su llave? Hoy abrimos la cerradura por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Hay una carcasa fija y, adentro, un cilindro que gira, llamado rotor. Encima van cinco columnas, y en cada una hay un pin, un contrapin y un resorte."
+},
+{
+"cue": "pines",
+"nombre": "Pines",
+"texto": "Sin llave, los resortes empujan todo hacia abajo. Los contrapines quedan cruzados entre la carcasa y el rotor, como cinco trancas. Así, el rotor no puede girar."
+},
+{
+"cue": "llave",
+"nombre": "Llave",
+"texto": "Ahora entra la llave. Sus dientes son rampas: al pasar, suben y bajan cada pin. Y cada pin tiene un largo distinto."
+},
+{
+"cue": "linea",
+"nombre": "Línea de corte",
+"texto": "Con la llave correcta, cada diente levanta su pin exactamente hasta el borde del rotor. Ese borde se llama línea de corte. Los cinco quedan alineados al mismo tiempo."
+},
+{
+"cue": "giro",
+"nombre": "Giro",
+"texto": "Ya nada cruza la línea. El rotor queda libre, gira con la llave y, por atrás, una leva mueve el pestillo. La puerta abre."
+},
+{
+"cue": "equivocada",
+"nombre": "Llave equivocada",
+"texto": "¿Y con otra llave? Sus dientes tienen otras alturas. Algunos pines quedan muy arriba y otros muy abajo. Basta que uno cruce la línea para trabar el giro."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: la idea tiene unos cuatro mil años. En el antiguo Egipto ya había cerraduras de madera con pasadores. La versión moderna la patentó Linus Yale hijo, en la década de mil ochocientos sesenta."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: los pines traban el rotor, la llave correcta los alinea, y el rotor gira y mueve el pestillo."
+}
+]
+},
+{
+"id": "foco_led",
+"n": 26,
+"titulo": "El foco LED",
+"cat": "Casa",
+"gancho": "¿Sabías que tu foco LED blanco… en realidad es azul?",
+"corto": [
+"¿Sabías que tu foco LED blanco… en realidad es azul?",
+"Adentro hay unos chips diminutos. Cuando pasa la corriente, sus electrones caen en huecos… y sueltan luz.",
+"Esa luz es azul. Encima lleva una capa de fósforo amarillo que convierte parte en otros colores. Mezclados, tus ojos ven blanco.",
+"El foco antiguo calentaba un alambre hasta que brillara: casi toda su energía se iba en calor.",
+"El LED gasta mucho menos. Aun así tiene aletas, porque al chip no le gusta el calor.",
+"Dale like, suscríbete y comenta: ¿qué aparato abro mañana?"
+],
+"largo": [
+"¿Cómo da tanta luz un foco que casi no calienta?",
+"Hoy abrimos el foco LED por dentro.",
+"Mira el plano. Abajo, la rosca. Dentro del cuerpo, un pequeño circuito llamado driver. Encima, una placa con los chips LED, y arriba, el difusor que reparte la luz.",
+"La corriente de tu casa es alterna y de alto voltaje. El LED necesita corriente continua y poco voltaje. El driver hace esa conversión.",
+"Ahora el chip. Tiene dos capas: una con electrones de sobra y otra con huecos, es decir, lugares vacíos. Con la corriente, los electrones cruzan y caen en los huecos.",
+"Al caer, pierden energía, y esa energía sale convertida en luz. No hay que calentar nada: la electricidad pasa casi directo a luz.",
+"Pero el chip da luz azul. Para tener blanco, se cubre con fósforo amarillo: absorbe parte del azul y lo emite en otros colores. La mezcla se ve blanca.",
+"Compáralo con el foco incandescente: calienta un alambre a más de dos mil grados. Menos de la décima parte de su energía sale como luz; el resto es calor.",
+"El LED se calienta mucho menos, pero su chip es delicado. Por eso el cuerpo tiene un disipador con aletas que saca el calor. Si se recalienta, dura menos.",
+"Un dato: el LED azul fue tan difícil de lograr que sus creadores ganaron el Premio Nobel de Física en dos mil catorce. Sin él no habría focos LED blancos.",
+"En resumen: el driver prepara la corriente, el chip la convierte en luz azul, y el fósforo la vuelve blanca.",
+"Si te sirvió, dale like, suscríbete y comenta qué aparato abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo da tanta luz un foco que casi no calienta? Hoy abrimos el foco LED por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Abajo, la rosca. Dentro del cuerpo, un pequeño circuito llamado driver. Encima, una placa con los chips LED, y arriba, el difusor que reparte la luz."
+},
+{
+"cue": "driver",
+"nombre": "Driver",
+"texto": "La corriente de tu casa es alterna y de alto voltaje. El LED necesita corriente continua y poco voltaje. El driver hace esa conversión."
+},
+{
+"cue": "chip",
+"nombre": "Chip",
+"texto": "Ahora el chip. Tiene dos capas: una con electrones de sobra y otra con huecos, es decir, lugares vacíos. Con la corriente, los electrones cruzan y caen en los huecos. Al caer, pierden energía, y esa energía sale convertida en luz. No hay que calentar nada: la electricidad pasa casi directo a luz."
+},
+{
+"cue": "azul",
+"nombre": "Luz azul a blanca",
+"texto": "Pero el chip da luz azul. Para tener blanco, se cubre con fósforo amarillo: absorbe parte del azul y lo emite en otros colores. La mezcla se ve blanca."
+},
+{
+"cue": "comparacion",
+"nombre": "Comparación",
+"texto": "Compáralo con el foco incandescente: calienta un alambre a más de dos mil grados. Menos de la décima parte de su energía sale como luz; el resto es calor."
+},
+{
+"cue": "calor",
+"nombre": "Calor",
+"texto": "El LED se calienta mucho menos, pero su chip es delicado. Por eso el cuerpo tiene un disipador con aletas que saca el calor. Si se recalienta, dura menos."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: el LED azul fue tan difícil de lograr que sus creadores ganaron el Premio Nobel de Física en dos mil catorce. Sin él no habría focos LED blancos."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el driver prepara la corriente, el chip la convierte en luz azul, y el fósforo la vuelve blanca."
 }
 ]
 }

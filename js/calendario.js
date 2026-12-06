@@ -1,5 +1,5 @@
 // Calendario de estrenos de ¿Kien me explica?.
-// Un tema aparece en la web cuando se estrena su primer video en YouTube (hora de Lima). Se publican 3 videos por día.
+// Un tema aparece en la web cuando se estrena su primer video en YouTube (hora de Lima). Cada día: Short a la 1 p. m., video a las 7 p. m. y Short a las 9 p. m.
 // Cuando YouTube te dé el ID de cada video (lo que va después de "v=" o de "/shorts/"), pégalo en yt_corto y yt_largo.
 // Para liberar o mover un tema, cambia su fecha. Para que salga ya, pon una fecha pasada.
 window.CALENDARIO = [
@@ -19,7 +19,7 @@ window.CALENDARIO = [
   "yt_corto": "tWr9Ahngh-w",
   "yt_largo": "TgrQ72ROszs",
   "pub_corto": "2026-12-05T22:55:00-05:00",
-  "pub_largo": "2026-12-06T11:00:00-05:00"
+  "pub_largo": "2026-12-06T00:00:00-05:00"
  },
  {
   "id": "pantalla_tactil",
@@ -41,173 +41,200 @@ window.CALENDARIO = [
  },
  {
   "id": "codigo_qr",
-  "fecha": "2026-12-07",
-  "hora": "19:00",
+  "fecha": "2026-12-08",
+  "hora": "13:00",
   "yt_corto": "g8n7tqbJUdc",
   "yt_largo": "",
-  "pub_corto": "2026-12-07T19:00:00-05:00",
-  "pub_largo": "2026-12-08T11:00:00-05:00"
- },
- {
-  "id": "audifonos",
-  "fecha": "2026-12-08",
-  "hora": "15:00",
-  "yt_corto": "",
-  "yt_largo": "",
-  "pub_corto": "2026-12-08T15:00:00-05:00",
+  "pub_corto": "2026-12-08T13:00:00-05:00",
   "pub_largo": "2026-12-08T19:00:00-05:00"
  },
  {
+  "id": "audifonos",
+  "fecha": "2026-12-09",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2026-12-09T13:00:00-05:00",
+  "pub_largo": "2026-12-09T19:00:00-05:00"
+ },
+ {
   "id": "cables_submarinos",
-  "fecha": "2026-12-09",
-  "hora": "11:00",
-  "yt_corto": "",
-  "yt_largo": "",
-  "pub_corto": "2026-12-09T11:00:00-05:00",
-  "pub_largo": "2026-12-09T15:00:00-05:00"
- },
- {
-  "id": "avion",
-  "fecha": "2026-12-09",
-  "hora": "19:00",
-  "yt_corto": "",
-  "yt_largo": "",
-  "pub_corto": "2026-12-09T19:00:00-05:00",
-  "pub_largo": "2026-12-10T11:00:00-05:00"
- },
- {
-  "id": "ascensor",
   "fecha": "2026-12-10",
-  "hora": "15:00",
+  "hora": "13:00",
   "yt_corto": "",
   "yt_largo": "",
-  "pub_corto": "2026-12-10T15:00:00-05:00",
+  "pub_corto": "2026-12-10T13:00:00-05:00",
   "pub_largo": "2026-12-10T19:00:00-05:00"
  },
  {
-  "id": "concreto_armado",
+  "id": "avion",
   "fecha": "2026-12-11",
-  "hora": "11:00",
+  "hora": "13:00",
   "yt_corto": "",
   "yt_largo": "",
-  "pub_corto": "2026-12-11T11:00:00-05:00",
-  "pub_largo": "2026-12-11T15:00:00-05:00"
+  "pub_corto": "2026-12-11T13:00:00-05:00",
+  "pub_largo": "2026-12-11T19:00:00-05:00"
  },
  {
-  "id": "antisismico",
-  "fecha": "2026-12-11",
-  "hora": "19:00",
-  "yt_corto": "",
-  "yt_largo": "",
-  "pub_corto": "2026-12-11T19:00:00-05:00",
-  "pub_largo": "2026-12-12T11:00:00-05:00"
- },
- {
-  "id": "puente_colgante",
+  "id": "ascensor",
   "fecha": "2026-12-12",
-  "hora": "15:00",
+  "hora": "13:00",
   "yt_corto": "",
   "yt_largo": "",
-  "pub_corto": "2026-12-12T15:00:00-05:00",
+  "pub_corto": "2026-12-12T13:00:00-05:00",
   "pub_largo": "2026-12-12T19:00:00-05:00"
  },
  {
-  "id": "inodoro",
+  "id": "concreto_armado",
   "fecha": "2026-12-13",
-  "hora": "11:00",
+  "hora": "13:00",
   "yt_corto": "",
   "yt_largo": "",
-  "pub_corto": "2026-12-13T11:00:00-05:00",
-  "pub_largo": "2026-12-13T15:00:00-05:00"
+  "pub_corto": "2026-12-13T13:00:00-05:00",
+  "pub_largo": "2026-12-13T19:00:00-05:00"
  },
  {
-  "id": "olla_presion",
-  "fecha": "2026-12-13",
-  "hora": "19:00",
-  "yt_corto": "",
-  "yt_largo": "",
-  "pub_corto": "2026-12-13T19:00:00-05:00",
-  "pub_largo": "2026-12-14T11:00:00-05:00"
- },
- {
-  "id": "wifi",
+  "id": "antisismico",
   "fecha": "2026-12-14",
-  "hora": "15:00",
+  "hora": "13:00",
   "yt_corto": "",
   "yt_largo": "",
-  "pub_corto": "2026-12-14T15:00:00-05:00",
+  "pub_corto": "2026-12-14T13:00:00-05:00",
   "pub_largo": "2026-12-14T19:00:00-05:00"
  },
  {
-  "id": "pago_sin_contacto",
+  "id": "puente_colgante",
   "fecha": "2026-12-15",
-  "hora": "11:00",
+  "hora": "13:00",
   "yt_corto": "",
   "yt_largo": "",
-  "pub_corto": "2026-12-15T11:00:00-05:00",
-  "pub_largo": "2026-12-15T15:00:00-05:00"
+  "pub_corto": "2026-12-15T13:00:00-05:00",
+  "pub_largo": "2026-12-15T19:00:00-05:00"
  },
  {
-  "id": "camara_celular",
-  "fecha": "2026-12-15",
-  "hora": "19:00",
-  "yt_corto": "",
-  "yt_largo": "",
-  "pub_corto": "2026-12-15T19:00:00-05:00",
-  "pub_largo": "2026-12-16T11:00:00-05:00"
- },
- {
-  "id": "bateria_litio",
+  "id": "inodoro",
   "fecha": "2026-12-16",
-  "hora": "15:00",
+  "hora": "13:00",
   "yt_corto": "",
   "yt_largo": "",
-  "pub_corto": "2026-12-16T15:00:00-05:00",
+  "pub_corto": "2026-12-16T13:00:00-05:00",
   "pub_largo": "2026-12-16T19:00:00-05:00"
  },
  {
-  "id": "semaforo",
+  "id": "olla_presion",
   "fecha": "2026-12-17",
-  "hora": "11:00",
+  "hora": "13:00",
   "yt_corto": "",
   "yt_largo": "",
-  "pub_corto": "2026-12-17T11:00:00-05:00",
-  "pub_largo": "2026-12-17T15:00:00-05:00"
+  "pub_corto": "2026-12-17T13:00:00-05:00",
+  "pub_largo": "2026-12-17T19:00:00-05:00"
  },
  {
-  "id": "tren_electrico",
-  "fecha": "2026-12-17",
-  "hora": "19:00",
-  "yt_corto": "",
-  "yt_largo": "",
-  "pub_corto": "2026-12-17T19:00:00-05:00",
-  "pub_largo": "2026-12-18T11:00:00-05:00"
- },
- {
-  "id": "lavadora",
+  "id": "wifi",
   "fecha": "2026-12-18",
-  "hora": "15:00",
+  "hora": "13:00",
   "yt_corto": "",
   "yt_largo": "",
-  "pub_corto": "2026-12-18T15:00:00-05:00",
+  "pub_corto": "2026-12-18T13:00:00-05:00",
   "pub_largo": "2026-12-18T19:00:00-05:00"
  },
  {
-  "id": "licuadora",
+  "id": "pago_sin_contacto",
   "fecha": "2026-12-19",
-  "hora": "11:00",
+  "hora": "13:00",
   "yt_corto": "",
   "yt_largo": "",
-  "pub_corto": "2026-12-19T11:00:00-05:00",
-  "pub_largo": "2026-12-19T15:00:00-05:00"
+  "pub_corto": "2026-12-19T13:00:00-05:00",
+  "pub_largo": "2026-12-19T19:00:00-05:00"
+ },
+ {
+  "id": "camara_celular",
+  "fecha": "2026-12-20",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2026-12-20T13:00:00-05:00",
+  "pub_largo": "2026-12-20T19:00:00-05:00"
+ },
+ {
+  "id": "bateria_litio",
+  "fecha": "2026-12-21",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2026-12-21T13:00:00-05:00",
+  "pub_largo": "2026-12-21T19:00:00-05:00"
+ },
+ {
+  "id": "semaforo",
+  "fecha": "2026-12-22",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2026-12-22T13:00:00-05:00",
+  "pub_largo": "2026-12-22T19:00:00-05:00"
+ },
+ {
+  "id": "tren_electrico",
+  "fecha": "2026-12-23",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2026-12-23T13:00:00-05:00",
+  "pub_largo": "2026-12-23T19:00:00-05:00"
+ },
+ {
+  "id": "lavadora",
+  "fecha": "2026-12-24",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2026-12-24T13:00:00-05:00",
+  "pub_largo": "2026-12-24T19:00:00-05:00"
+ },
+ {
+  "id": "licuadora",
+  "fecha": "2026-12-25",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2026-12-25T13:00:00-05:00",
+  "pub_largo": "2026-12-25T19:00:00-05:00"
  },
  {
   "id": "terma",
-  "fecha": "2026-12-19",
-  "hora": "19:00",
+  "fecha": "2026-12-26",
+  "hora": "13:00",
   "yt_corto": "",
   "yt_largo": "",
-  "pub_corto": "2026-12-19T19:00:00-05:00",
-  "pub_largo": "2026-12-20T11:00:00-05:00"
+  "pub_corto": "2026-12-26T13:00:00-05:00",
+  "pub_largo": "2026-12-26T19:00:00-05:00"
+ },
+ {
+  "id": "aire_acondicionado",
+  "fecha": "2026-12-27",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2026-12-27T13:00:00-05:00",
+  "pub_largo": "2026-12-27T19:00:00-05:00"
+ },
+ {
+  "id": "cerradura",
+  "fecha": "2026-12-28",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2026-12-28T13:00:00-05:00",
+  "pub_largo": "2026-12-28T19:00:00-05:00"
+ },
+ {
+  "id": "foco_led",
+  "fecha": "2026-12-29",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2026-12-29T13:00:00-05:00",
+  "pub_largo": "2026-12-29T19:00:00-05:00"
  }
 ];
