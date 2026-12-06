@@ -320,6 +320,11 @@
   "hora": "19:00"
  },
  {
+  "video": "lavadora_s1_corto",
+  "fecha": "2026-12-24",
+  "hora": "21:00"
+ },
+ {
   "video": "licuadora_corto",
   "fecha": "2026-12-25",
   "hora": "13:00"
@@ -328,6 +333,11 @@
   "video": "licuadora_largo",
   "fecha": "2026-12-25",
   "hora": "19:00"
+ },
+ {
+  "video": "licuadora_s1_corto",
+  "fecha": "2026-12-25",
+  "hora": "21:00"
  },
  {
   "video": "terma_corto",
@@ -340,6 +350,11 @@
   "hora": "19:00"
  },
  {
+  "video": "terma_s1_corto",
+  "fecha": "2026-12-26",
+  "hora": "21:00"
+ },
+ {
   "video": "aire_acondicionado_corto",
   "fecha": "2026-12-27",
   "hora": "13:00"
@@ -348,6 +363,11 @@
   "video": "aire_acondicionado_largo",
   "fecha": "2026-12-27",
   "hora": "19:00"
+ },
+ {
+  "video": "aire_acondicionado_s1_corto",
+  "fecha": "2026-12-27",
+  "hora": "21:00"
  },
  {
   "video": "cerradura_corto",
@@ -360,6 +380,11 @@
   "hora": "19:00"
  },
  {
+  "video": "cerradura_s1_corto",
+  "fecha": "2026-12-28",
+  "hora": "21:00"
+ },
+ {
   "video": "foco_led_corto",
   "fecha": "2026-12-29",
   "hora": "13:00"
@@ -368,5 +393,55 @@
   "video": "foco_led_largo",
   "fecha": "2026-12-29",
   "hora": "19:00"
+ },
+ {
+  "video": "foco_led_s1_corto",
+  "fecha": "2026-12-29",
+  "hora": "21:00"
+ },
+ {
+  "video": "termostato_plancha_corto",
+  "fecha": "2026-12-30",
+  "hora": "13:00"
+ },
+ {
+  "video": "termostato_plancha_largo",
+  "fecha": "2026-12-30",
+  "hora": "19:00"
+ },
+ {
+  "video": "termostato_plancha_s1_corto",
+  "fecha": "2026-12-30",
+  "hora": "21:00"
+ },
+ {
+  "video": "tostadora_corto",
+  "fecha": "2026-12-31",
+  "hora": "13:00"
+ },
+ {
+  "video": "tostadora_largo",
+  "fecha": "2026-12-31",
+  "hora": "19:00"
+ },
+ {
+  "video": "tostadora_s1_corto",
+  "fecha": "2026-12-31",
+  "hora": "21:00"
+ },
+ {
+  "video": "extintor_corto",
+  "fecha": "2027-01-01",
+  "hora": "13:00"
+ },
+ {
+  "video": "extintor_largo",
+  "fecha": "2027-01-01",
+  "hora": "19:00"
+ },
+ {
+  "video": "extintor_s1_corto",
+  "fecha": "2027-01-01",
+  "hora": "21:00"
  }
 ]

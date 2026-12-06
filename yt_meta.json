@@ -518,5 +518,77 @@
  "foco_led_largo": {
   "titulo": "Cómo funciona el foco LED por dentro | Animación 3D",
   "desc": "¿Sabías que tu foco LED blanco… en realidad es azul?\n\nEn este video abrimos el foco LED por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#foco_led\n\nCapítulos:\n· Inicio\n· Plano\n· Driver\n· Chip\n· Luz azul a blanca\n· Comparación\n· Calor\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "termostato_plancha_corto": {
+  "titulo": "¿Qué es ese clic que hace tu plancha? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Qué es ese clic que hace tu plancha?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#termostato_plancha\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "termostato_plancha_largo"
+ },
+ "termostato_plancha_largo": {
+  "titulo": "Cómo funciona la plancha por dentro | Animación 3D",
+  "desc": "¿Qué es ese clic que hace tu plancha?\n\nEn este video abrimos la plancha por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#termostato_plancha\n\nCapítulos:\n· Inicio\n· Plano\n· Resistencia\n· Lámina bimetálica\n· Ciclo\n· Perilla\n· Vapor\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "tostadora_corto": {
+  "titulo": "¿Cómo sabe tu tostadora cuándo botar el pan? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo sabe tu tostadora cuándo botar el pan?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#tostadora\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "tostadora_largo"
+ },
+ "tostadora_largo": {
+  "titulo": "Cómo funciona la tostadora por dentro | Animación 3D",
+  "desc": "¿Cómo sabe tu tostadora cuándo botar el pan?\n\nEn este video abrimos la tostadora por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#tostadora\n\nCapítulos:\n· Inicio\n· Plano\n· Palanca\n· Electroimán\n· Alambres de nicrom\n· Tostado\n· Temporizador\n· El salto\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "extintor_corto": {
+  "titulo": "¿Sabías que un extintor se vacía en menos de veinte segundos? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que un extintor se vacía en menos de veinte segundos?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#extintor\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "extintor_largo"
+ },
+ "extintor_largo": {
+  "titulo": "Cómo funciona el extintor por dentro | Animación 3D",
+  "desc": "¿Sabías que un extintor se vacía en menos de veinte segundos?\n\nEn este video abrimos el extintor por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#extintor\n\nCapítulos:\n· Inicio\n· Plano\n· Gas a presión\n· El seguro\n· Palanca\n· El polvo\n· Cómo usarlo\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "lavadora_s1_corto": {
+  "titulo": "¿Por qué tu lavadora no sale caminando cuando centrifuga? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué tu lavadora no sale caminando cuando centrifuga?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#lavadora\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "lavadora_largo"
+ },
+ "licuadora_s1_corto": {
+  "titulo": "¿Por qué tu licuadora no licúa si le echas poco líquido? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué tu licuadora no licúa si le echas poco líquido?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#licuadora\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "licuadora_largo"
+ },
+ "terma_s1_corto": {
+  "titulo": "¿Sabías que tu terma tiene una barra que se sacrifica por ella? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que tu terma tiene una barra que se sacrifica por ella?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#terma\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "terma_largo"
+ },
+ "aire_acondicionado_s1_corto": {
+  "titulo": "¿Por qué gotea tu aire acondicionado? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué gotea tu aire acondicionado?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#aire_acondicionado\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "aire_acondicionado_largo"
+ },
+ "cerradura_s1_corto": {
+  "titulo": "¿Sabías que tu cerradura es un invento de hace cuatro mil años? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que tu cerradura es un invento de hace cuatro mil años?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#cerradura\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "cerradura_largo"
+ },
+ "foco_led_s1_corto": {
+  "titulo": "¿Por qué el LED azul ganó un Premio Nobel? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué el LED azul ganó un Premio Nobel?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#foco_led\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "foco_led_largo"
+ },
+ "termostato_plancha_s1_corto": {
+  "titulo": "¿De dónde sale el vapor de tu plancha? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿De dónde sale el vapor de tu plancha?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#termostato_plancha\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "termostato_plancha_largo"
+ },
+ "tostadora_s1_corto": {
+  "titulo": "¿Por qué el pan tostado sabe distinto al pan? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué el pan tostado sabe distinto al pan?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#tostadora\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "tostadora_largo"
+ },
+ "extintor_s1_corto": {
+  "titulo": "¿Cómo apaga el fuego un simple polvo? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo apaga el fuego un simple polvo?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#extintor\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "extintor_largo"
  }
 }
