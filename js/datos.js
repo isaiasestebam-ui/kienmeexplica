@@ -1122,7 +1122,7 @@ window.TEMAS = [
 },
 {
 "cue": "turnos",
-"nombre": "Turnos",
+"nombre": "Por turnos",
 "texto": "Varios aparatos comparten la misma red. El router organiza turnos de microsegundos para que los mensajes no choquen."
 },
 {
@@ -2223,6 +2223,237 @@ window.TEMAS = [
 "cue": "resumen",
 "nombre": "Resumen",
 "texto": "En resumen: el gas a presión empuja el polvo, el polvo sube por el sifón, y corta la reacción del fuego."
+}
+]
+},
+{
+"id": "detector_humo",
+"n": 30,
+"titulo": "El detector de humo",
+"cat": "Casa",
+"gancho": "¿Sabías que el detector de humo no huele el humo? Lo ve.",
+"corto": [
+"¿Sabías que el detector de humo no huele el humo? Lo ve.",
+"Adentro, una lucecita apunta lejos del sensor. Así, el sensor siempre está a oscuras.",
+"Pero cuando entra humo, las partículas desvían la luz… y el sensor por fin la ve.",
+"Eso basta para que el chip dispare la sirena.",
+"Dale like, suscríbete y comenta: ¿tienes uno en casa?"
+],
+"largo": [
+"¿Cómo sabe un detector de humo que hay un incendio… si no tiene nariz?",
+"Hoy abrimos el detector de humo por dentro.",
+"Mira el plano. Lo vemos volteado y sin tapa. Al centro está la cámara óptica. Adentro tiene un LED y un sensor de luz. Alrededor están el chip, la batería y la sirena.",
+"La cámara es un laberinto de aletas negras. El humo entra sin problema por las rendijas, pero la luz de afuera no logra pasar. Adentro siempre está oscuro.",
+"El LED lanza un haz de luz que cruza la cámara y muere en una pared negra. El sensor está a un costado, fuera del camino. Con aire limpio, no recibe nada.",
+"Cuando entra humo, cada partícula funciona como un espejito: rebota la luz hacia todos lados. Parte de esa luz cae sobre el sensor.",
+"El sensor avisa al chip. Si la señal se mantiene, el chip enciende la sirena, que suena a unos ochenta y cinco decibeles: lo bastante fuerte para despertarte.",
+"Hay otro tipo, el iónico. En vez de luz, usa una corriente eléctrica muy pequeña que el humo interrumpe. Detecta mejor las llamas rápidas; el óptico, los fuegos lentos y con mucho humo.",
+"Un dato: pruébalo una vez al mes con este botón. Y cámbialo cada diez años, porque el sensor se desgasta.",
+"En resumen: la luz pasa de largo, el humo la desvía hacia el sensor, y el chip dispara la alarma.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo sabe un detector de humo que hay un incendio… si no tiene nariz? Hoy abrimos el detector de humo por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Lo vemos volteado y sin tapa. Al centro está la cámara óptica. Adentro tiene un LED y un sensor de luz. Alrededor están el chip, la batería y la sirena."
+},
+{
+"cue": "camara",
+"nombre": "Cámara óptica",
+"texto": "La cámara es un laberinto de aletas negras. El humo entra sin problema por las rendijas, pero la luz de afuera no logra pasar. Adentro siempre está oscuro."
+},
+{
+"cue": "haz",
+"nombre": "El haz de luz",
+"texto": "El LED lanza un haz de luz que cruza la cámara y muere en una pared negra. El sensor está a un costado, fuera del camino. Con aire limpio, no recibe nada."
+},
+{
+"cue": "humo",
+"nombre": "Entra el humo",
+"texto": "Cuando entra humo, cada partícula funciona como un espejito: rebota la luz hacia todos lados. Parte de esa luz cae sobre el sensor."
+},
+{
+"cue": "alarma",
+"nombre": "La alarma",
+"texto": "El sensor avisa al chip. Si la señal se mantiene, el chip enciende la sirena, que suena a unos ochenta y cinco decibeles: lo bastante fuerte para despertarte."
+},
+{
+"cue": "ionico",
+"nombre": "El tipo iónico",
+"texto": "Hay otro tipo, el iónico. En vez de luz, usa una corriente eléctrica muy pequeña que el humo interrumpe. Detecta mejor las llamas rápidas; el óptico, los fuegos lentos y con mucho humo."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: pruébalo una vez al mes con este botón. Y cámbialo cada diez años, porque el sensor se desgasta."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: la luz pasa de largo, el humo la desvía hacia el sensor, y el chip dispara la alarma."
+}
+]
+},
+{
+"id": "motor_auto",
+"n": 31,
+"titulo": "El motor de un auto",
+"cat": "Transporte",
+"gancho": "¿Sabías que tu auto avanza a punta de explosiones?",
+"corto": [
+"¿Sabías que tu auto avanza a punta de explosiones?",
+"Uno: el pistón baja y entra aire con gasolina.",
+"Dos: el pistón sube y aprieta la mezcla.",
+"Tres: la bujía suelta una chispa. ¡Explosión! El pistón sale disparado hacia abajo.",
+"Cuatro: sube otra vez y bota los gases quemados.",
+"Ese sube y baja hace girar el cigüeñal… y las ruedas.",
+"Dale like, suscríbete y comenta: ¿lo sabías?"
+],
+"largo": [
+"¿Cómo hace un motor para convertir gasolina en movimiento?",
+"Hoy abrimos el motor de un auto por dentro.",
+"Mira el plano. Este motor tiene cuatro cilindros en fila. En cada uno hay un pistón, unido por una biela al cigüeñal. Arriba están las válvulas y la bujía. Y al final del cigüeñal, un volante pesado.",
+"Todo ocurre en cuatro tiempos. Primero, la admisión: se abre la válvula de entrada, el pistón baja y aspira una mezcla de aire y gasolina.",
+"Segundo, la compresión: las válvulas se cierran y el pistón sube. La mezcla queda apretada en un espacio unas diez veces más pequeño.",
+"Tercero, la explosión: la bujía suelta una chispa y la mezcla se enciende. Los gases calientes se expanden y empujan el pistón hacia abajo con mucha fuerza. Este es el único tiempo que da energía.",
+"Cuarto, el escape: se abre la otra válvula, el pistón sube y expulsa los gases quemados hacia el tubo de escape. Y el ciclo empieza de nuevo.",
+"La biela y el cigüeñal convierten ese sube y baja en giro, igual que tus piernas al pedalear una bicicleta.",
+"Los cuatro cilindros no explotan a la vez: lo hacen por turnos. Así siempre hay uno empujando, y el volante ayuda a que el giro sea parejo.",
+"Un dato: a tres mil revoluciones por minuto, en cada cilindro hay veinticinco explosiones por segundo.",
+"En resumen: admisión, compresión, explosión y escape. Cuatro tiempos que se repiten sin parar.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo hace un motor para convertir gasolina en movimiento? Hoy abrimos el motor de un auto por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Este motor tiene cuatro cilindros en fila. En cada uno hay un pistón, unido por una biela al cigüeñal. Arriba están las válvulas y la bujía. Y al final del cigüeñal, un volante pesado."
+},
+{
+"cue": "admision",
+"nombre": "Admisión",
+"texto": "Todo ocurre en cuatro tiempos. Primero, la admisión: se abre la válvula de entrada, el pistón baja y aspira una mezcla de aire y gasolina."
+},
+{
+"cue": "compresion",
+"nombre": "Compresión",
+"texto": "Segundo, la compresión: las válvulas se cierran y el pistón sube. La mezcla queda apretada en un espacio unas diez veces más pequeño."
+},
+{
+"cue": "explosion",
+"nombre": "Explosión",
+"texto": "Tercero, la explosión: la bujía suelta una chispa y la mezcla se enciende. Los gases calientes se expanden y empujan el pistón hacia abajo con mucha fuerza. Este es el único tiempo que da energía."
+},
+{
+"cue": "escape",
+"nombre": "Escape",
+"texto": "Cuarto, el escape: se abre la otra válvula, el pistón sube y expulsa los gases quemados hacia el tubo de escape. Y el ciclo empieza de nuevo."
+},
+{
+"cue": "ciguenal",
+"nombre": "Cigüeñal",
+"texto": "La biela y el cigüeñal convierten ese sube y baja en giro, igual que tus piernas al pedalear una bicicleta."
+},
+{
+"cue": "turnos",
+"nombre": "Por turnos",
+"texto": "Los cuatro cilindros no explotan a la vez: lo hacen por turnos. Así siempre hay uno empujando, y el volante ayuda a que el giro sea parejo."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: a tres mil revoluciones por minuto, en cada cilindro hay veinticinco explosiones por segundo."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: admisión, compresión, explosión y escape. Cuatro tiempos que se repiten sin parar."
+}
+]
+},
+{
+"id": "frenos_abs",
+"n": 32,
+"titulo": "Los frenos ABS",
+"cat": "Transporte",
+"gancho": "¿Sabías que frenar a fondo puede dejarte sin dirección?",
+"corto": [
+"¿Sabías que frenar a fondo puede dejarte sin dirección?",
+"Si la rueda se traba, el auto patina… y ya no obedece al timón.",
+"Por eso, un sensor mide a qué velocidad gira cada rueda.",
+"Si una está por trabarse, el ABS suelta y aprieta el freno muchas veces por segundo.",
+"Así la rueda sigue girando, y tú puedes esquivar.",
+"Dale like, suscríbete y comenta: ¿has sentido vibrar el pedal?"
+],
+"largo": [
+"¿Qué hace el ABS cuando frenas a fondo?",
+"Hoy abrimos los frenos ABS por dentro.",
+"Mira el plano. La rueda gira junto con un disco de metal. Una mordaza con dos pastillas lo abraza. Hay un anillo dentado con un sensor, y más allá, la unidad ABS, conectada al pedal.",
+"Primero, el freno normal. Al pisar el pedal, empujas un líquido por las tuberías. Ese líquido aprieta las pastillas contra el disco, y el roce frena la rueda.",
+"El problema: si frenas muy fuerte, la rueda se traba y deja de girar. La llanta patina sobre la pista, y una llanta que patina no puede cambiar de dirección. Giras el timón y el auto sigue de frente.",
+"Aquí entra el ABS. El anillo dentado gira con la rueda, y cada diente que pasa frente al sensor genera un pulso. Contando los pulsos, la computadora sabe a qué velocidad gira cada rueda.",
+"Si una rueda frena mucho más rápido que las demás, está por trabarse. Entonces la unidad abre una válvula, suelta un poco de presión y la vuelve a aplicar. Lo repite unas quince veces por segundo.",
+"Así la rueda frena al límite, pero sin dejar de girar. Y mientras gire, tú mantienes el control para esquivar un obstáculo.",
+"Un dato: cuando el ABS actúa, el pedal vibra y hace ruido. Es normal. No lo sueltes ni lo bombees: pisa a fondo y mantén.",
+"En resumen: el sensor mide cada rueda, la unidad suelta el freno antes de que se trabe, y tú frenas sin perder la dirección.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Qué hace el ABS cuando frenas a fondo? Hoy abrimos los frenos ABS por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. La rueda gira junto con un disco de metal. Una mordaza con dos pastillas lo abraza. Hay un anillo dentado con un sensor, y más allá, la unidad ABS, conectada al pedal."
+},
+{
+"cue": "freno",
+"nombre": "Freno",
+"texto": "Primero, el freno normal. Al pisar el pedal, empujas un líquido por las tuberías. Ese líquido aprieta las pastillas contra el disco, y el roce frena la rueda."
+},
+{
+"cue": "bloqueo",
+"nombre": "Rueda trabada",
+"texto": "El problema: si frenas muy fuerte, la rueda se traba y deja de girar. La llanta patina sobre la pista, y una llanta que patina no puede cambiar de dirección. Giras el timón y el auto sigue de frente."
+},
+{
+"cue": "sensor",
+"nombre": "Sensor",
+"texto": "Aquí entra el ABS. El anillo dentado gira con la rueda, y cada diente que pasa frente al sensor genera un pulso. Contando los pulsos, la computadora sabe a qué velocidad gira cada rueda."
+},
+{
+"cue": "modulador",
+"nombre": "Unidad ABS",
+"texto": "Si una rueda frena mucho más rápido que las demás, está por trabarse. Entonces la unidad abre una válvula, suelta un poco de presión y la vuelve a aplicar. Lo repite unas quince veces por segundo."
+},
+{
+"cue": "direccion",
+"nombre": "Dirección",
+"texto": "Así la rueda frena al límite, pero sin dejar de girar. Y mientras gire, tú mantienes el control para esquivar un obstáculo."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: cuando el ABS actúa, el pedal vibra y hace ruido. Es normal. No lo sueltes ni lo bombees: pisa a fondo y mantén."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el sensor mide cada rueda, la unidad suelta el freno antes de que se trabe, y tú frenas sin perder la dirección."
 }
 ]
 }

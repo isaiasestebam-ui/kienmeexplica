@@ -263,5 +263,32 @@ window.CALENDARIO = [
   "yt_largo": "",
   "pub_corto": "2027-01-01T13:00:00-05:00",
   "pub_largo": "2027-01-01T19:00:00-05:00"
+ },
+ {
+  "id": "detector_humo",
+  "fecha": "2027-01-02",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-02T13:00:00-05:00",
+  "pub_largo": "2027-01-02T19:00:00-05:00"
+ },
+ {
+  "id": "motor_auto",
+  "fecha": "2027-01-03",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-03T13:00:00-05:00",
+  "pub_largo": "2027-01-03T19:00:00-05:00"
+ },
+ {
+  "id": "frenos_abs",
+  "fecha": "2027-01-04",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-04T13:00:00-05:00",
+  "pub_largo": "2027-01-04T19:00:00-05:00"
  }
 ];
