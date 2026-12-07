@@ -443,5 +443,50 @@
   "video": "extintor_s1_corto",
   "fecha": "2027-01-01",
   "hora": "21:00"
+ },
+ {
+  "video": "detector_humo_corto",
+  "fecha": "2027-01-02",
+  "hora": "13:00"
+ },
+ {
+  "video": "detector_humo_largo",
+  "fecha": "2027-01-02",
+  "hora": "19:00"
+ },
+ {
+  "video": "detector_humo_s1_corto",
+  "fecha": "2027-01-02",
+  "hora": "21:00"
+ },
+ {
+  "video": "motor_auto_corto",
+  "fecha": "2027-01-03",
+  "hora": "13:00"
+ },
+ {
+  "video": "motor_auto_largo",
+  "fecha": "2027-01-03",
+  "hora": "19:00"
+ },
+ {
+  "video": "motor_auto_s1_corto",
+  "fecha": "2027-01-03",
+  "hora": "21:00"
+ },
+ {
+  "video": "frenos_abs_corto",
+  "fecha": "2027-01-04",
+  "hora": "13:00"
+ },
+ {
+  "video": "frenos_abs_largo",
+  "fecha": "2027-01-04",
+  "hora": "19:00"
+ },
+ {
+  "video": "frenos_abs_s1_corto",
+  "fecha": "2027-01-04",
+  "hora": "21:00"
  }
 ]

@@ -590,5 +590,47 @@
   "titulo": "¿Cómo apaga el fuego un simple polvo? #shorts",
   "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo apaga el fuego un simple polvo?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#extintor\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
   "largo": "extintor_largo"
+ },
+ "detector_humo_corto": {
+  "titulo": "¿Sabías que el detector de humo no huele el humo? Lo ve. #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que el detector de humo no huele el humo? Lo ve.\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#detector_humo\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "detector_humo_largo"
+ },
+ "detector_humo_s1_corto": {
+  "titulo": "¿Por qué el detector de humo es un laberinto por dentro? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué el detector de humo es un laberinto por dentro?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#detector_humo\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "detector_humo_largo"
+ },
+ "detector_humo_largo": {
+  "titulo": "Cómo funciona el detector de humo por dentro | Animación 3D",
+  "desc": "¿Sabías que el detector de humo no huele el humo? Lo ve.\n\nEn este video abrimos el detector de humo por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#detector_humo\n\nCapítulos:\n· Inicio\n· Plano\n· Cámara óptica\n· El haz de luz\n· Entra el humo\n· La alarma\n· El tipo iónico\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "motor_auto_corto": {
+  "titulo": "¿Sabías que tu auto avanza a punta de explosiones? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que tu auto avanza a punta de explosiones?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#motor_auto\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "motor_auto_largo"
+ },
+ "motor_auto_s1_corto": {
+  "titulo": "¿Por qué un motor tiene varios cilindros y no uno solo? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué un motor tiene varios cilindros y no uno solo?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#motor_auto\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "motor_auto_largo"
+ },
+ "motor_auto_largo": {
+  "titulo": "Cómo funciona el motor de un auto por dentro | Animación 3D",
+  "desc": "¿Sabías que tu auto avanza a punta de explosiones?\n\nEn este video abrimos el motor de un auto por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#motor_auto\n\nCapítulos:\n· Inicio\n· Plano\n· Admisión\n· Compresión\n· Explosión\n· Escape\n· Cigüeñal\n· Por turnos\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "frenos_abs_corto": {
+  "titulo": "¿Sabías que frenar a fondo puede dejarte sin dirección? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que frenar a fondo puede dejarte sin dirección?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#frenos_abs\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "frenos_abs_largo"
+ },
+ "frenos_abs_s1_corto": {
+  "titulo": "¿Tu pedal de freno vibró y sonó raro al frenar fuerte? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Tu pedal de freno vibró y sonó raro al frenar fuerte?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#frenos_abs\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "frenos_abs_largo"
+ },
+ "frenos_abs_largo": {
+  "titulo": "Cómo funcionan los frenos ABS por dentro | Animación 3D",
+  "desc": "¿Sabías que frenar a fondo puede dejarte sin dirección?\n\nEn este video abrimos los frenos ABS por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#frenos_abs\n\nCapítulos:\n· Inicio\n· Plano\n· Freno\n· Rueda trabada\n· Sensor\n· Unidad ABS\n· Dirección\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
  }
 }
