@@ -41,19 +41,19 @@ window.CALENDARIO = [
  },
  {
   "id": "codigo_qr",
-  "fecha": "2026-12-08",
-  "hora": "13:00",
+  "fecha": "2026-12-07",
+  "hora": "19:00",
   "yt_corto": "g8n7tqbJUdc",
-  "yt_largo": "",
-  "pub_corto": "2026-12-08T13:00:00-05:00",
+  "yt_largo": "lQV70R1H9TY",
+  "pub_corto": "2026-12-07T19:00:00-05:00",
   "pub_largo": "2026-12-08T19:00:00-05:00"
  },
  {
   "id": "audifonos",
   "fecha": "2026-12-09",
   "hora": "13:00",
-  "yt_corto": "",
-  "yt_largo": "",
+  "yt_corto": "jHAMF2Ce7lk",
+  "yt_largo": "QiYk7fLP5s0",
   "pub_corto": "2026-12-09T13:00:00-05:00",
   "pub_largo": "2026-12-09T19:00:00-05:00"
  },
