@@ -496,5 +496,50 @@
   "video": "frenos_abs_s1_corto",
   "fecha": "2027-01-04",
   "hora": "21:00"
+ },
+ {
+  "video": "caja_cambios_corto",
+  "fecha": "2027-01-05",
+  "hora": "13:00"
+ },
+ {
+  "video": "caja_cambios_largo",
+  "fecha": "2027-01-05",
+  "hora": "19:00"
+ },
+ {
+  "video": "caja_cambios_s1_corto",
+  "fecha": "2027-01-05",
+  "hora": "21:00"
+ },
+ {
+  "video": "bicicleta_cambios_corto",
+  "fecha": "2027-01-06",
+  "hora": "13:00"
+ },
+ {
+  "video": "bicicleta_cambios_largo",
+  "fecha": "2027-01-06",
+  "hora": "19:00"
+ },
+ {
+  "video": "bicicleta_cambios_s1_corto",
+  "fecha": "2027-01-06",
+  "hora": "21:00"
+ },
+ {
+  "video": "helicoptero_corto",
+  "fecha": "2027-01-07",
+  "hora": "13:00"
+ },
+ {
+  "video": "helicoptero_largo",
+  "fecha": "2027-01-07",
+  "hora": "19:00"
+ },
+ {
+  "video": "helicoptero_s1_corto",
+  "fecha": "2027-01-07",
+  "hora": "21:00"
  }
 ]

@@ -632,5 +632,47 @@
  "frenos_abs_largo": {
   "titulo": "Cómo funcionan los frenos ABS por dentro | Animación 3D",
   "desc": "¿Sabías que frenar a fondo puede dejarte sin dirección?\n\nEn este video abrimos los frenos ABS por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#frenos_abs\n\nCapítulos:\n· Inicio\n· Plano\n· Freno\n· Rueda trabada\n· Sensor\n· Unidad ABS\n· Dirección\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "caja_cambios_corto": {
+  "titulo": "¿Para qué sirven los cambios de un auto, si el motor ya gira? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Para qué sirven los cambios de un auto, si el motor ya gira?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#caja_cambios\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "caja_cambios_largo"
+ },
+ "caja_cambios_s1_corto": {
+  "titulo": "¿Qué pasa dentro de la caja cuando pones neutro? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Qué pasa dentro de la caja cuando pones neutro?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#caja_cambios\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "caja_cambios_largo"
+ },
+ "caja_cambios_largo": {
+  "titulo": "Cómo funciona la caja de cambios por dentro | Animación 3D",
+  "desc": "¿Para qué sirven los cambios de un auto, si el motor ya gira?\n\nEn este video abrimos la caja de cambios por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#caja_cambios\n\nCapítulos:\n· Inicio\n· Plano\n· El problema\n· Primera\n· Marcha alta\n· El collar\n· Embrague\n· Neutro\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "bicicleta_cambios_corto": {
+  "titulo": "¿Sabías que tu bici cambia fuerza por velocidad con solo mover la cadena? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que tu bici cambia fuerza por velocidad con solo mover la cadena?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#bicicleta_cambios\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "bicicleta_cambios_largo"
+ },
+ "bicicleta_cambios_s1_corto": {
+  "titulo": "¿Por qué tu bici cruje cuando cambias en plena subida? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué tu bici cruje cuando cambias en plena subida?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#bicicleta_cambios\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "bicicleta_cambios_largo"
+ },
+ "bicicleta_cambios_largo": {
+  "titulo": "Cómo funcionan los cambios de la bicicleta | Animación 3D",
+  "desc": "¿Sabías que tu bici cambia fuerza por velocidad con solo mover la cadena?\n\nEn este video abrimos los cambios de la bicicleta por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#bicicleta_cambios\n\nCapítulos:\n· Inicio\n· Plano\n· La cadena\n· Piñón grande\n· Piñón chico\n· El desviador\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "helicoptero_corto": {
+  "titulo": "¿Sabías que un helicóptero no tiene alas… porque sus alas giran? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que un helicóptero no tiene alas… porque sus alas giran?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#helicoptero\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "helicoptero_largo"
+ },
+ "helicoptero_s1_corto": {
+  "titulo": "¿Qué pasa si a un helicóptero se le apaga el motor? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Qué pasa si a un helicóptero se le apaga el motor?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#helicoptero\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "helicoptero_largo"
+ },
+ "helicoptero_largo": {
+  "titulo": "Cómo funciona el helicóptero por dentro | Animación 3D",
+  "desc": "¿Sabías que un helicóptero no tiene alas… porque sus alas giran?\n\nEn este video abrimos el helicóptero por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#helicoptero\n\nCapítulos:\n· Inicio\n· Plano\n· Las palas\n· Colectivo\n· Cíclico\n· Rotor de cola\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
  }
 }
