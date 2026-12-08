@@ -290,5 +290,32 @@ window.CALENDARIO = [
   "yt_largo": "",
   "pub_corto": "2027-01-04T13:00:00-05:00",
   "pub_largo": "2027-01-04T19:00:00-05:00"
+ },
+ {
+  "id": "caja_cambios",
+  "fecha": "2027-01-05",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-05T13:00:00-05:00",
+  "pub_largo": "2027-01-05T19:00:00-05:00"
+ },
+ {
+  "id": "bicicleta_cambios",
+  "fecha": "2027-01-06",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-06T13:00:00-05:00",
+  "pub_largo": "2027-01-06T19:00:00-05:00"
+ },
+ {
+  "id": "helicoptero",
+  "fecha": "2027-01-07",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-07T13:00:00-05:00",
+  "pub_largo": "2027-01-07T19:00:00-05:00"
  }
 ];

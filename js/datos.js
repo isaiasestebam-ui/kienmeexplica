@@ -2456,5 +2456,217 @@ window.TEMAS = [
 "texto": "En resumen: el sensor mide cada rueda, la unidad suelta el freno antes de que se trabe, y tú frenas sin perder la dirección."
 }
 ]
+},
+{
+"id": "caja_cambios",
+"n": 33,
+"titulo": "La caja de cambios",
+"cat": "Transporte",
+"gancho": "¿Para qué sirven los cambios de un auto, si el motor ya gira?",
+"corto": [
+"¿Para qué sirven los cambios de un auto, si el motor ya gira?",
+"En primera, un engranaje chico mueve a uno grande. La rueda gira lento, pero con mucha fuerza.",
+"En las marchas altas es al revés: uno grande mueve a uno chico. Menos fuerza, más velocidad.",
+"Y el embrague desconecta el motor un instante, para cambiar sin romper nada.",
+"Dale like, suscríbete y comenta: ¿mecánico o automático?"
+],
+"largo": [
+"¿Por qué un auto necesita cambios, si el motor ya gira solo?",
+"Hoy abrimos la caja de cambios por dentro.",
+"Mira el plano. El motor entra por la izquierda, pasando por el embrague. Adentro hay tres ejes con engranajes: el de entrada, el intermedio y el de salida, que va hacia las ruedas. Arriba, la palanca mueve un collar.",
+"El problema es este: el motor gira muy rápido, pero tiene poca fuerza para mover un auto detenido. Hay que cambiar velocidad por fuerza, y eso hacen los engranajes.",
+"En primera, un engranaje pequeño mueve a uno grande. El grande gira más lento, pero empuja con mucha más fuerza. Perfecto para arrancar o subir una cuesta.",
+"En una marcha alta pasa lo contrario: un engranaje grande mueve a uno pequeño. La rueda gira rápido, con menos fuerza. Ideal para la carretera.",
+"Un detalle clave: los engranajes de salida siempre están girando, pero sueltos sobre su eje. Cuando mueves la palanca, un collar se desliza y engancha uno solo. Ese es el que manda.",
+"Para cambiar sin que los dientes choquen, pisas el embrague. El disco se separa del motor, el collar pasa de un engranaje al otro, y al soltar el pedal todo vuelve a conectarse.",
+"Y en neutro, el collar no engancha ninguno. El motor gira, los engranajes giran… y las ruedas no.",
+"En resumen: el embrague desconecta, el collar elige el engranaje, y tú decides entre fuerza o velocidad.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Por qué un auto necesita cambios, si el motor ya gira solo? Hoy abrimos la caja de cambios por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. El motor entra por la izquierda, pasando por el embrague. Adentro hay tres ejes con engranajes: el de entrada, el intermedio y el de salida, que va hacia las ruedas. Arriba, la palanca mueve un collar."
+},
+{
+"cue": "problema",
+"nombre": "El problema",
+"texto": "El problema es este: el motor gira muy rápido, pero tiene poca fuerza para mover un auto detenido. Hay que cambiar velocidad por fuerza, y eso hacen los engranajes."
+},
+{
+"cue": "primera",
+"nombre": "Primera",
+"texto": "En primera, un engranaje pequeño mueve a uno grande. El grande gira más lento, pero empuja con mucha más fuerza. Perfecto para arrancar o subir una cuesta."
+},
+{
+"cue": "alta",
+"nombre": "Marcha alta",
+"texto": "En una marcha alta pasa lo contrario: un engranaje grande mueve a uno pequeño. La rueda gira rápido, con menos fuerza. Ideal para la carretera."
+},
+{
+"cue": "collar",
+"nombre": "El collar",
+"texto": "Un detalle clave: los engranajes de salida siempre están girando, pero sueltos sobre su eje. Cuando mueves la palanca, un collar se desliza y engancha uno solo. Ese es el que manda."
+},
+{
+"cue": "embrague",
+"nombre": "Embrague",
+"texto": "Para cambiar sin que los dientes choquen, pisas el embrague. El disco se separa del motor, el collar pasa de un engranaje al otro, y al soltar el pedal todo vuelve a conectarse."
+},
+{
+"cue": "neutro",
+"nombre": "Neutro",
+"texto": "Y en neutro, el collar no engancha ninguno. El motor gira, los engranajes giran… y las ruedas no."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el embrague desconecta, el collar elige el engranaje, y tú decides entre fuerza o velocidad."
+}
+]
+},
+{
+"id": "bicicleta_cambios",
+"n": 34,
+"titulo": "Los cambios de la bicicleta",
+"cat": "Transporte",
+"gancho": "¿Sabías que tu bici cambia fuerza por velocidad con solo mover la cadena?",
+"corto": [
+"¿Sabías que tu bici cambia fuerza por velocidad con solo mover la cadena?",
+"El plato jala la cadena, y la cadena hace girar la rueda.",
+"Con el piñón grande, cada pedaleada mueve poco la rueda. Es fácil: sirve para subir.",
+"Con el piñón chico, la rueda da casi cuatro vueltas por pedaleada. Cuesta más, pero vuelas.",
+"Y el desviador solo empuja la cadena de un piñón a otro.",
+"Dale like, suscríbete y comenta: ¿en qué cambio subes las cuestas?"
+],
+"largo": [
+"¿Cómo hacen los cambios de una bicicleta para que subir una cuesta sea más fácil?",
+"Hoy abrimos los cambios de la bicicleta por dentro.",
+"Mira el plano. Adelante está el plato, unido a los pedales. Atrás, varios piñones de distinto tamaño pegados a la rueda. Una cadena los une, y abajo cuelga el desviador.",
+"Al pedalear, el plato jala la parte de arriba de la cadena. La cadena hace girar el piñón, y el piñón hace girar la rueda.",
+"Si la cadena va en el piñón grande, por cada pedaleada la rueda gira poco: apenas una vuelta y media. Avanzas menos, pero cada pedaleada cuesta mucho menos esfuerzo. Es el cambio para subir.",
+"En el piñón chico, la misma pedaleada hace girar la rueda casi cuatro veces. Avanzas muchísimo más, pero tienes que empujar más fuerte. Es el cambio para ir rápido en plano.",
+"¿Y cómo pasa la cadena de uno a otro? Con el desviador. Cuando mueves la palanca, un cable lo desplaza de lado y él empuja la cadena hacia el piñón vecino. Sus dos ruedecitas, además, mantienen la cadena tensa.",
+"Un dato: el desviador solo funciona si la cadena se está moviendo. Por eso, cambia antes de la subida y pedaleando suave, no cuando ya estás haciendo fuerza.",
+"En resumen: el plato jala la cadena, el desviador elige el piñón, y tú cambias fuerza por velocidad.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo hacen los cambios de una bicicleta para que subir una cuesta sea más fácil? Hoy abrimos los cambios de la bicicleta por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Adelante está el plato, unido a los pedales. Atrás, varios piñones de distinto tamaño pegados a la rueda. Una cadena los une, y abajo cuelga el desviador."
+},
+{
+"cue": "cadena",
+"nombre": "La cadena",
+"texto": "Al pedalear, el plato jala la parte de arriba de la cadena. La cadena hace girar el piñón, y el piñón hace girar la rueda."
+},
+{
+"cue": "grande",
+"nombre": "Piñón grande",
+"texto": "Si la cadena va en el piñón grande, por cada pedaleada la rueda gira poco: apenas una vuelta y media. Avanzas menos, pero cada pedaleada cuesta mucho menos esfuerzo. Es el cambio para subir."
+},
+{
+"cue": "chico",
+"nombre": "Piñón chico",
+"texto": "En el piñón chico, la misma pedaleada hace girar la rueda casi cuatro veces. Avanzas muchísimo más, pero tienes que empujar más fuerte. Es el cambio para ir rápido en plano."
+},
+{
+"cue": "cambio",
+"nombre": "El desviador",
+"texto": "¿Y cómo pasa la cadena de uno a otro? Con el desviador. Cuando mueves la palanca, un cable lo desplaza de lado y él empuja la cadena hacia el piñón vecino. Sus dos ruedecitas, además, mantienen la cadena tensa."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: el desviador solo funciona si la cadena se está moviendo. Por eso, cambia antes de la subida y pedaleando suave, no cuando ya estás haciendo fuerza."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el plato jala la cadena, el desviador elige el piñón, y tú cambias fuerza por velocidad."
+}
+]
+},
+{
+"id": "helicoptero",
+"n": 35,
+"titulo": "El helicóptero",
+"cat": "Transporte",
+"gancho": "¿Sabías que un helicóptero no tiene alas… porque sus alas giran?",
+"corto": [
+"¿Sabías que un helicóptero no tiene alas… porque sus alas giran?",
+"Cada pala es un ala. Al girar, empuja el aire hacia abajo y sostiene la nave.",
+"Para subir, el piloto inclina más todas las palas a la vez.",
+"Para avanzar, inclina el rotor completo hacia adelante.",
+"Y el rotor de cola evita que la cabina gire como un trompo.",
+"Dale like, suscríbete y comenta: ¿te subirías a uno?"
+],
+"largo": [
+"¿Cómo hace un helicóptero para quedarse quieto en el aire?",
+"Hoy abrimos el helicóptero por dentro.",
+"Mira el plano. Arriba está el rotor principal, con sus palas. Debajo, una pieza llamada plato oscilante. Atrás, al final de la cola, un rotor pequeño. Y abajo, los patines.",
+"Cada pala tiene forma de ala. Al girar, corta el aire y lo empuja hacia abajo. A cambio, el aire empuja las palas hacia arriba. Cuando ese empuje iguala al peso, el helicóptero flota.",
+"Para subir, el rotor no gira más rápido. El piloto levanta una palanca, el colectivo, que sube el plato oscilante e inclina más todas las palas a la vez. Más ángulo, más empuje, y la nave sube.",
+"Para avanzar usa otra palanca, el cíclico. Ahora el plato se inclina, y cada pala cambia su ángulo según por dónde va pasando. El rotor entero se inclina hacia adelante, y parte del empuje jala al helicóptero en esa dirección.",
+"Hay un problema: si el motor hace girar el rotor hacia un lado, la cabina quiere girar hacia el otro. Sin nada que lo impida, daría vueltas como un trompo. El rotor de cola empuja de lado y la mantiene derecha.",
+"Un dato: si el motor se apaga, el helicóptero no cae como una piedra. Al bajar, el aire hace girar las palas, igual que un molinete, y eso frena la caída lo suficiente para aterrizar. Se llama autorrotación.",
+"En resumen: las palas sostienen, su ángulo decide si sube o hacia dónde se inclina, y el rotor de cola evita que gire.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo hace un helicóptero para quedarse quieto en el aire? Hoy abrimos el helicóptero por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Arriba está el rotor principal, con sus palas. Debajo, una pieza llamada plato oscilante. Atrás, al final de la cola, un rotor pequeño. Y abajo, los patines."
+},
+{
+"cue": "palas",
+"nombre": "Las palas",
+"texto": "Cada pala tiene forma de ala. Al girar, corta el aire y lo empuja hacia abajo. A cambio, el aire empuja las palas hacia arriba. Cuando ese empuje iguala al peso, el helicóptero flota."
+},
+{
+"cue": "colectivo",
+"nombre": "Colectivo",
+"texto": "Para subir, el rotor no gira más rápido. El piloto levanta una palanca, el colectivo, que sube el plato oscilante e inclina más todas las palas a la vez. Más ángulo, más empuje, y la nave sube."
+},
+{
+"cue": "ciclico",
+"nombre": "Cíclico",
+"texto": "Para avanzar usa otra palanca, el cíclico. Ahora el plato se inclina, y cada pala cambia su ángulo según por dónde va pasando. El rotor entero se inclina hacia adelante, y parte del empuje jala al helicóptero en esa dirección."
+},
+{
+"cue": "cola",
+"nombre": "Rotor de cola",
+"texto": "Hay un problema: si el motor hace girar el rotor hacia un lado, la cabina quiere girar hacia el otro. Sin nada que lo impida, daría vueltas como un trompo. El rotor de cola empuja de lado y la mantiene derecha."
+},
+{
+"cue": "dato",
+"nombre": "Dato",
+"texto": "Un dato: si el motor se apaga, el helicóptero no cae como una piedra. Al bajar, el aire hace girar las palas, igual que un molinete, y eso frena la caída lo suficiente para aterrizar. Se llama autorrotación."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: las palas sostienen, su ángulo decide si sube o hacia dónde se inclina, y el rotor de cola evita que gire."
+}
+]
 }
 ];
