@@ -36,25 +36,10 @@
   "ya": true
  },
  {
-  "video": "pantalla_tactil_s1_corto",
-  "fecha": "2026-12-06",
-  "hora": "23:30"
- },
- {
-  "video": "microondas_s1_corto",
-  "fecha": "2026-12-07",
-  "hora": "08:00"
- },
- {
   "video": "gps_corto",
   "fecha": "2026-12-07",
   "hora": "11:00",
   "ya": true
- },
- {
-  "video": "refrigeradora_s1_corto",
-  "fecha": "2026-12-07",
-  "hora": "13:00"
  },
  {
   "video": "gps_largo",
@@ -63,41 +48,64 @@
   "ya": true
  },
  {
-  "video": "gps_s1_corto",
+  "video": "codigo_qr_corto",
   "fecha": "2026-12-07",
-  "hora": "21:00"
+  "hora": "19:00",
+  "ya": true
  },
  {
-  "video": "codigo_qr_corto",
+  "video": "gps_s1_corto",
+  "fecha": "2026-12-07",
+  "hora": "21:00",
+  "ya": true
+ },
+ {
+  "video": "microondas_s1_corto",
+  "fecha": "2026-12-08",
+  "hora": "08:00",
+  "ya": true
+ },
+ {
+  "video": "pantalla_tactil_s1_corto",
   "fecha": "2026-12-08",
   "hora": "13:00",
-  "ya": true,
-  "reprogramar": true
+  "ya": true
  },
  {
   "video": "codigo_qr_largo",
   "fecha": "2026-12-08",
-  "hora": "19:00"
+  "hora": "19:00",
+  "ya": true
  },
  {
   "video": "codigo_qr_s1_corto",
   "fecha": "2026-12-08",
-  "hora": "21:00"
+  "hora": "21:00",
+  "ya": true
+ },
+ {
+  "video": "refrigeradora_s1_corto",
+  "fecha": "2026-12-09",
+  "hora": "08:00",
+  "ya": true
  },
  {
   "video": "audifonos_corto",
   "fecha": "2026-12-09",
-  "hora": "13:00"
+  "hora": "13:00",
+  "ya": true
  },
  {
   "video": "audifonos_largo",
   "fecha": "2026-12-09",
-  "hora": "19:00"
+  "hora": "19:00",
+  "ya": true
  },
  {
   "video": "audifonos_s1_corto",
   "fecha": "2026-12-09",
-  "hora": "21:00"
+  "hora": "21:00",
+  "ya": true
  },
  {
   "video": "cables_submarinos_corto",
