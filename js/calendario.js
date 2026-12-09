@@ -61,8 +61,8 @@ window.CALENDARIO = [
   "id": "cables_submarinos",
   "fecha": "2026-12-10",
   "hora": "13:00",
-  "yt_corto": "",
-  "yt_largo": "",
+  "yt_corto": "XoOFlwJqRfg",
+  "yt_largo": "4ATpIBkGhzY",
   "pub_corto": "2026-12-10T13:00:00-05:00",
   "pub_largo": "2026-12-10T19:00:00-05:00"
  },
@@ -70,8 +70,8 @@ window.CALENDARIO = [
   "id": "avion",
   "fecha": "2026-12-11",
   "hora": "13:00",
-  "yt_corto": "",
-  "yt_largo": "",
+  "yt_corto": "D2m-kb_B6R8",
+  "yt_largo": "7_csxTMJdeA",
   "pub_corto": "2026-12-11T13:00:00-05:00",
   "pub_largo": "2026-12-11T19:00:00-05:00"
  },
@@ -79,8 +79,8 @@ window.CALENDARIO = [
   "id": "ascensor",
   "fecha": "2026-12-12",
   "hora": "13:00",
-  "yt_corto": "",
-  "yt_largo": "",
+  "yt_corto": "y_Wwb5da85s",
+  "yt_largo": "pXOQZIrCKnY",
   "pub_corto": "2026-12-12T13:00:00-05:00",
   "pub_largo": "2026-12-12T19:00:00-05:00"
  },
@@ -89,7 +89,7 @@ window.CALENDARIO = [
   "fecha": "2026-12-13",
   "hora": "13:00",
   "yt_corto": "",
-  "yt_largo": "",
+  "yt_largo": "y1PCTt1cZYE",
   "pub_corto": "2026-12-13T13:00:00-05:00",
   "pub_largo": "2026-12-13T19:00:00-05:00"
  },
