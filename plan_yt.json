@@ -110,47 +110,56 @@
  {
   "video": "cables_submarinos_corto",
   "fecha": "2026-12-10",
-  "hora": "13:00"
+  "hora": "13:00",
+  "ya": true
  },
  {
   "video": "cables_submarinos_largo",
   "fecha": "2026-12-10",
-  "hora": "19:00"
+  "hora": "19:00",
+  "ya": true
  },
  {
   "video": "cables_submarinos_s1_corto",
   "fecha": "2026-12-10",
-  "hora": "21:00"
+  "hora": "21:00",
+  "ya": true
  },
  {
   "video": "avion_corto",
   "fecha": "2026-12-11",
-  "hora": "13:00"
+  "hora": "13:00",
+  "ya": true
  },
  {
   "video": "avion_largo",
   "fecha": "2026-12-11",
-  "hora": "19:00"
+  "hora": "19:00",
+  "ya": true
  },
  {
   "video": "avion_s1_corto",
   "fecha": "2026-12-11",
-  "hora": "21:00"
+  "hora": "21:00",
+  "ya": true
  },
  {
   "video": "ascensor_corto",
   "fecha": "2026-12-12",
-  "hora": "13:00"
+  "hora": "13:00",
+  "ya": true
  },
  {
   "video": "ascensor_largo",
   "fecha": "2026-12-12",
-  "hora": "19:00"
+  "hora": "19:00",
+  "ya": true
  },
  {
   "video": "ascensor_s1_corto",
   "fecha": "2026-12-12",
-  "hora": "21:00"
+  "hora": "21:00",
+  "ya": true
  },
  {
   "video": "concreto_armado_corto",
@@ -160,7 +169,8 @@
  {
   "video": "concreto_armado_largo",
   "fecha": "2026-12-13",
-  "hora": "19:00"
+  "hora": "19:00",
+  "ya": true
  },
  {
   "video": "concreto_armado_s1_corto",
