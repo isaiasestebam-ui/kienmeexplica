@@ -674,5 +674,47 @@
  "helicoptero_largo": {
   "titulo": "Cómo funciona el helicóptero por dentro | Animación 3D",
   "desc": "¿Sabías que un helicóptero no tiene alas… porque sus alas giran?\n\nEn este video abrimos el helicóptero por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#helicoptero\n\nCapítulos:\n· Inicio\n· Plano\n· Las palas\n· Colectivo\n· Cíclico\n· Rotor de cola\n· Dato\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "barco_corto": {
+  "titulo": "¿Cómo flota un barco de acero, si el acero se hunde? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo flota un barco de acero, si el acero se hunde?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#barco\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "barco_largo"
+ },
+ "barco_s1_corto": {
+  "titulo": "¿Para qué es esa línea pintada en el costado de los barcos? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Para qué es esa línea pintada en el costado de los barcos?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#barco\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "barco_largo"
+ },
+ "barco_largo": {
+  "titulo": "Por qué flota un barco de acero | Animación 3D",
+  "desc": "¿Cómo flota un barco de acero, si el acero se hunde?\n\nEn este video vemos por qué flota un barco con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#barco\n\nCapítulos:\n· Inicio\n· Plano\n· El peso\n· El empuje\n· Agua desplazada\n· Acero macizo\n· La carga\n· Gas a presión\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "submarino_corto": {
+  "titulo": "¿Cómo hace un submarino para hundirse… y volver a subir? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo hace un submarino para hundirse… y volver a subir?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#submarino\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "submarino_largo"
+ },
+ "submarino_s1_corto": {
+  "titulo": "¿Por qué un submarino no puede bajar todo lo que quiera? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué un submarino no puede bajar todo lo que quiera?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#submarino\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "submarino_largo"
+ },
+ "submarino_largo": {
+  "titulo": "Cómo funciona el submarino por dentro | Animación 3D",
+  "desc": "¿Cómo hace un submarino para hundirse… y volver a subir?\n\nEn este video abrimos el submarino por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#submarino\n\nCapítulos:\n· Inicio\n· Plano\n· En la superficie\n· Sumergirse\n· Neutro\n· Timones\n· Emerger\n· Gas a presión\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "cohete_corto": {
+  "titulo": "¿Cómo avanza un cohete en el espacio, si ahí no hay nada contra qué empujar? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo avanza un cohete en el espacio, si ahí no hay nada contra qué empujar?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#cohete\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "cohete_largo"
+ },
+ "cohete_s1_corto": {
+  "titulo": "¿Por qué los cohetes se van soltando por partes? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué los cohetes se van soltando por partes?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#cohete\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "cohete_largo"
+ },
+ "cohete_largo": {
+  "titulo": "Cómo funciona el cohete por dentro | Animación 3D",
+  "desc": "¿Cómo avanza un cohete en el espacio, si ahí no hay nada contra qué empujar?\n\nEn este video abrimos el cohete por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#cohete\n\nCapítulos:\n· Inicio\n· Plano\n· Los tanques\n· Combustión\n· La tobera\n· Acción y reacción\n· El globo\n· Las etapas\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
  }
 }
