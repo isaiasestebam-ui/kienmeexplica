@@ -574,7 +574,7 @@ window.TEMAS = [
 },
 {
 "cue": "empuje",
-"nombre": "Empuje",
+"nombre": "El empuje",
 "texto": "Los motores empujan el avión hacia adelante. Así, el aire pasa muy rápido alrededor de las alas."
 },
 {
@@ -1328,7 +1328,7 @@ window.TEMAS = [
 },
 {
 "cue": "carga",
-"nombre": "Carga",
+"nombre": "La carga",
 "texto": "Al cargar, el cargador empuja electrones hacia el ánodo por el cable. Al mismo tiempo, los iones de litio cruzan el electrolito y se meten entre las capas del grafito. Así se guarda la energía."
 },
 {
@@ -2666,6 +2666,229 @@ window.TEMAS = [
 "cue": "resumen",
 "nombre": "Resumen",
 "texto": "En resumen: las palas sostienen, su ángulo decide si sube o hacia dónde se inclina, y el rotor de cola evita que gire."
+}
+]
+},
+{
+"id": "barco",
+"n": 36,
+"titulo": "Por qué flota un barco",
+"cat": "Transporte",
+"gancho": "¿Cómo flota un barco de acero, si el acero se hunde?",
+"corto": [
+"¿Cómo flota un barco de acero, si el acero se hunde?",
+"Un bloque de acero macizo se va al fondo.",
+"Pero el barco es hueco: con la misma cantidad de acero, aparta muchísima más agua.",
+"Y el agua empuja hacia arriba con la fuerza del peso que apartó.",
+"Cuanta más carga, más se hunde… hasta que las fuerzas se igualan.",
+"Dale like, suscríbete y comenta: ¿lo sabías?"
+],
+"largo": [
+"¿Por qué flota un barco de miles de toneladas, si una moneda se hunde?",
+"Hoy vemos por qué flota un barco.",
+"Mira el plano. El barco es un casco de acero, hueco y lleno de aire. Arriba lleva la carga. En el costado tiene pintada una línea de carga. Y lo rodea el agua.",
+"Sobre el barco actúan dos fuerzas. La primera es su peso: la gravedad lo jala hacia abajo.",
+"La segunda es el empuje. El agua que lo rodea lo presiona por debajo y lo empuja hacia arriba.",
+"¿Cuánto empuja? Lo descubrió Arquímedes: el empuje es igual al peso del agua que el barco aparta. El barco se hunde hasta que esa agua desplazada pesa lo mismo que él. En ese momento, flota.",
+"Ahora, el mismo acero en un bloque macizo ocupa muy poco espacio. Aparta poca agua, el empuje no alcanza a igualar su peso, y se va al fondo. La clave no es el material, es la forma: hueca y con aire.",
+"Si subes carga, el barco pesa más y se hunde un poco más, hasta apartar más agua. Por eso tiene una línea de carga: si el agua llega ahí, ya no se debe cargar más.",
+"Y el empuje viene de la presión del agua: aprieta el casco por todos lados, pero por debajo aprieta más fuerte, porque ahí el agua es más profunda.",
+"En resumen: el casco es hueco, aparta mucha agua, y cuando el empuje iguala al peso, el barco flota.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Por qué flota un barco de miles de toneladas, si una moneda se hunde? Hoy vemos por qué flota un barco."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. El barco es un casco de acero, hueco y lleno de aire. Arriba lleva la carga. En el costado tiene pintada una línea de carga. Y lo rodea el agua."
+},
+{
+"cue": "peso",
+"nombre": "El peso",
+"texto": "Sobre el barco actúan dos fuerzas. La primera es su peso: la gravedad lo jala hacia abajo."
+},
+{
+"cue": "empuje",
+"nombre": "El empuje",
+"texto": "La segunda es el empuje. El agua que lo rodea lo presiona por debajo y lo empuja hacia arriba."
+},
+{
+"cue": "desplaza",
+"nombre": "Agua desplazada",
+"texto": "¿Cuánto empuja? Lo descubrió Arquímedes: el empuje es igual al peso del agua que el barco aparta. El barco se hunde hasta que esa agua desplazada pesa lo mismo que él. En ese momento, flota."
+},
+{
+"cue": "macizo",
+"nombre": "Acero macizo",
+"texto": "Ahora, el mismo acero en un bloque macizo ocupa muy poco espacio. Aparta poca agua, el empuje no alcanza a igualar su peso, y se va al fondo. La clave no es el material, es la forma: hueca y con aire."
+},
+{
+"cue": "carga",
+"nombre": "La carga",
+"texto": "Si subes carga, el barco pesa más y se hunde un poco más, hasta apartar más agua. Por eso tiene una línea de carga: si el agua llega ahí, ya no se debe cargar más."
+},
+{
+"cue": "presion",
+"nombre": "Gas a presión",
+"texto": "Y el empuje viene de la presión del agua: aprieta el casco por todos lados, pero por debajo aprieta más fuerte, porque ahí el agua es más profunda."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el casco es hueco, aparta mucha agua, y cuando el empuje iguala al peso, el barco flota."
+}
+]
+},
+{
+"id": "submarino",
+"n": 37,
+"titulo": "El submarino",
+"cat": "Transporte",
+"gancho": "¿Cómo hace un submarino para hundirse… y volver a subir?",
+"corto": [
+"¿Cómo hace un submarino para hundirse… y volver a subir?",
+"Para bajar, abre sus tanques y deja que entre agua. Se vuelve más pesado y se hunde.",
+"Para subir, sopla aire comprimido y expulsa el agua. Más liviano, sube.",
+"Y con la mezcla justa, se queda quieto a la profundidad que quiera.",
+"Dale like, suscríbete y comenta: ¿te subirías a uno?"
+],
+"largo": [
+"¿Cómo decide un submarino si sube o si baja?",
+"Hoy abrimos el submarino por dentro.",
+"Mira el plano. Adentro está el casco de presión, donde va la tripulación. Alrededor, adelante y atrás, están los tanques de lastre. Lleva botellas de aire comprimido, timones y una hélice.",
+"En la superficie, los tanques de lastre están llenos de aire. El submarino pesa menos que el agua que aparta, y flota como un barco.",
+"Para sumergirse, abre unas válvulas arriba de los tanques. El aire escapa, el agua entra por abajo, y el submarino se vuelve más pesado que el agua que lo rodea. Entonces baja.",
+"Cuando llega a la profundidad deseada, ajusta la mezcla: un poco de agua y un poco de aire. Su peso queda igual al empuje, y ni sube ni baja. Se llama flotabilidad neutra.",
+"Para moverse se ayuda de la hélice y los timones de profundidad. Al avanzar, los timones inclinan la proa hacia abajo o hacia arriba, como las alas de un avión bajo el agua.",
+"Para volver a la superficie, cierra las válvulas y sopla aire comprimido dentro de los tanques. El aire empuja el agua hacia afuera, el submarino se aligera, y sube.",
+"Un dato: cada diez metros de agua, la presión aumenta una atmósfera. A trescientos metros, cada centímetro del casco soporta unos treinta kilos. Por eso el casco de presión es tan grueso.",
+"En resumen: entra agua y baja, sale agua y sube, y los timones le dan dirección.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo decide un submarino si sube o si baja? Hoy abrimos el submarino por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Adentro está el casco de presión, donde va la tripulación. Alrededor, adelante y atrás, están los tanques de lastre. Lleva botellas de aire comprimido, timones y una hélice."
+},
+{
+"cue": "flota",
+"nombre": "En la superficie",
+"texto": "En la superficie, los tanques de lastre están llenos de aire. El submarino pesa menos que el agua que aparta, y flota como un barco."
+},
+{
+"cue": "sumerge",
+"nombre": "Sumergirse",
+"texto": "Para sumergirse, abre unas válvulas arriba de los tanques. El aire escapa, el agua entra por abajo, y el submarino se vuelve más pesado que el agua que lo rodea. Entonces baja."
+},
+{
+"cue": "neutro",
+"nombre": "Neutro",
+"texto": "Cuando llega a la profundidad deseada, ajusta la mezcla: un poco de agua y un poco de aire. Su peso queda igual al empuje, y ni sube ni baja. Se llama flotabilidad neutra."
+},
+{
+"cue": "timones",
+"nombre": "Timones",
+"texto": "Para moverse se ayuda de la hélice y los timones de profundidad. Al avanzar, los timones inclinan la proa hacia abajo o hacia arriba, como las alas de un avión bajo el agua."
+},
+{
+"cue": "emerge",
+"nombre": "Emerger",
+"texto": "Para volver a la superficie, cierra las válvulas y sopla aire comprimido dentro de los tanques. El aire empuja el agua hacia afuera, el submarino se aligera, y sube."
+},
+{
+"cue": "presion",
+"nombre": "Gas a presión",
+"texto": "Un dato: cada diez metros de agua, la presión aumenta una atmósfera. A trescientos metros, cada centímetro del casco soporta unos treinta kilos. Por eso el casco de presión es tan grueso."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: entra agua y baja, sale agua y sube, y los timones le dan dirección."
+}
+]
+},
+{
+"id": "cohete",
+"n": 38,
+"titulo": "El cohete",
+"cat": "Transporte",
+"gancho": "¿Cómo avanza un cohete en el espacio, si ahí no hay nada contra qué empujar?",
+"corto": [
+"¿Cómo avanza un cohete en el espacio, si ahí no hay nada contra qué empujar?",
+"Mezcla combustible y oxígeno, y los quema a más de tres mil grados.",
+"Los gases salen disparados hacia abajo… y el cohete sale disparado hacia arriba.",
+"Es lo mismo que pasa con un globo cuando lo sueltas.",
+"Dale like, suscríbete y comenta: ¿irías al espacio?"
+],
+"largo": [
+"¿Cómo hace un cohete para subir, si en el espacio no hay aire?",
+"Hoy abrimos el cohete por dentro.",
+"Mira el plano. Casi todo el cohete son tanques: uno de combustible y otro de oxígeno. Abajo está la cámara de combustión y la tobera. Arriba, la segunda etapa y la cápsula.",
+"Primero, un detalle: un fuego necesita oxígeno. En el espacio no hay aire, así que el cohete lleva su propio oxígeno, muy frío y en estado líquido.",
+"Las bombas llevan el combustible y el oxígeno a la cámara de combustión. Ahí se mezclan y arden a más de tres mil grados, creando gases a una presión enorme.",
+"Esos gases solo tienen una salida: la tobera. Su forma de campana los acelera, y salen a más de diez mil kilómetros por hora.",
+"Aquí está el secreto: el cohete no empuja contra el aire ni contra el suelo. Empuja los gases hacia abajo, y los gases empujan al cohete hacia arriba. Es la tercera ley de Newton: acción y reacción.",
+"Es lo mismo que pasa con un globo inflado cuando lo sueltas: el aire sale por un lado, y el globo sale disparado hacia el otro.",
+"Y para llegar más lejos, el cohete se divide en etapas. Cuando la primera se queda sin combustible, se suelta y cae. La segunda enciende su motor y sigue, sin cargar ese peso muerto.",
+"En resumen: combustible y oxígeno arden, los gases salen a gran velocidad, y el cohete es empujado hacia arriba.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo hace un cohete para subir, si en el espacio no hay aire? Hoy abrimos el cohete por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Casi todo el cohete son tanques: uno de combustible y otro de oxígeno. Abajo está la cámara de combustión y la tobera. Arriba, la segunda etapa y la cápsula."
+},
+{
+"cue": "tanques",
+"nombre": "Los tanques",
+"texto": "Primero, un detalle: un fuego necesita oxígeno. En el espacio no hay aire, así que el cohete lleva su propio oxígeno, muy frío y en estado líquido."
+},
+{
+"cue": "combustion",
+"nombre": "Combustión",
+"texto": "Las bombas llevan el combustible y el oxígeno a la cámara de combustión. Ahí se mezclan y arden a más de tres mil grados, creando gases a una presión enorme."
+},
+{
+"cue": "tobera",
+"nombre": "La tobera",
+"texto": "Esos gases solo tienen una salida: la tobera. Su forma de campana los acelera, y salen a más de diez mil kilómetros por hora."
+},
+{
+"cue": "reaccion",
+"nombre": "Acción y reacción",
+"texto": "Aquí está el secreto: el cohete no empuja contra el aire ni contra el suelo. Empuja los gases hacia abajo, y los gases empujan al cohete hacia arriba. Es la tercera ley de Newton: acción y reacción."
+},
+{
+"cue": "globo",
+"nombre": "El globo",
+"texto": "Es lo mismo que pasa con un globo inflado cuando lo sueltas: el aire sale por un lado, y el globo sale disparado hacia el otro."
+},
+{
+"cue": "etapas",
+"nombre": "Las etapas",
+"texto": "Y para llegar más lejos, el cohete se divide en etapas. Cuando la primera se queda sin combustible, se suelta y cae. La segunda enciende su motor y sigue, sin cargar ese peso muerto."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: combustible y oxígeno arden, los gases salen a gran velocidad, y el cohete es empujado hacia arriba."
 }
 ]
 }
