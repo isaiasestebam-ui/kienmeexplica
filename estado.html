@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Checklist · ¿Kien me explica?</title>
+<style>
+:root{color-scheme:dark;--bg:#151a22;--bg2:#1d2430;--ink:#eef2f7;--mute:#9aa7b8;--acc:#ffd23f;--ok:#3ecf8e;--warn:#ffb020;--mal:#e0453c;--linea:#2c3646}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Fira Sans",system-ui,sans-serif}
+main{max-width:1200px;margin:0 auto;padding:20px max(4vw,14px) 60px}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;color:var(--acc);font-size:clamp(30px,5vw,44px);margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 18px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:18px}
+.kpi{background:var(--bg2);border:1px solid var(--linea);border-radius:12px;padding:12px 14px}
+.kpi b{display:block;font-size:26px;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--mute);font-size:13px}
+.lista{background:var(--bg2);border:1px solid var(--linea);border-radius:12px;padding:12px 16px;margin-bottom:18px}
+.lista h2{font-size:16px;margin:0 0 8px}
+.lista li{margin:4px 0}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.filtros button{min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid var(--linea);background:transparent;color:var(--ink);cursor:pointer}
+.filtros button[aria-pressed=true]{background:var(--acc);color:#1a1a1a;border-color:var(--acc)}
+.tabla{overflow-x:auto;border:1px solid var(--linea);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:900px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--linea);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:var(--bg2);font-size:13px;color:var(--mute);position:sticky;top:0}
+td.t{white-space:normal;min-width:180px}
+.si{color:var(--ok)} .no{color:var(--mal)} .pend{color:var(--warn)}
+.est{display:inline-block;padding:2px 8px;border-radius:999px;font-size:13px;font-weight:600}
+.e-web{background:rgba(62,207,142,.15);color:var(--ok)}
+.e-prog{background:rgba(255,210,63,.13);color:var(--acc)}
+.e-sin{background:rgba(154,167,184,.15);color:var(--mute)}
+.e-atr{background:rgba(224,69,60,.18);color:var(--mal)}
+a{color:var(--acc)}
+small{color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<h1>Checklist del canal</h1>
+<p class="sub">Revisa solo, cada vez que se abre: que cada tema esté completo en la web y que se active cuando YouTube lo publica. <span id="ahora"></span></p>
+
+<div class="kpis" id="kpis"></div>
+
+<div class="lista">
+  <h2>Qué mirar (en este orden)</h2>
+  <ol>
+    <li><b>Atrasados = 0.</b> Un tema atrasado ya pasó su fecha pero no está en YouTube: la web lo mantiene bloqueado hasta que se suba.</li>
+    <li><b>Archivos con ✗ = 0.</b> Cada tema debe tener escena 3D, Short y video en la web, y guion.</li>
+    <li><b>El próximo estreno tiene sus dos piezas en YouTube</b> (columnas Short y Video con fecha), al menos un día antes.</li>
+    <li><b>«En la web» coincide con lo publicado en YouTube Studio.</b> Si un video está en YouTube pero aquí no, falta su enlace en el calendario.</li>
+    <li>Abre el último tema activo en la web y comprueba que el video de YouTube se reproduce.</li>
+  </ol>
+</div>
+
+<div class="filtros" id="filtros"></div>
+<div class="tabla"><table>
+  <thead><tr><th>#</th><th>Tema</th><th>Escena</th><th>Short web</th><th>Video web</th><th>Guion</th><th>Short en YouTube</th><th>Video en YouTube</th><th>Estado</th></tr></thead>
+  <tbody id="filas"></tbody>
+</table></div>
+<p><small>El estado sale de js/datos.js y js/calendario.js. Los archivos se comprueban en el propio sitio.</small></p>
+</main>
+<script src="js/datos.js"></script>
+<script src="js/calendario.js"></script>
+<script>
+{
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const T = window.TEMAS || [], CAL = Object.fromEntries((window.CALENDARIO || []).map(c => [c.id, c]));
+  const ahora = new Date();
+  const f = d => d.toLocaleDateString('es-PE', { day: 'numeric', month: 'short', timeZone: 'America/Lima' }) + ' ' + d.toLocaleTimeString('es-PE', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Lima' });
+  $('#ahora').textContent = 'Revisado: ' + f(ahora) + '.';
+  const pieza = (c, k) => {
+    const id = c['yt_' + k], pub = c['pub_' + k] ? new Date(c['pub_' + k]) : null;
+    return { id, pub, pub_ok: !!(id && pub && pub <= ahora) };
+  };
+  const filas = T.map(t => {
+    const c = CAL[t.id] || {}, s = pieza(c, 'corto'), v = pieza(c, 'largo');
+    const fecha = c.fecha ? new Date(`${c.fecha}T${c.hora || '13:00'}:00-05:00`) : null;
+    let estado;
+    if (s.pub_ok || v.pub_ok) estado = 'web';
+    else if (s.id || v.id) estado = 'prog';
+    else if (fecha && fecha <= ahora) estado = 'atr';
+    else estado = 'sin';
+    return { t, c, s, v, fecha, estado, arch: { escena: null, corto: null, largo: null }, guion: !!(t.corto && t.corto.length && t.largo && t.largo.length && t.pasos && t.pasos.length) };
+  });
+  const NOM = { web: 'En la web', prog: 'Programado', sin: 'Por subir a YouTube', atr: 'Atrasado' };
+  let filtro = 'Todos';
+  const FILTROS = ['Todos', 'En la web', 'Programado', 'Por subir a YouTube', 'Atrasado', 'Con fallas'];
+  const marca = b => b === null ? '<span class="pend">…</span>' : b ? '<span class="si">✓</span>' : '<span class="no">✗</span>';
+  const yt = (p, k) => p.id ? `<a href="https://www.youtube.com/${k === 'corto' ? 'shorts/' : 'watch?v='}${encodeURIComponent(p.id)}" target="_blank" rel="noopener">${p.pub ? esc(f(p.pub)) : 'sin fecha'}</a> ${p.pub_ok ? '<span class="si">✓</span>' : ''}` : '<span class="pend">—</span>';
+  const falla = r => r.arch.escena === false || r.arch.corto === false || r.arch.largo === false || !r.guion;
+  function pintar() {
+    const n = k => filas.filter(r => r.estado === k).length, fal = filas.filter(falla).length;
+    const prox = filas.filter(r => r.estado !== 'web' && r.fecha).sort((a, b) => a.fecha - b.fecha)[0];
+    $('#kpis').innerHTML = [
+      [T.length, 'temas creados'], [n('web'), 'en la web (publicados)'], [n('prog'), 'programados en YouTube'],
+      [n('sin'), 'por subir a YouTube'], [n('atr'), 'atrasados', n('atr') ? 'no' : 'si'], [fal, 'con archivos o guion faltante', fal ? 'no' : 'si'],
+      [prox ? esc(prox.t.titulo) : '—', prox ? 'próximo estreno: ' + esc(f(prox.fecha)) : 'sin estrenos pendientes']
+    ].map(([b, s, cl]) => `<div class="kpi"><b class="${cl || ''}" style="${typeof b === 'string' && b.length > 6 ? 'font-size:17px' : ''}">${b}</b><span>${s}</span></div>`).join('');
+    $('#filtros').innerHTML = FILTROS.map(x => `<button aria-pressed="${x === filtro}" data-f="${x}">${x}</button>`).join('');
+    $('#filas').innerHTML = filas.filter(r => filtro === 'Todos' || (filtro === 'Con fallas' ? falla(r) : NOM[r.estado] === filtro)).map(r => `<tr>
+      <td>${String(r.t.n).padStart(2, '0')}</td><td class="t"><a href="./#${encodeURIComponent(r.t.id)}" target="_blank" rel="noopener">${esc(r.t.titulo)}</a><br><small>${esc(r.t.cat)}</small></td>
+      <td>${marca(r.arch.escena)}</td><td>${marca(r.arch.corto)}</td><td>${marca(r.arch.largo)}</td><td>${marca(r.guion)}</td>
+      <td>${yt(r.s, 'corto')}</td><td>${yt(r.v, 'largo')}</td>
+      <td><span class="est e-${r.estado}">${NOM[r.estado]}</span>${r.estado !== 'web' && r.fecha ? `<br><small>plan: ${esc(f(r.fecha))}</small>` : ''}</td></tr>`).join('');
+  }
+  $('#filtros').addEventListener('click', e => { const b = e.target.closest('[data-f]'); if (b) { filtro = b.dataset.f; pintar(); } });
+  pintar();
+  const existe = u => fetch(u, { method: 'HEAD', cache: 'no-store' }).then(r => r.ok).catch(() => false);
+  (async () => {
+    for (const r of filas) {
+      const [e, c, l] = await Promise.all([existe(`video/escenas/${r.t.id}.js`), existe(`videos/${r.t.id}_corto.mp4`), existe(`videos/${r.t.id}_largo.mp4`)]);
+      r.arch = { escena: e, corto: c, largo: l };
+    }
+    pintar();
+  })();
+}
+</script>
+</body>
+</html>

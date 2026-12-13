@@ -87,10 +87,10 @@ window.CALENDARIO = [
  {
   "id": "concreto_armado",
   "fecha": "2026-12-13",
-  "hora": "13:00",
+  "hora": "19:00",
   "yt_corto": "",
   "yt_largo": "y1PCTt1cZYE",
-  "pub_corto": "2026-12-13T13:00:00-05:00",
+  "pub_corto": "",
   "pub_largo": "2026-12-13T19:00:00-05:00"
  },
  {

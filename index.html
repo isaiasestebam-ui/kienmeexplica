@@ -126,7 +126,10 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--linea)}
   const CAL = Object.fromEntries((window.CALENDARIO || []).map(c => [c.id, c]));
   const TODOS = window.TEMAS || [];
   const estreno = id => { const c = CAL[id]; return c ? new Date(`${c.fecha}T${c.hora || '19:00'}:00-05:00`) : new Date(0); };
-  const libre = id => Date.now() >= estreno(id).getTime();
+  // Un tema se activa solo cuando YouTube ya publicó al menos una de sus piezas (id cargado y hora cumplida)
+  const enYT = (id, tipo) => { const c = CAL[id] || {}, pub = c['pub_' + tipo]; return !!(c['yt_' + tipo] && pub && new Date(pub) <= new Date()); };
+  const libre = id => enYT(id, 'corto') || enYT(id, 'largo');
+  const atrasado = id => !libre(id) && Date.now() >= estreno(id).getTime();
   const fechaTxt = d => d.toLocaleDateString('es-PE', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'America/Lima' }) + ' · ' + d.toLocaleTimeString('es-PE', { hour: 'numeric', minute: '2-digit', timeZone: 'America/Lima' });
   const T = TODOS;
   const CATS = ['Todos', 'Casa', 'Tecnología', 'Transporte', 'Construcción'];
@@ -137,7 +140,7 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--linea)}
     $('#filtros').innerHTML = CATS.map(c => `<button class="chip" aria-pressed="${c === filtro}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
     $('#rejilla').innerHTML = T.filter(t => filtro === 'Todos' || t.cat === filtro).map(t => libre(t.id) ? `
       <a class="card" href="#${esc(t.id)}"><span class="num">${String(t.n).padStart(2, '0')}</span><h3>${esc(t.titulo)}</h3><p>${esc(t.gancho)}</p><span class="tag">${esc(t.cat)}</span></a>` : `
-      <div class="card bloq" aria-disabled="true"><span class="num">${String(t.n).padStart(2, '0')}</span><h3>${esc(t.titulo)}</h3><p>Próximo estreno en YouTube.</p><span class="fecha">Se libera el ${esc(fechaTxt(estreno(t.id)))}</span></div>`).join('');
+      <div class="card bloq" aria-disabled="true"><span class="num">${String(t.n).padStart(2, '0')}</span><h3>${esc(t.titulo)}</h3><p>Próximo estreno en YouTube.</p><span class="fecha">${atrasado(t.id) ? 'Se libera al publicarse en YouTube' : 'Se libera el ' + esc(fechaTxt(estreno(t.id)))}</span></div>`).join('');
   }
   $('#filtros').addEventListener('click', ev => {
     const b = ev.target.closest('[data-cat]'); if (!b) return;
@@ -164,14 +167,15 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--linea)}
   }
   function video(id, tipo) {
     const c = CAL[id] || {}, pub = c['pub_' + tipo];
-    const yt = (!pub || new Date(pub) <= new Date()) ? c['yt_' + tipo] : '';
+    const yt = enYT(id, tipo) ? c['yt_' + tipo] : '';
+    if (!yt) return `<div class="falta ${tipo === 'corto' ? 'vert' : 'hor'}">${tipo === 'corto' ? 'El Short' : 'El video completo'} se estrena en YouTube${pub && new Date(pub) > new Date() ? ' el ' + esc(fechaTxt(new Date(pub))) : ' muy pronto'}.</div>`;
     if (yt) return `<div class="yt ${tipo === 'corto' ? 'vert' : 'hor'}"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(yt)}" title="Video en YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
     const src = `videos/${id}_${tipo}.mp4`;
     return `<video class="${tipo === 'corto' ? 'vert' : 'hor'}" src="${src}" controls playsinline preload="metadata" onerror="this.outerHTML='<div class=&quot;falta ${tipo === 'corto' ? 'vert' : 'hor'}&quot;>Video en preparación</div>'"></video>`;
   }
   function mostrarTema(t) {
     actual = t; parar();
-    const c = CAL[t.id] || {}, ya = k => !c['pub_' + k] || new Date(c['pub_' + k]) <= new Date(), ytUrl = (c.yt_largo && ya('largo')) ? `https://www.youtube.com/watch?v=${encodeURIComponent(c.yt_largo)}` : ((c.yt_corto && ya('corto')) ? `https://www.youtube.com/shorts/${encodeURIComponent(c.yt_corto)}` : '');
+    const c = CAL[t.id] || {}, ya = k => enYT(t.id, k), ytUrl = (c.yt_largo && ya('largo')) ? `https://www.youtube.com/watch?v=${encodeURIComponent(c.yt_largo)}` : ((c.yt_corto && ya('corto')) ? `https://www.youtube.com/shorts/${encodeURIComponent(c.yt_corto)}` : '');
     $('#cabTema').innerHTML = `<span class="tag">${esc(t.cat)} · ${String(t.n).padStart(2, '0')}</span><h2>${esc(t.titulo)}</h2><p class="gancho">${esc(t.gancho)}</p><p class="estreno">Estrenado el ${esc(fechaTxt(estreno(t.id)))}${ytUrl ? ` · <a href="${ytUrl}" target="_blank" rel="noopener">Ver en YouTube</a>` : ''}</p>`;
     $('#vidCorto').innerHTML = video(t.id, 'corto'); $('#vidLargo').innerHTML = video(t.id, 'largo');
     $('#pasos').innerHTML = t.pasos.map(p => `<button class="paso" data-cue="${esc(p.cue)}">${esc(p.nombre)}</button>`).join('');
