@@ -716,5 +716,47 @@
  "cohete_largo": {
   "titulo": "Cómo funciona el cohete por dentro | Animación 3D",
   "desc": "¿Cómo avanza un cohete en el espacio, si ahí no hay nada contra qué empujar?\n\nEn este video abrimos el cohete por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#cohete\n\nCapítulos:\n· Inicio\n· Plano\n· Los tanques\n· Combustión\n· La tobera\n· Acción y reacción\n· El globo\n· Las etapas\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "airbag_corto": {
+  "titulo": "¿Sabías que el airbag se infla más rápido que un parpadeo? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que el airbag se infla más rápido que un parpadeo?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#airbag\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "airbag_largo"
+ },
+ "airbag_s1_corto": {
+  "titulo": "¿El airbag reemplaza al cinturón de seguridad? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿El airbag reemplaza al cinturón de seguridad?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#airbag\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "airbag_largo"
+ },
+ "airbag_largo": {
+  "titulo": "Cómo funciona el airbag por dentro | Animación 3D",
+  "desc": "¿Sabías que el airbag se infla más rápido que un parpadeo?\n\nEn este video abrimos el airbag por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#airbag\n\nCapítulos:\n· Inicio\n· Plano\n· Sensor\n· La decisión\n· El inflador\n· Se infla\n· Se desinfla\n· El cinturón\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "auto_electrico_corto": {
+  "titulo": "¿Sabías que un auto eléctrico casi no tiene piezas que se muevan? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que un auto eléctrico casi no tiene piezas que se muevan?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#auto_electrico\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "auto_electrico_largo"
+ },
+ "auto_electrico_s1_corto": {
+  "titulo": "¿Sabías que un auto eléctrico se recarga solo cuando frenas? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que un auto eléctrico se recarga solo cuando frenas?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#auto_electrico\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "auto_electrico_largo"
+ },
+ "auto_electrico_largo": {
+  "titulo": "Cómo funciona el auto eléctrico por dentro | Animación 3D",
+  "desc": "¿Sabías que un auto eléctrico casi no tiene piezas que se muevan?\n\nEn este video abrimos el auto eléctrico por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#auto_electrico\n\nCapítulos:\n· Inicio\n· Plano\n· La batería\n· El inversor\n· El motor\n· Pocas piezas\n· Freno regenerativo\n· La carga\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "procesador_corto": {
+  "titulo": "¿Sabías que tu celular piensa con miles de millones de interruptores? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que tu celular piensa con miles de millones de interruptores?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#procesador\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "procesador_largo"
+ },
+ "procesador_s1_corto": {
+  "titulo": "¿Por qué se calienta tu celular cuando juegas? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué se calienta tu celular cuando juegas?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#procesador\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "procesador_largo"
+ },
+ "procesador_largo": {
+  "titulo": "Cómo funciona el procesador por dentro | Animación 3D",
+  "desc": "¿Sabías que tu celular piensa con miles de millones de interruptores?\n\nEn este video abrimos el procesador por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#procesador\n\nCapítulos:\n· Inicio\n· Plano\n· El transistor\n· Unos y ceros\n· Miles de millones\n· El reloj\n· Los núcleos\n· El calor\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
  }
 }
