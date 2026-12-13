@@ -344,5 +344,32 @@ window.CALENDARIO = [
   "yt_largo": "",
   "pub_corto": "2027-01-10T13:00:00-05:00",
   "pub_largo": "2027-01-10T19:00:00-05:00"
+ },
+ {
+  "id": "airbag",
+  "fecha": "2027-01-11",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-11T13:00:00-05:00",
+  "pub_largo": "2027-01-11T19:00:00-05:00"
+ },
+ {
+  "id": "auto_electrico",
+  "fecha": "2027-01-12",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-12T13:00:00-05:00",
+  "pub_largo": "2027-01-12T19:00:00-05:00"
+ },
+ {
+  "id": "procesador",
+  "fecha": "2027-01-13",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-13T13:00:00-05:00",
+  "pub_largo": "2027-01-13T19:00:00-05:00"
  }
 ];

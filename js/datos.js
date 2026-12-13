@@ -61,7 +61,7 @@ window.TEMAS = [
 },
 {
 "cue": "calor",
-"nombre": "Calor",
+"nombre": "El calor",
 "texto": "Al girar, se frota con las moléculas de al lado. Y ese roce es calor. Por eso lo que tiene agua se calienta rápido… y un plato seco casi no."
 },
 {
@@ -664,7 +664,7 @@ window.TEMAS = [
 },
 {
 "cue": "motor",
-"nombre": "Motor",
+"nombre": "El motor",
 "texto": "El motor hace girar la polea. Los cables se agarran a ella por fricción, y la cabina sube mientras el contrapeso baja."
 },
 {
@@ -1112,7 +1112,7 @@ window.TEMAS = [
 },
 {
 "cue": "bits",
-"nombre": "Bits",
+"nombre": "Unos y ceros",
 "texto": "Para enviar datos, el router modifica la onda: cambia su fuerza y su ritmo de forma muy precisa. Cada cambio representa varios unos y ceros. Tu celular lee esos cambios y reconstruye el video."
 },
 {
@@ -1482,7 +1482,7 @@ window.TEMAS = [
 },
 {
 "cue": "motor",
-"nombre": "Motor",
+"nombre": "El motor",
 "texto": "Dentro, unos equipos electrónicos controlan cuánta energía va a los motores. Más energía, más fuerza para acelerar."
 },
 {
@@ -1561,7 +1561,7 @@ window.TEMAS = [
 },
 {
 "cue": "motor",
-"nombre": "Motor",
+"nombre": "El motor",
 "texto": "¿Quién mueve todo? Un motor eléctrico. Con una correa hace girar una polea grande unida al eje del tambor. Polea chica, polea grande: así gana fuerza."
 },
 {
@@ -1634,7 +1634,7 @@ window.TEMAS = [
 },
 {
 "cue": "motor",
-"nombre": "Motor",
+"nombre": "El motor",
 "texto": "El motor tiene bobinas de cobre. Cuando pasa la corriente, se vuelven imanes que se encienden por turnos y arrastran al rotor, que gira en el centro."
 },
 {
@@ -1659,7 +1659,7 @@ window.TEMAS = [
 },
 {
 "cue": "calor",
-"nombre": "Calor",
+"nombre": "El calor",
 "texto": "Tanto esfuerzo calienta el motor. Por eso abajo tiene un ventilador que mete aire y lo enfría."
 },
 {
@@ -1977,7 +1977,7 @@ window.TEMAS = [
 },
 {
 "cue": "calor",
-"nombre": "Calor",
+"nombre": "El calor",
 "texto": "El LED se calienta mucho menos, pero su chip es delicado. Por eso el cuerpo tiene un disipador con aletas que saca el calor. Si se recalienta, dura menos."
 },
 {
@@ -2889,6 +2889,229 @@ window.TEMAS = [
 "cue": "resumen",
 "nombre": "Resumen",
 "texto": "En resumen: combustible y oxígeno arden, los gases salen a gran velocidad, y el cohete es empujado hacia arriba."
+}
+]
+},
+{
+"id": "airbag",
+"n": 39,
+"titulo": "El airbag",
+"cat": "Transporte",
+"gancho": "¿Sabías que el airbag se infla más rápido que un parpadeo?",
+"corto": [
+"¿Sabías que el airbag se infla más rápido que un parpadeo?",
+"Al chocar, un sensor siente el frenazo brusco.",
+"Una reacción química produce gas en un instante…",
+"…y la bolsa se infla en tres centésimas de segundo.",
+"Luego se desinfla mientras te recibe, para frenarte suave.",
+"Dale like, suscríbete y comenta: ¿siempre usas cinturón?"
+],
+"largo": [
+"¿Cómo se infla un airbag justo a tiempo en un choque?",
+"Hoy abrimos el airbag por dentro.",
+"Mira el plano. Adelante hay sensores de choque. Bajo el tablero, una pequeña computadora. Y en el volante, doblada, la bolsa con su inflador. Todo trabaja junto con el cinturón.",
+"Los sensores miden la desaceleración, es decir, qué tan rápido se frena el auto. Una frenada normal no basta: tiene que ser un golpe fuerte y repentino.",
+"La computadora compara esa señal con lo que sería un choque peligroso. Si lo es, decide en unas pocas milésimas de segundo y manda una señal eléctrica al inflador.",
+"Dentro del inflador hay un compuesto químico. La señal lo enciende, y la reacción produce en un instante una gran cantidad de gas, sobre todo nitrógeno.",
+"El gas rompe la tapa del volante y llena la bolsa de nailon. Todo pasa en unas tres centésimas de segundo, antes de que tu cuerpo llegue hacia adelante.",
+"Pero la bolsa no se queda dura. Tiene pequeños agujeros por donde el gas escapa mientras tu cuerpo la empuja. Así te frena poco a poco, en vez de rebotarte.",
+"Por eso el airbag es un complemento del cinturón, no un reemplazo. Sin cinturón, tu cuerpo llega antes y demasiado rápido, y el airbag puede lastimarte.",
+"En resumen: el sensor detecta el choque, el gas infla la bolsa, y la bolsa te frena con suavidad.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo se infla un airbag justo a tiempo en un choque? Hoy abrimos el airbag por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Adelante hay sensores de choque. Bajo el tablero, una pequeña computadora. Y en el volante, doblada, la bolsa con su inflador. Todo trabaja junto con el cinturón."
+},
+{
+"cue": "sensor",
+"nombre": "Sensor",
+"texto": "Los sensores miden la desaceleración, es decir, qué tan rápido se frena el auto. Una frenada normal no basta: tiene que ser un golpe fuerte y repentino."
+},
+{
+"cue": "decide",
+"nombre": "La decisión",
+"texto": "La computadora compara esa señal con lo que sería un choque peligroso. Si lo es, decide en unas pocas milésimas de segundo y manda una señal eléctrica al inflador."
+},
+{
+"cue": "inflador",
+"nombre": "El inflador",
+"texto": "Dentro del inflador hay un compuesto químico. La señal lo enciende, y la reacción produce en un instante una gran cantidad de gas, sobre todo nitrógeno."
+},
+{
+"cue": "infla",
+"nombre": "Se infla",
+"texto": "El gas rompe la tapa del volante y llena la bolsa de nailon. Todo pasa en unas tres centésimas de segundo, antes de que tu cuerpo llegue hacia adelante."
+},
+{
+"cue": "desinfla",
+"nombre": "Se desinfla",
+"texto": "Pero la bolsa no se queda dura. Tiene pequeños agujeros por donde el gas escapa mientras tu cuerpo la empuja. Así te frena poco a poco, en vez de rebotarte."
+},
+{
+"cue": "cinturon",
+"nombre": "El cinturón",
+"texto": "Por eso el airbag es un complemento del cinturón, no un reemplazo. Sin cinturón, tu cuerpo llega antes y demasiado rápido, y el airbag puede lastimarte."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el sensor detecta el choque, el gas infla la bolsa, y la bolsa te frena con suavidad."
+}
+]
+},
+{
+"id": "auto_electrico",
+"n": 40,
+"titulo": "El auto eléctrico",
+"cat": "Transporte",
+"gancho": "¿Sabías que un auto eléctrico casi no tiene piezas que se muevan?",
+"corto": [
+"¿Sabías que un auto eléctrico casi no tiene piezas que se muevan?",
+"Abajo lleva una batería enorme, hecha de miles de celdas.",
+"El motor gira con imanes que se empujan entre sí. Sin explosiones.",
+"Y al frenar, el motor funciona al revés: recarga la batería.",
+"Dale like, suscríbete y comenta: ¿tendrías uno?"
+],
+"largo": [
+"¿Qué tiene un auto eléctrico en lugar de motor a gasolina?",
+"Hoy abrimos el auto eléctrico por dentro.",
+"Mira el plano. En el piso va la batería. Encima, el inversor. Junto a las ruedas, el motor eléctrico. Y afuera, el cargador.",
+"La batería ocupa casi todo el piso. Está hecha de miles de celdas de litio, parecidas a las de tu celular, conectadas entre sí. Ahí se guarda toda la energía.",
+"La batería entrega corriente continua, pero el motor necesita corriente alterna. El inversor hace esa conversión, y además controla cuánta energía va al motor según cuánto pises el acelerador.",
+"El motor eléctrico usa imanes. La corriente crea un campo magnético que gira, y el rotor lo persigue. Así se mueve sin explosiones, sin aceite que cambiar y casi sin ruido.",
+"Un motor a gasolina tiene cientos de piezas que se mueven: pistones, válvulas, bielas. El eléctrico tiene unas veinte. Por eso necesita mucho menos mantenimiento.",
+"Al frenar o soltar el acelerador, el motor funciona al revés: se convierte en generador. Frena el auto y, a la vez, devuelve energía a la batería.",
+"Y cuando la batería se agota, no se llena con gasolina: se enchufa. En casa puede tardar varias horas; en un cargador rápido, menos de una hora.",
+"En resumen: la batería guarda la energía, el inversor la prepara, y el motor la convierte en giro.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Qué tiene un auto eléctrico en lugar de motor a gasolina? Hoy abrimos el auto eléctrico por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. En el piso va la batería. Encima, el inversor. Junto a las ruedas, el motor eléctrico. Y afuera, el cargador."
+},
+{
+"cue": "bateria",
+"nombre": "La batería",
+"texto": "La batería ocupa casi todo el piso. Está hecha de miles de celdas de litio, parecidas a las de tu celular, conectadas entre sí. Ahí se guarda toda la energía."
+},
+{
+"cue": "inversor",
+"nombre": "El inversor",
+"texto": "La batería entrega corriente continua, pero el motor necesita corriente alterna. El inversor hace esa conversión, y además controla cuánta energía va al motor según cuánto pises el acelerador."
+},
+{
+"cue": "motor",
+"nombre": "El motor",
+"texto": "El motor eléctrico usa imanes. La corriente crea un campo magnético que gira, y el rotor lo persigue. Así se mueve sin explosiones, sin aceite que cambiar y casi sin ruido."
+},
+{
+"cue": "piezas",
+"nombre": "Pocas piezas",
+"texto": "Un motor a gasolina tiene cientos de piezas que se mueven: pistones, válvulas, bielas. El eléctrico tiene unas veinte. Por eso necesita mucho menos mantenimiento."
+},
+{
+"cue": "regenera",
+"nombre": "Freno regenerativo",
+"texto": "Al frenar o soltar el acelerador, el motor funciona al revés: se convierte en generador. Frena el auto y, a la vez, devuelve energía a la batería."
+},
+{
+"cue": "carga",
+"nombre": "La carga",
+"texto": "Y cuando la batería se agota, no se llena con gasolina: se enchufa. En casa puede tardar varias horas; en un cargador rápido, menos de una hora."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: la batería guarda la energía, el inversor la prepara, y el motor la convierte en giro."
+}
+]
+},
+{
+"id": "procesador",
+"n": 41,
+"titulo": "El procesador",
+"cat": "Tecnología",
+"gancho": "¿Sabías que tu celular piensa con miles de millones de interruptores?",
+"corto": [
+"¿Sabías que tu celular piensa con miles de millones de interruptores?",
+"Cada uno es un transistor: deja pasar la corriente o no.",
+"Pasa corriente es un uno. No pasa, un cero. Con eso hace todo.",
+"Y cambian miles de millones de veces por segundo.",
+"Dale like, suscríbete y comenta: ¿qué procesador tiene tu celular?"
+],
+"largo": [
+"¿Cómo hace un chip tan pequeño para hacer tantas cosas?",
+"Hoy abrimos el procesador por dentro.",
+"Mira el plano. El procesador va en la placa madre, cubierto por un encapsulado de metal. Adentro hay una pastilla de silicio con varios núcleos y una memoria rápida llamada caché.",
+"Su pieza básica es el transistor. Funciona como un interruptor sin partes móviles: una pequeña puerta decide si la corriente pasa o no pasa.",
+"Si pasa corriente, es un uno. Si no pasa, es un cero. Combinando millones de unos y ceros se representan números, letras, colores y sonidos.",
+"Un procesador moderno tiene miles de millones de transistores, tan pequeños que caben miles en el ancho de un cabello. Juntos forman circuitos que suman, comparan y guardan datos.",
+"Un reloj interno marca el ritmo. En cada tic, los transistores cambian de estado y se da un paso de cálculo. A tres gigahercios, son tres mil millones de pasos por segundo.",
+"Y como un solo núcleo no se da abasto, el chip tiene varios. Cada núcleo es un procesador completo, y pueden trabajar en tareas distintas al mismo tiempo.",
+"Tanta actividad genera calor. Por eso encima lleva un disipador de metal y, en las computadoras, un ventilador que se lleva ese calor.",
+"En resumen: transistores que forman unos y ceros, un reloj que marca el ritmo, y varios núcleos trabajando en paralelo.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo hace un chip tan pequeño para hacer tantas cosas? Hoy abrimos el procesador por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. El procesador va en la placa madre, cubierto por un encapsulado de metal. Adentro hay una pastilla de silicio con varios núcleos y una memoria rápida llamada caché."
+},
+{
+"cue": "transistor",
+"nombre": "El transistor",
+"texto": "Su pieza básica es el transistor. Funciona como un interruptor sin partes móviles: una pequeña puerta decide si la corriente pasa o no pasa."
+},
+{
+"cue": "bits",
+"nombre": "Unos y ceros",
+"texto": "Si pasa corriente, es un uno. Si no pasa, es un cero. Combinando millones de unos y ceros se representan números, letras, colores y sonidos."
+},
+{
+"cue": "miles",
+"nombre": "Miles de millones",
+"texto": "Un procesador moderno tiene miles de millones de transistores, tan pequeños que caben miles en el ancho de un cabello. Juntos forman circuitos que suman, comparan y guardan datos."
+},
+{
+"cue": "reloj",
+"nombre": "El reloj",
+"texto": "Un reloj interno marca el ritmo. En cada tic, los transistores cambian de estado y se da un paso de cálculo. A tres gigahercios, son tres mil millones de pasos por segundo."
+},
+{
+"cue": "nucleos",
+"nombre": "Los núcleos",
+"texto": "Y como un solo núcleo no se da abasto, el chip tiene varios. Cada núcleo es un procesador completo, y pueden trabajar en tareas distintas al mismo tiempo."
+},
+{
+"cue": "calor",
+"nombre": "El calor",
+"texto": "Tanta actividad genera calor. Por eso encima lleva un disipador de metal y, en las computadoras, un ventilador que se lleva ese calor."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: transistores que forman unos y ceros, un reloj que marca el ritmo, y varios núcleos trabajando en paralelo."
 }
 ]
 }
