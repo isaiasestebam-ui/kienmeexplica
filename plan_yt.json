@@ -162,20 +162,10 @@
   "ya": true
  },
  {
-  "video": "concreto_armado_corto",
-  "fecha": "2026-12-13",
-  "hora": "13:00"
- },
- {
   "video": "concreto_armado_largo",
   "fecha": "2026-12-13",
   "hora": "19:00",
   "ya": true
- },
- {
-  "video": "concreto_armado_s1_corto",
-  "fecha": "2026-12-13",
-  "hora": "21:00"
  },
  {
   "video": "antisismico_corto",
