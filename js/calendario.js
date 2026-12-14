@@ -371,5 +371,32 @@ window.CALENDARIO = [
   "yt_largo": "",
   "pub_corto": "2027-01-13T13:00:00-05:00",
   "pub_largo": "2027-01-13T19:00:00-05:00"
+ },
+ {
+  "id": "disco_ssd",
+  "fecha": "2027-01-14",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-14T13:00:00-05:00",
+  "pub_largo": "2027-01-14T19:00:00-05:00"
+ },
+ {
+  "id": "parlante",
+  "fecha": "2027-01-15",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-15T13:00:00-05:00",
+  "pub_largo": "2027-01-15T19:00:00-05:00"
+ },
+ {
+  "id": "microfono",
+  "fecha": "2027-01-16",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-16T13:00:00-05:00",
+  "pub_largo": "2027-01-16T19:00:00-05:00"
  }
 ];

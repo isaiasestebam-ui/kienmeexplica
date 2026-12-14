@@ -51,7 +51,7 @@ window.TEMAS = [
 },
 {
 "cue": "ondas",
-"nombre": "Ondas",
+"nombre": "Las ondas",
 "texto": "La guía de ondas las lleva a la caja. Y ahí rebotan en el metal, una y otra vez, como en un cuarto de espejos."
 },
 {
@@ -1107,7 +1107,7 @@ window.TEMAS = [
 },
 {
 "cue": "ondas",
-"nombre": "Ondas",
+"nombre": "Las ondas",
 "texto": "Las ondas de radio son ondas electromagnéticas, igual que la luz. La diferencia es su tamaño: las del wifi miden entre seis y doce centímetros, y la luz, menos de una milésima de milímetro."
 },
 {
@@ -1186,7 +1186,7 @@ window.TEMAS = [
 },
 {
 "cue": "bobina",
-"nombre": "Bobina",
+"nombre": "La bobina",
 "texto": "Cuando la tarjeta entra en ese campo, en su bobina se genera una corriente eléctrica. Es inducción, el mismo principio de los cargadores inalámbricos."
 },
 {
@@ -1343,7 +1343,7 @@ window.TEMAS = [
 },
 {
 "cue": "desgaste",
-"nombre": "Desgaste",
+"nombre": "El desgaste",
 "texto": "Con cada ciclo, algunos iones de litio quedan atrapados en una capa que crece sobre el grafito. Hay menos litio disponible, y la batería guarda menos energía. Después de unos cientos de ciclos, es normal que quede cerca del ochenta por ciento."
 },
 {
@@ -3112,6 +3112,237 @@ window.TEMAS = [
 "cue": "resumen",
 "nombre": "Resumen",
 "texto": "En resumen: transistores que forman unos y ceros, un reloj que marca el ritmo, y varios núcleos trabajando en paralelo."
+}
+]
+},
+{
+"id": "disco_ssd",
+"n": 42,
+"titulo": "El disco SSD",
+"cat": "Tecnología",
+"gancho": "¿Sabías que tus fotos están guardadas en electrones atrapados?",
+"corto": [
+"¿Sabías que tus fotos están guardadas en electrones atrapados?",
+"Un SSD tiene miles de millones de celdas diminutas.",
+"Para guardar un dato, mete electrones en una trampa… y los deja ahí.",
+"Con electrones atrapados es un cero; sin ellos, un uno.",
+"Y como nada se mueve, es mucho más rápido que un disco duro.",
+"Dale like, suscríbete y comenta: ¿tu computadora tiene SSD?"
+],
+"largo": [
+"¿Cómo guarda un SSD tus archivos sin ninguna pieza que se mueva?",
+"Hoy abrimos el disco SSD por dentro.",
+"Mira el plano. Es una placa delgada con un conector en un extremo. Tiene un controlador, una pequeña memoria caché y, ocupando casi todo, los chips de memoria.",
+"Tus fotos, videos y programas viven en esos chips. Adentro, cada chip tiene miles de millones de celdas de memoria apiladas.",
+"Cada celda es un transistor especial. Además de su compuerta normal, tiene otra compuerta aislada por todos lados, llamada compuerta flotante. Es una trampa para electrones.",
+"Para escribir, el chip aplica un voltaje alto. Los electrones atraviesan la capa aislante y quedan atrapados en la compuerta flotante. Cuando se corta la corriente, se quedan ahí, incluso por años.",
+"Para leer, el chip prueba si la celda deja pasar corriente. Si tiene electrones atrapados, cuesta más encenderla: eso se lee como un cero. Si no los tiene, se enciende fácil: es un uno.",
+"El controlador es el cerebro del SSD. Reparte los datos entre muchos chips a la vez, recuerda dónde quedó cada pedazo y corrige errores.",
+"Un disco duro tradicional guarda los datos en un plato que gira, y un brazo tiene que moverse hasta el lugar correcto. El SSD no espera a nada: por eso es varias veces más rápido y no se daña con golpes.",
+"Su punto débil: cada vez que se escribe, la capa aislante se gasta un poquito. Por eso el controlador reparte las escrituras, para que ninguna celda se gaste antes que las demás.",
+"En resumen: las celdas atrapan electrones para guardar unos y ceros, el controlador organiza todo, y no hay ninguna pieza que se mueva.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo guarda un SSD tus archivos sin ninguna pieza que se mueva? Hoy abrimos el disco SSD por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Es una placa delgada con un conector en un extremo. Tiene un controlador, una pequeña memoria caché y, ocupando casi todo, los chips de memoria."
+},
+{
+"cue": "chips",
+"nombre": "Los chips",
+"texto": "Tus fotos, videos y programas viven en esos chips. Adentro, cada chip tiene miles de millones de celdas de memoria apiladas."
+},
+{
+"cue": "celda",
+"nombre": "La celda",
+"texto": "Cada celda es un transistor especial. Además de su compuerta normal, tiene otra compuerta aislada por todos lados, llamada compuerta flotante. Es una trampa para electrones."
+},
+{
+"cue": "escribir",
+"nombre": "Escribir",
+"texto": "Para escribir, el chip aplica un voltaje alto. Los electrones atraviesan la capa aislante y quedan atrapados en la compuerta flotante. Cuando se corta la corriente, se quedan ahí, incluso por años."
+},
+{
+"cue": "leer",
+"nombre": "Leer",
+"texto": "Para leer, el chip prueba si la celda deja pasar corriente. Si tiene electrones atrapados, cuesta más encenderla: eso se lee como un cero. Si no los tiene, se enciende fácil: es un uno."
+},
+{
+"cue": "controlador",
+"nombre": "El controlador",
+"texto": "El controlador es el cerebro del SSD. Reparte los datos entre muchos chips a la vez, recuerda dónde quedó cada pedazo y corrige errores."
+},
+{
+"cue": "hdd",
+"nombre": "SSD vs disco duro",
+"texto": "Un disco duro tradicional guarda los datos en un plato que gira, y un brazo tiene que moverse hasta el lugar correcto. El SSD no espera a nada: por eso es varias veces más rápido y no se daña con golpes."
+},
+{
+"cue": "desgaste",
+"nombre": "El desgaste",
+"texto": "Su punto débil: cada vez que se escribe, la capa aislante se gasta un poquito. Por eso el controlador reparte las escrituras, para que ninguna celda se gaste antes que las demás."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: las celdas atrapan electrones para guardar unos y ceros, el controlador organiza todo, y no hay ninguna pieza que se mueva."
+}
+]
+},
+{
+"id": "parlante",
+"n": 43,
+"titulo": "El parlante",
+"cat": "Tecnología",
+"gancho": "¿Sabías que tu parlante es un imán que empuja el aire?",
+"corto": [
+"¿Sabías que tu parlante es un imán que empuja el aire?",
+"La música llega como una corriente que va y viene.",
+"Esa corriente vuelve imán a una bobina, y el imán fijo la empuja y la jala.",
+"La bobina mueve el cono, y el cono empuja el aire.",
+"Esas ondas de aire llegan a tu oído… y eso es el sonido.",
+"Dale like, suscríbete y comenta: ¿qué estás escuchando ahora?"
+],
+"largo": [
+"¿Cómo hace un parlante para convertir electricidad en música?",
+"Hoy abrimos el parlante por dentro.",
+"Mira el plano. Atrás hay un imán permanente. Delante, un cono de papel o plástico unido a una bobina de alambre. Una suspensión flexible sostiene el cono. Y por los cables llega la señal.",
+"La música llega como una corriente eléctrica que cambia de dirección cientos o miles de veces por segundo. Su forma es una copia exacta de la onda de sonido.",
+"Esa corriente pasa por la bobina, y una bobina con corriente se convierte en un imán. Cuando la corriente cambia de sentido, sus polos también cambian.",
+"La bobina está metida dentro del campo del imán fijo. Cuando sus polos coinciden, se empujan; cuando se oponen, se atraen. Así la bobina se mueve hacia adelante y hacia atrás al ritmo de la música.",
+"La bobina va pegada al cono. Cuando avanza, el cono empuja el aire; cuando retrocede, lo jala.",
+"Eso crea zonas de aire apretado y zonas de aire suelto que viajan hasta tu oído. Esas ondas de presión son el sonido.",
+"Los sonidos graves necesitan mover mucho aire, despacio: por eso usan conos grandes. Los agudos vibran rapidísimo y basta un cono pequeño.",
+"En resumen: la corriente vuelve imán a la bobina, el imán fijo la mueve, y el cono empuja el aire.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo hace un parlante para convertir electricidad en música? Hoy abrimos el parlante por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Atrás hay un imán permanente. Delante, un cono de papel o plástico unido a una bobina de alambre. Una suspensión flexible sostiene el cono. Y por los cables llega la señal."
+},
+{
+"cue": "senal",
+"nombre": "La señal",
+"texto": "La música llega como una corriente eléctrica que cambia de dirección cientos o miles de veces por segundo. Su forma es una copia exacta de la onda de sonido."
+},
+{
+"cue": "bobina",
+"nombre": "La bobina",
+"texto": "Esa corriente pasa por la bobina, y una bobina con corriente se convierte en un imán. Cuando la corriente cambia de sentido, sus polos también cambian."
+},
+{
+"cue": "empuje",
+"nombre": "El empuje",
+"texto": "La bobina está metida dentro del campo del imán fijo. Cuando sus polos coinciden, se empujan; cuando se oponen, se atraen. Así la bobina se mueve hacia adelante y hacia atrás al ritmo de la música."
+},
+{
+"cue": "cono",
+"nombre": "El cono",
+"texto": "La bobina va pegada al cono. Cuando avanza, el cono empuja el aire; cuando retrocede, lo jala."
+},
+{
+"cue": "ondas",
+"nombre": "Las ondas",
+"texto": "Eso crea zonas de aire apretado y zonas de aire suelto que viajan hasta tu oído. Esas ondas de presión son el sonido."
+},
+{
+"cue": "graves",
+"nombre": "Los graves",
+"texto": "Los sonidos graves necesitan mover mucho aire, despacio: por eso usan conos grandes. Los agudos vibran rapidísimo y basta un cono pequeño."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: la corriente vuelve imán a la bobina, el imán fijo la mueve, y el cono empuja el aire."
+}
+]
+},
+{
+"id": "microfono",
+"n": 44,
+"titulo": "El micrófono",
+"cat": "Tecnología",
+"gancho": "¿Sabías que un micrófono es un parlante funcionando al revés?",
+"corto": [
+"¿Sabías que un micrófono es un parlante funcionando al revés?",
+"Tu voz son ondas de presión en el aire.",
+"Esas ondas hacen vibrar una lámina muy delgada.",
+"Pegada a ella, una bobina se mueve dentro de un imán…",
+"…y eso genera una corriente que copia tu voz.",
+"Dale like, suscríbete y comenta: ¿cantas en el karaoke?"
+],
+"largo": [
+"¿Cómo hace un micrófono para convertir tu voz en electricidad?",
+"Hoy abrimos el micrófono por dentro.",
+"Mira el plano. Detrás de la rejilla hay una cápsula. Adentro, una lámina muy delgada llamada diafragma, pegada a una bobina de alambre que rodea un imán. Y por el cable sale la señal.",
+"Cuando hablas, empujas el aire. Se forman zonas de aire apretado y suelto que viajan como ondas de presión hasta el micrófono.",
+"Esas ondas golpean el diafragma, que es tan liviano que vibra igual que el aire: rápido con los agudos, más lento con los graves.",
+"El diafragma arrastra la bobina, que se mueve hacia adelante y hacia atrás dentro del campo del imán.",
+"Cuando un alambre se mueve dentro de un campo magnético, aparece una corriente eléctrica. Es la inducción. La corriente es diminuta, pero suficiente.",
+"Y esa corriente sube y baja exactamente al mismo ritmo que el diafragma. Es una copia eléctrica de tu voz, lista para grabarse o amplificarse.",
+"Si te fijas, es el mismo mecanismo que un parlante, pero al revés: el parlante convierte corriente en movimiento, y el micrófono convierte movimiento en corriente.",
+"En resumen: tu voz mueve el diafragma, la bobina se mueve dentro del imán, y sale una corriente que copia el sonido.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo hace un micrófono para convertir tu voz en electricidad? Hoy abrimos el micrófono por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Detrás de la rejilla hay una cápsula. Adentro, una lámina muy delgada llamada diafragma, pegada a una bobina de alambre que rodea un imán. Y por el cable sale la señal."
+},
+{
+"cue": "voz",
+"nombre": "Tu voz",
+"texto": "Cuando hablas, empujas el aire. Se forman zonas de aire apretado y suelto que viajan como ondas de presión hasta el micrófono."
+},
+{
+"cue": "diafragma",
+"nombre": "El diafragma",
+"texto": "Esas ondas golpean el diafragma, que es tan liviano que vibra igual que el aire: rápido con los agudos, más lento con los graves."
+},
+{
+"cue": "bobina",
+"nombre": "La bobina",
+"texto": "El diafragma arrastra la bobina, que se mueve hacia adelante y hacia atrás dentro del campo del imán."
+},
+{
+"cue": "corriente",
+"nombre": "La corriente",
+"texto": "Cuando un alambre se mueve dentro de un campo magnético, aparece una corriente eléctrica. Es la inducción. La corriente es diminuta, pero suficiente."
+},
+{
+"cue": "copia",
+"nombre": "Una copia de tu voz",
+"texto": "Y esa corriente sube y baja exactamente al mismo ritmo que el diafragma. Es una copia eléctrica de tu voz, lista para grabarse o amplificarse."
+},
+{
+"cue": "reves",
+"nombre": "Al revés",
+"texto": "Si te fijas, es el mismo mecanismo que un parlante, pero al revés: el parlante convierte corriente en movimiento, y el micrófono convierte movimiento en corriente."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: tu voz mueve el diafragma, la bobina se mueve dentro del imán, y sale una corriente que copia el sonido."
 }
 ]
 }
