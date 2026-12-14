@@ -97,8 +97,8 @@ window.CALENDARIO = [
   "id": "antisismico",
   "fecha": "2026-12-14",
   "hora": "13:00",
-  "yt_corto": "",
-  "yt_largo": "",
+  "yt_corto": "ZMccBBLk5G8",
+  "yt_largo": "Y2Q1Lz3wy3s",
   "pub_corto": "2026-12-14T13:00:00-05:00",
   "pub_largo": "2026-12-14T19:00:00-05:00"
  },
