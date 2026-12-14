@@ -170,17 +170,20 @@
  {
   "video": "antisismico_corto",
   "fecha": "2026-12-14",
-  "hora": "13:00"
+  "hora": "13:00",
+  "ya": true
  },
  {
   "video": "antisismico_largo",
   "fecha": "2026-12-14",
-  "hora": "19:00"
+  "hora": "19:00",
+  "ya": true
  },
  {
   "video": "antisismico_s1_corto",
   "fecha": "2026-12-14",
-  "hora": "21:00"
+  "hora": "21:00",
+  "ya": true
  },
  {
   "video": "puente_colgante_corto",
