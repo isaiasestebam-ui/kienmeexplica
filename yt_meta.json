@@ -758,5 +758,47 @@
  "procesador_largo": {
   "titulo": "Cómo funciona el procesador por dentro | Animación 3D",
   "desc": "¿Sabías que tu celular piensa con miles de millones de interruptores?\n\nEn este video abrimos el procesador por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#procesador\n\nCapítulos:\n· Inicio\n· Plano\n· El transistor\n· Unos y ceros\n· Miles de millones\n· El reloj\n· Los núcleos\n· El calor\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "disco_ssd_corto": {
+  "titulo": "¿Sabías que tus fotos están guardadas en electrones atrapados? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que tus fotos están guardadas en electrones atrapados?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#disco_ssd\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "disco_ssd_largo"
+ },
+ "disco_ssd_s1_corto": {
+  "titulo": "¿Por qué un SSD es tanto más rápido que un disco duro? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué un SSD es tanto más rápido que un disco duro?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#disco_ssd\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "disco_ssd_largo"
+ },
+ "disco_ssd_largo": {
+  "titulo": "Cómo funciona el disco SSD por dentro | Animación 3D",
+  "desc": "¿Sabías que tus fotos están guardadas en electrones atrapados?\n\nEn este video abrimos el disco SSD por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#disco_ssd\n\nCapítulos:\n· Inicio\n· Plano\n· Los chips\n· La celda\n· Escribir\n· Leer\n· El controlador\n· SSD vs disco duro\n· El desgaste\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "parlante_corto": {
+  "titulo": "¿Sabías que tu parlante es un imán que empuja el aire? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que tu parlante es un imán que empuja el aire?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#parlante\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "parlante_largo"
+ },
+ "parlante_s1_corto": {
+  "titulo": "¿Por qué los parlantes de graves son tan grandes? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué los parlantes de graves son tan grandes?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#parlante\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "parlante_largo"
+ },
+ "parlante_largo": {
+  "titulo": "Cómo funciona el parlante por dentro | Animación 3D",
+  "desc": "¿Sabías que tu parlante es un imán que empuja el aire?\n\nEn este video abrimos el parlante por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#parlante\n\nCapítulos:\n· Inicio\n· Plano\n· La señal\n· La bobina\n· El empuje\n· El cono\n· Las ondas\n· Los graves\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "microfono_corto": {
+  "titulo": "¿Sabías que un micrófono es un parlante funcionando al revés? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que un micrófono es un parlante funcionando al revés?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#microfono\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "microfono_largo"
+ },
+ "microfono_s1_corto": {
+  "titulo": "¿Sabías que puedes usar unos audífonos como micrófono? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que puedes usar unos audífonos como micrófono?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#microfono\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "microfono_largo"
+ },
+ "microfono_largo": {
+  "titulo": "Cómo funciona el micrófono por dentro | Animación 3D",
+  "desc": "¿Sabías que un micrófono es un parlante funcionando al revés?\n\nEn este video abrimos el micrófono por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#microfono\n\nCapítulos:\n· Inicio\n· Plano\n· Tu voz\n· El diafragma\n· La bobina\n· La corriente\n· Una copia de tu voz\n· Al revés\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
  }
 }

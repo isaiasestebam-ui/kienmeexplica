@@ -634,5 +634,50 @@
   "video": "procesador_s1_corto",
   "fecha": "2027-01-13",
   "hora": "21:00"
+ },
+ {
+  "video": "disco_ssd_corto",
+  "fecha": "2027-01-14",
+  "hora": "13:00"
+ },
+ {
+  "video": "disco_ssd_largo",
+  "fecha": "2027-01-14",
+  "hora": "19:00"
+ },
+ {
+  "video": "disco_ssd_s1_corto",
+  "fecha": "2027-01-14",
+  "hora": "21:00"
+ },
+ {
+  "video": "parlante_corto",
+  "fecha": "2027-01-15",
+  "hora": "13:00"
+ },
+ {
+  "video": "parlante_largo",
+  "fecha": "2027-01-15",
+  "hora": "19:00"
+ },
+ {
+  "video": "parlante_s1_corto",
+  "fecha": "2027-01-15",
+  "hora": "21:00"
+ },
+ {
+  "video": "microfono_corto",
+  "fecha": "2027-01-16",
+  "hora": "13:00"
+ },
+ {
+  "video": "microfono_largo",
+  "fecha": "2027-01-16",
+  "hora": "19:00"
+ },
+ {
+  "video": "microfono_s1_corto",
+  "fecha": "2027-01-16",
+  "hora": "21:00"
  }
 ]
