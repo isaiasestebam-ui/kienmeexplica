@@ -106,8 +106,8 @@ window.CALENDARIO = [
   "id": "puente_colgante",
   "fecha": "2026-12-15",
   "hora": "13:00",
-  "yt_corto": "",
-  "yt_largo": "",
+  "yt_corto": "vLpoikkBXVE",
+  "yt_largo": "WejAtSVz4GM",
   "pub_corto": "2026-12-15T13:00:00-05:00",
   "pub_largo": "2026-12-15T19:00:00-05:00"
  },
