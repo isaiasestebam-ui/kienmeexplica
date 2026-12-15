@@ -800,5 +800,47 @@
  "microfono_largo": {
   "titulo": "Cómo funciona el micrófono por dentro | Animación 3D",
   "desc": "¿Sabías que un micrófono es un parlante funcionando al revés?\n\nEn este video abrimos el micrófono por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#microfono\n\nCapítulos:\n· Inicio\n· Plano\n· Tu voz\n· El diafragma\n· La bobina\n· La corriente\n· Una copia de tu voz\n· Al revés\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "fibra_optica_corto": {
+  "titulo": "¿Sabías que tu internet viaja como luz dentro de un hilo de vidrio? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que tu internet viaja como luz dentro de un hilo de vidrio?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#fibra_optica\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "fibra_optica_largo"
+ },
+ "fibra_optica_s1_corto": {
+  "titulo": "¿Por qué los técnicos no doblan la fibra óptica? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué los técnicos no doblan la fibra óptica?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#fibra_optica\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "fibra_optica_largo"
+ },
+ "fibra_optica_largo": {
+  "titulo": "Cómo funciona la fibra óptica por dentro | Animación 3D",
+  "desc": "¿Cómo puede un hilo de vidrio llevar internet de un continente a otro?\n\nEn este video abrimos la fibra óptica por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#fibra_optica\n\nCapítulos:\n· Inicio\n· Plano\n· La luz\n· Reflexión total\n· El ángulo\n· Unos y ceros\n· El receptor\n· Cables submarinos\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Tecnologia"
+ },
+ "panel_solar_corto": {
+  "titulo": "¿Cómo saca electricidad un panel solar de la luz, sin mover ni una pieza? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo saca electricidad un panel solar de la luz, sin mover ni una pieza?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#panel_solar\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "panel_solar_largo"
+ },
+ "panel_solar_s1_corto": {
+  "titulo": "¿Sabías que la electricidad de un panel solar no se puede enchufar directo en tu casa? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Sabías que la electricidad de un panel solar no se puede enchufar directo en tu casa?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#panel_solar\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "panel_solar_largo"
+ },
+ "panel_solar_largo": {
+  "titulo": "Cómo funciona el panel solar por dentro | Animación 3D",
+  "desc": "¿Cómo hace un panel solar para convertir la luz en electricidad sin mover ni una sola pieza?\n\nEn este video abrimos el panel solar por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#panel_solar\n\nCapítulos:\n· Inicio\n· Plano\n· Capas N y P\n· La unión\n· La luz\n· El circuito\n· El inversor\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #EnergiaSolar"
+ },
+ "impresora_3d_corto": {
+  "titulo": "¿Cómo hace una impresora 3D para fabricar un objeto de la nada? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo hace una impresora 3D para fabricar un objeto de la nada?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#impresora_3d\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "impresora_3d_largo"
+ },
+ "impresora_3d_s1_corto": {
+  "titulo": "¿Por qué una pieza impresa en 3D tiene rayitas por fuera? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué una pieza impresa en 3D tiene rayitas por fuera?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#impresora_3d\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "impresora_3d_largo"
+ },
+ "impresora_3d_largo": {
+  "titulo": "Cómo funciona la impresora 3D por dentro | Animación 3D",
+  "desc": "¿Cómo puede una máquina fabricar un objeto sólido a partir de un archivo?\n\nEn este video abrimos la impresora 3D por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#impresora_3d\n\nCapítulos:\n· Inicio\n· Plano\n· El archivo\n· El filamento\n· La boquilla\n· Una capa\n· Capa sobre capa\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Impresion3D"
  }
 }

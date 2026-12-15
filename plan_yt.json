@@ -682,5 +682,50 @@
   "video": "microfono_s1_corto",
   "fecha": "2027-01-16",
   "hora": "21:00"
+ },
+ {
+  "video": "fibra_optica_corto",
+  "fecha": "2027-01-17",
+  "hora": "13:00"
+ },
+ {
+  "video": "fibra_optica_largo",
+  "fecha": "2027-01-17",
+  "hora": "19:00"
+ },
+ {
+  "video": "fibra_optica_s1_corto",
+  "fecha": "2027-01-17",
+  "hora": "21:00"
+ },
+ {
+  "video": "panel_solar_corto",
+  "fecha": "2027-01-18",
+  "hora": "13:00"
+ },
+ {
+  "video": "panel_solar_largo",
+  "fecha": "2027-01-18",
+  "hora": "19:00"
+ },
+ {
+  "video": "panel_solar_s1_corto",
+  "fecha": "2027-01-18",
+  "hora": "21:00"
+ },
+ {
+  "video": "impresora_3d_corto",
+  "fecha": "2027-01-19",
+  "hora": "13:00"
+ },
+ {
+  "video": "impresora_3d_largo",
+  "fecha": "2027-01-19",
+  "hora": "19:00"
+ },
+ {
+  "video": "impresora_3d_s1_corto",
+  "fecha": "2027-01-19",
+  "hora": "21:00"
  }
 ]
