@@ -398,5 +398,32 @@ window.CALENDARIO = [
   "yt_largo": "",
   "pub_corto": "2027-01-16T13:00:00-05:00",
   "pub_largo": "2027-01-16T19:00:00-05:00"
+ },
+ {
+  "id": "fibra_optica",
+  "fecha": "2027-01-17",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-17T13:00:00-05:00",
+  "pub_largo": "2027-01-17T19:00:00-05:00"
+ },
+ {
+  "id": "panel_solar",
+  "fecha": "2027-01-18",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-18T13:00:00-05:00",
+  "pub_largo": "2027-01-18T19:00:00-05:00"
+ },
+ {
+  "id": "impresora_3d",
+  "fecha": "2027-01-19",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-19T13:00:00-05:00",
+  "pub_largo": "2027-01-19T19:00:00-05:00"
  }
 ];

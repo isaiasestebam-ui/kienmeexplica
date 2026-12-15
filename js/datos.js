@@ -3345,5 +3345,215 @@ window.TEMAS = [
 "texto": "En resumen: tu voz mueve el diafragma, la bobina se mueve dentro del imán, y sale una corriente que copia el sonido."
 }
 ]
+},
+{
+"id": "fibra_optica",
+"n": 45,
+"titulo": "La fibra óptica",
+"cat": "Tecnología",
+"gancho": "¿Sabías que tu internet viaja como luz dentro de un hilo de vidrio?",
+"corto": [
+"¿Sabías que tu internet viaja como luz dentro de un hilo de vidrio?",
+"Un láser lanza pulsos de luz por un núcleo más fino que un cabello.",
+"La luz rebota en el borde del vidrio y nunca se sale.",
+"Luz encendida es un uno, apagada es un cero: así viajan tus datos.",
+"Dale like, suscríbete y comenta: ¿tienes fibra en casa?"
+],
+"largo": [
+"¿Cómo puede un hilo de vidrio llevar internet de un continente a otro?",
+"Hoy abrimos la fibra óptica por dentro.",
+"Mira el plano. En el centro hay un núcleo de vidrio muy puro, más fino que un cabello. Lo rodea otra capa de vidrio llamada revestimiento, y afuera, plástico de protección y una cubierta.",
+"En un extremo, un láser se enciende y se apaga millones de veces por segundo, lanzando pulsos de luz dentro del núcleo.",
+"El truco está en los dos vidrios. El revestimiento desvía la luz un poco distinto que el núcleo, así que cuando la luz llega al borde, rebota hacia adentro como en un espejo. Se llama reflexión total interna.",
+"Pero solo funciona si la luz viaja casi recta. Si entra muy inclinada, atraviesa el borde y se pierde. Por eso la fibra no se puede doblar demasiado.",
+"Cada pulso es información: luz es un uno, oscuridad es un cero. Miles de millones de unos y ceros por segundo forman tus videos y mensajes.",
+"En el otro extremo, un sensor detecta cada destello y lo convierte de nuevo en señal eléctrica para tu módem.",
+"Y como el vidrio casi no absorbe la luz, la señal recorre decenas de kilómetros. Un cable submarino junta muchas fibras y cruza océanos enteros.",
+"En resumen: un láser envía pulsos de luz, la luz rebota dentro del núcleo sin escaparse, y un sensor al otro lado los lee como datos.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo puede un hilo de vidrio llevar internet de un continente a otro? Hoy abrimos la fibra óptica por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. En el centro hay un núcleo de vidrio muy puro, más fino que un cabello. Lo rodea otra capa de vidrio llamada revestimiento, y afuera, plástico de protección y una cubierta."
+},
+{
+"cue": "luz",
+"nombre": "Luz",
+"texto": "En un extremo, un láser se enciende y se apaga millones de veces por segundo, lanzando pulsos de luz dentro del núcleo."
+},
+{
+"cue": "reflexion",
+"nombre": "Reflexión",
+"texto": "El truco está en los dos vidrios. El revestimiento desvía la luz un poco distinto que el núcleo, así que cuando la luz llega al borde, rebota hacia adentro como en un espejo. Se llama reflexión total interna."
+},
+{
+"cue": "angulo",
+"nombre": "Ángulo",
+"texto": "Pero solo funciona si la luz viaja casi recta. Si entra muy inclinada, atraviesa el borde y se pierde. Por eso la fibra no se puede doblar demasiado."
+},
+{
+"cue": "bits",
+"nombre": "Unos y ceros",
+"texto": "Cada pulso es información: luz es un uno, oscuridad es un cero. Miles de millones de unos y ceros por segundo forman tus videos y mensajes."
+},
+{
+"cue": "receptor",
+"nombre": "Receptor",
+"texto": "En el otro extremo, un sensor detecta cada destello y lo convierte de nuevo en señal eléctrica para tu módem."
+},
+{
+"cue": "cable",
+"nombre": "Cable",
+"texto": "Y como el vidrio casi no absorbe la luz, la señal recorre decenas de kilómetros. Un cable submarino junta muchas fibras y cruza océanos enteros."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: un láser envía pulsos de luz, la luz rebota dentro del núcleo sin escaparse, y un sensor al otro lado los lee como datos."
+}
+]
+},
+{
+"id": "panel_solar",
+"n": 46,
+"titulo": "El panel solar",
+"cat": "Casa",
+"gancho": "¿Cómo saca electricidad un panel solar de la luz, sin mover ni una pieza?",
+"corto": [
+"¿Cómo saca electricidad un panel solar de la luz, sin mover ni una pieza?",
+"Cada celda tiene dos capas de silicio: una con electrones de más y otra con electrones de menos.",
+"La luz golpea el silicio y suelta electrones…",
+"…que el campo de la celda empuja por el cable. Eso es corriente.",
+"Dale like, suscríbete y comenta: ¿pondrías paneles en tu casa?"
+],
+"largo": [
+"¿Cómo hace un panel solar para convertir la luz en electricidad sin mover ni una sola pieza?",
+"Hoy abrimos un panel solar por dentro.",
+"Mira el plano. El panel está hecho de muchas celdas. Si cortamos una, vemos dos capas de silicio: una capa N arriba y una capa P abajo, con contactos metálicos arriba y una placa metálica abajo.",
+"Al silicio se le agregan otros materiales. La capa N queda con electrones de sobra; la capa P queda con huecos, es decir, le faltan electrones.",
+"Donde se tocan las dos capas, algunos electrones cruzan y se forma un campo eléctrico. Ese campo funciona como una rampa que empuja a los electrones en una sola dirección.",
+"Cuando la luz del sol golpea la celda, su energía suelta electrones del silicio. El campo los empuja hacia la capa de arriba y deja los huecos abajo.",
+"Como los electrones se juntan arriba, buscan volver abajo. El único camino es salir por los contactos, recorrer el cable y pasar por lo que conectemos, como este foco. Eso es corriente eléctrica.",
+"El panel produce corriente continua. Para usarla en casa, un aparato llamado inversor la convierte en corriente alterna, la misma del enchufe.",
+"En resumen: la luz suelta electrones en el silicio, el campo de la unión los empuja hacia un lado, y salen por el cable como corriente.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo hace un panel solar para convertir la luz en electricidad sin mover ni una sola pieza? Hoy abrimos un panel solar por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. El panel está hecho de muchas celdas. Si cortamos una, vemos dos capas de silicio: una capa N arriba y una capa P abajo, con contactos metálicos arriba y una placa metálica abajo."
+},
+{
+"cue": "capas",
+"nombre": "Capas",
+"texto": "Al silicio se le agregan otros materiales. La capa N queda con electrones de sobra; la capa P queda con huecos, es decir, le faltan electrones."
+},
+{
+"cue": "union",
+"nombre": "Unión",
+"texto": "Donde se tocan las dos capas, algunos electrones cruzan y se forma un campo eléctrico. Ese campo funciona como una rampa que empuja a los electrones en una sola dirección."
+},
+{
+"cue": "foton",
+"nombre": "Fotón",
+"texto": "Cuando la luz del sol golpea la celda, su energía suelta electrones del silicio. El campo los empuja hacia la capa de arriba y deja los huecos abajo."
+},
+{
+"cue": "circuito",
+"nombre": "Circuito",
+"texto": "Como los electrones se juntan arriba, buscan volver abajo. El único camino es salir por los contactos, recorrer el cable y pasar por lo que conectemos, como este foco. Eso es corriente eléctrica."
+},
+{
+"cue": "inversor",
+"nombre": "El inversor",
+"texto": "El panel produce corriente continua. Para usarla en casa, un aparato llamado inversor la convierte en corriente alterna, la misma del enchufe."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: la luz suelta electrones en el silicio, el campo de la unión los empuja hacia un lado, y salen por el cable como corriente."
+}
+]
+},
+{
+"id": "impresora_3d",
+"n": 47,
+"titulo": "La impresora 3D",
+"cat": "Tecnología",
+"gancho": "¿Cómo hace una impresora 3D para fabricar un objeto de la nada?",
+"corto": [
+"¿Cómo hace una impresora 3D para fabricar un objeto de la nada?",
+"Empuja un hilo de plástico por una boquilla que lo derrite.",
+"Con ese plástico dibuja una capa delgadísima…",
+"…sube un poco y dibuja otra encima. Capa sobre capa, aparece el objeto.",
+"Dale like, suscríbete y comenta: ¿qué imprimirías tú?"
+],
+"largo": [
+"¿Cómo puede una máquina fabricar un objeto sólido a partir de un archivo?",
+"Hoy abrimos una impresora 3D por dentro.",
+"Mira el plano. Arriba está el carrete con un hilo de plástico llamado filamento. Lo recibe el extrusor, que termina en una boquilla caliente. Abajo está la cama, donde nace la pieza.",
+"Todo empieza en la computadora. Un programa toma el modelo 3D y lo corta en cientos de rebanadas muy delgadas. Cada rebanada se convierte en un camino que la boquilla debe seguir.",
+"Al imprimir, unos engranajes en el extrusor agarran el filamento y lo empujan hacia abajo, siempre a la velocidad justa.",
+"El filamento entra en un bloque metálico calentado a unos doscientos grados. Ahí se derrite y sale por la boquilla como un hilo de pasta de dientes, pero muy fino.",
+"Unos motores mueven la boquilla siguiendo el camino de la primera rebanada. El plástico se pega a la cama y se enfría en segundos.",
+"Al terminar, la boquilla sube una fracción de milímetro y dibuja la siguiente capa encima de la anterior. Así, cientos de capas forman el objeto completo.",
+"En resumen: el programa corta el modelo en capas, la boquilla derrite el plástico, y lo va apilando capa sobre capa hasta formar la pieza.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo puede una máquina fabricar un objeto sólido a partir de un archivo? Hoy abrimos una impresora 3D por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Arriba está el carrete con un hilo de plástico llamado filamento. Lo recibe el extrusor, que termina en una boquilla caliente. Abajo está la cama, donde nace la pieza."
+},
+{
+"cue": "archivo",
+"nombre": "Archivo",
+"texto": "Todo empieza en la computadora. Un programa toma el modelo 3D y lo corta en cientos de rebanadas muy delgadas. Cada rebanada se convierte en un camino que la boquilla debe seguir."
+},
+{
+"cue": "filamento",
+"nombre": "Filamento",
+"texto": "Al imprimir, unos engranajes en el extrusor agarran el filamento y lo empujan hacia abajo, siempre a la velocidad justa."
+},
+{
+"cue": "boquilla",
+"nombre": "Boquilla",
+"texto": "El filamento entra en un bloque metálico calentado a unos doscientos grados. Ahí se derrite y sale por la boquilla como un hilo de pasta de dientes, pero muy fino."
+},
+{
+"cue": "capa",
+"nombre": "Capa",
+"texto": "Unos motores mueven la boquilla siguiendo el camino de la primera rebanada. El plástico se pega a la cama y se enfría en segundos."
+},
+{
+"cue": "capas",
+"nombre": "Capas",
+"texto": "Al terminar, la boquilla sube una fracción de milímetro y dibuja la siguiente capa encima de la anterior. Así, cientos de capas forman el objeto completo."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el programa corta el modelo en capas, la boquilla derrite el plástico, y lo va apilando capa sobre capa hasta formar la pieza."
+}
+]
 }
 ];
