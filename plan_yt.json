@@ -730,5 +730,50 @@
   "video": "impresora_3d_s1_corto",
   "fecha": "2027-01-19",
   "hora": "21:00"
+ },
+ {
+  "video": "control_remoto_corto",
+  "fecha": "2027-01-20",
+  "hora": "13:00"
+ },
+ {
+  "video": "control_remoto_largo",
+  "fecha": "2027-01-20",
+  "hora": "19:00"
+ },
+ {
+  "video": "control_remoto_s1_corto",
+  "fecha": "2027-01-20",
+  "hora": "21:00"
+ },
+ {
+  "video": "huella_dactilar_corto",
+  "fecha": "2027-01-21",
+  "hora": "13:00"
+ },
+ {
+  "video": "huella_dactilar_largo",
+  "fecha": "2027-01-21",
+  "hora": "19:00"
+ },
+ {
+  "video": "huella_dactilar_s1_corto",
+  "fecha": "2027-01-21",
+  "hora": "21:00"
+ },
+ {
+  "video": "dron_corto",
+  "fecha": "2027-01-22",
+  "hora": "13:00"
+ },
+ {
+  "video": "dron_largo",
+  "fecha": "2027-01-22",
+  "hora": "19:00"
+ },
+ {
+  "video": "dron_s1_corto",
+  "fecha": "2027-01-22",
+  "hora": "21:00"
  }
 ]

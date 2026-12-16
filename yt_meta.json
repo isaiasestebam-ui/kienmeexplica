@@ -842,5 +842,47 @@
  "impresora_3d_largo": {
   "titulo": "Cómo funciona la impresora 3D por dentro | Animación 3D",
   "desc": "¿Cómo puede una máquina fabricar un objeto sólido a partir de un archivo?\n\nEn este video abrimos la impresora 3D por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#impresora_3d\n\nCapítulos:\n· Inicio\n· Plano\n· El archivo\n· El filamento\n· La boquilla\n· Una capa\n· Capa sobre capa\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Impresion3D"
+ },
+ "control_remoto_corto": {
+  "titulo": "¿Cómo le habla el control a tu tele sin ningún cable? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo le habla el control a tu tele sin ningún cable?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#control_remoto\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "control_remoto_largo"
+ },
+ "control_remoto_s1_corto": {
+  "titulo": "¿Tu control no funciona? Haz esta prueba con tu celular. #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Tu control no funciona? Haz esta prueba con tu celular.\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#control_remoto\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "control_remoto_largo"
+ },
+ "control_remoto_largo": {
+  "titulo": "Cómo funciona el control remoto por dentro | Animación 3D",
+  "desc": "¿Cómo puede un control cambiar el canal desde el otro lado de la sala, sin cables?\n\nEn este video abrimos el control remoto por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#control_remoto\n\nCapítulos:\n· Inicio\n· Plano\n· El botón\n· El chip\n· Luz infrarroja\n· El código\n· El televisor\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Tecnologia"
+ },
+ "huella_dactilar_corto": {
+  "titulo": "¿Cómo sabe tu celular que ese dedo es el tuyo? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo sabe tu celular que ese dedo es el tuyo?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#huella_dactilar\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "huella_dactilar_largo"
+ },
+ "huella_dactilar_s1_corto": {
+  "titulo": "¿Por qué el lector de huella falla cuando tienes el dedo mojado? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué el lector de huella falla cuando tienes el dedo mojado?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#huella_dactilar\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "huella_dactilar_largo"
+ },
+ "huella_dactilar_largo": {
+  "titulo": "Cómo funciona el lector de huella por dentro | Animación 3D",
+  "desc": "¿Cómo puede un sensor tan pequeño reconocer tu dedo entre millones?\n\nEn este video abrimos el lector de huella por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#huella_dactilar\n\nCapítulos:\n· Inicio\n· Plano\n· Crestas y valles\n· Las celdas\n· La imagen\n· Puntos únicos\n· La comparación\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Tecnologia"
+ },
+ "dron_corto": {
+  "titulo": "¿Cómo vuela un dron si no tiene alas ni timón? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo vuela un dron si no tiene alas ni timón?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#dron\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "dron_largo"
+ },
+ "dron_s1_corto": {
+  "titulo": "¿Cómo gira un dron si sus hélices no cambian de dirección? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo gira un dron si sus hélices no cambian de dirección?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#dron\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "dron_largo"
+ },
+ "dron_largo": {
+  "titulo": "Cómo funciona el dron por dentro | Animación 3D",
+  "desc": "¿Cómo hace un dron para subir, avanzar y girar si solo tiene cuatro hélices fijas?\n\nEn este video abrimos el dron por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#dron\n\nCapítulos:\n· Inicio\n· Plano\n· Las hélices\n· Giros opuestos\n· Subir\n· Avanzar\n· Girar\n· Sensores\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Drones"
  }
 }
