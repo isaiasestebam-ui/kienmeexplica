@@ -115,8 +115,8 @@ window.CALENDARIO = [
   "id": "inodoro",
   "fecha": "2026-12-16",
   "hora": "13:00",
-  "yt_corto": "",
-  "yt_largo": "",
+  "yt_corto": "ZYk8M4-GxG0",
+  "yt_largo": "dE3X6-TPimM",
   "pub_corto": "2026-12-16T13:00:00-05:00",
   "pub_largo": "2026-12-16T19:00:00-05:00"
  },
