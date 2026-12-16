@@ -425,5 +425,32 @@ window.CALENDARIO = [
   "yt_largo": "",
   "pub_corto": "2027-01-19T13:00:00-05:00",
   "pub_largo": "2027-01-19T19:00:00-05:00"
+ },
+ {
+  "id": "control_remoto",
+  "fecha": "2027-01-20",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-20T13:00:00-05:00",
+  "pub_largo": "2027-01-20T19:00:00-05:00"
+ },
+ {
+  "id": "huella_dactilar",
+  "fecha": "2027-01-21",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-21T13:00:00-05:00",
+  "pub_largo": "2027-01-21T19:00:00-05:00"
+ },
+ {
+  "id": "dron",
+  "fecha": "2027-01-22",
+  "hora": "13:00",
+  "yt_corto": "",
+  "yt_largo": "",
+  "pub_corto": "2027-01-22T13:00:00-05:00",
+  "pub_largo": "2027-01-22T19:00:00-05:00"
  }
 ];

@@ -3424,7 +3424,7 @@ window.TEMAS = [
 "id": "panel_solar",
 "n": 46,
 "titulo": "El panel solar",
-"cat": "Casa",
+"cat": "Tecnología",
 "gancho": "¿Cómo saca electricidad un panel solar de la luz, sin mover ni una pieza?",
 "corto": [
 "¿Cómo saca electricidad un panel solar de la luz, sin mover ni una pieza?",
@@ -3553,6 +3553,216 @@ window.TEMAS = [
 "cue": "resumen",
 "nombre": "Resumen",
 "texto": "En resumen: el programa corta el modelo en capas, la boquilla derrite el plástico, y lo va apilando capa sobre capa hasta formar la pieza."
+}
+]
+},
+{
+"id": "control_remoto",
+"n": 48,
+"titulo": "El control remoto",
+"cat": "Tecnología",
+"gancho": "¿Cómo le habla el control a tu tele sin ningún cable?",
+"corto": [
+"¿Cómo le habla el control a tu tele sin ningún cable?",
+"Al apretar un botón, se cierra un circuito y el chip sabe cuál fue.",
+"Entonces un foquito parpadea un código de unos y ceros…",
+"…con luz que tus ojos no ven. La tele lo lee y cambia de canal.",
+"Dale like, suscríbete y comenta: ¿cuántos controles tienes en casa?"
+],
+"largo": [
+"¿Cómo puede un control cambiar el canal desde el otro lado de la sala, sin cables?",
+"Hoy abrimos el control remoto por dentro.",
+"Mira el plano. Debajo de los botones de goma hay una placa con un chip. En la punta está un pequeño foco llamado LED infrarrojo, y atrás, las pilas. En el televisor hay un receptor que lo espera.",
+"Cada botón de goma tiene por debajo una pastilla de carbón. Al apretarlo, la pastilla toca dos pistas de la placa y cierra un circuito.",
+"El chip revisa cuál circuito se cerró y busca el código de ese botón. Subir volumen, cambiar canal o apagar: cada uno tiene su propia combinación.",
+"Para enviarlo, usa luz infrarroja. Es luz como la de un foco, pero de un color que tus ojos no pueden ver. Si miras la punta con la cámara del celular, a veces sí la verás parpadear.",
+"El LED se prende y se apaga muy rápido. Destellos largos y cortos forman unos y ceros, como un mensaje en código Morse.",
+"El receptor del televisor capta esos destellos, el chip de la tele traduce el código y hace la orden: en este caso, cambiar de canal.",
+"En resumen: el botón cierra un circuito, el chip lo convierte en un código de destellos infrarrojos, y el televisor lo lee y obedece.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo puede un control cambiar el canal desde el otro lado de la sala, sin cables? Hoy abrimos el control remoto por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Debajo de los botones de goma hay una placa con un chip. En la punta está un pequeño foco llamado LED infrarrojo, y atrás, las pilas. En el televisor hay un receptor que lo espera."
+},
+{
+"cue": "boton",
+"nombre": "Botón",
+"texto": "Cada botón de goma tiene por debajo una pastilla de carbón. Al apretarlo, la pastilla toca dos pistas de la placa y cierra un circuito."
+},
+{
+"cue": "chip",
+"nombre": "Chip",
+"texto": "El chip revisa cuál circuito se cerró y busca el código de ese botón. Subir volumen, cambiar canal o apagar: cada uno tiene su propia combinación."
+},
+{
+"cue": "infrarrojo",
+"nombre": "Infrarrojo",
+"texto": "Para enviarlo, usa luz infrarroja. Es luz como la de un foco, pero de un color que tus ojos no pueden ver. Si miras la punta con la cámara del celular, a veces sí la verás parpadear."
+},
+{
+"cue": "codigo",
+"nombre": "Código",
+"texto": "El LED se prende y se apaga muy rápido. Destellos largos y cortos forman unos y ceros, como un mensaje en código Morse."
+},
+{
+"cue": "tele",
+"nombre": "Televisor",
+"texto": "El receptor del televisor capta esos destellos, el chip de la tele traduce el código y hace la orden: en este caso, cambiar de canal."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el botón cierra un circuito, el chip lo convierte en un código de destellos infrarrojos, y el televisor lo lee y obedece."
+}
+]
+},
+{
+"id": "huella_dactilar",
+"n": 49,
+"titulo": "El lector de huella",
+"cat": "Tecnología",
+"gancho": "¿Cómo sabe tu celular que ese dedo es el tuyo?",
+"corto": [
+"¿Cómo sabe tu celular que ese dedo es el tuyo?",
+"Tu piel tiene crestas que tocan el sensor y valles que no.",
+"Miles de celdas miden eso y arman una foto de tu huella…",
+"…que se compara con la guardada. Si coincide, se abre.",
+"Dale like, suscríbete y comenta: ¿usas huella o clave?"
+],
+"largo": [
+"¿Cómo puede un sensor tan pequeño reconocer tu dedo entre millones?",
+"Hoy abrimos el lector de huella por dentro.",
+"Mira el plano. Arriba está la piel del dedo. Abajo, el sensor: una grilla de miles de celdas diminutas sobre un chip. Al lado, la imagen que se va a formar.",
+"La piel de la yema no es lisa. Tiene líneas en relieve llamadas crestas, y entre ellas, surcos llamados valles. Cuando apoyas el dedo, las crestas tocan el sensor y los valles quedan con un poquito de aire.",
+"Cada celda funciona como una pequeña placa eléctrica. Detecta qué tan cerca tiene la piel: si hay una cresta encima, la señal es fuerte; si hay un valle, es débil.",
+"Juntando la lectura de todas las celdas, el chip arma una imagen de tu huella, línea por línea, en una fracción de segundo.",
+"No guarda toda la foto. Busca puntos únicos: donde una cresta se corta o se divide en dos. Su posición forma un mapa que nadie más tiene.",
+"Ese mapa se compara con el que guardaste al registrar tu dedo. Si suficientes puntos coinciden, el teléfono se desbloquea.",
+"En resumen: el sensor mide crestas y valles, arma una imagen de la huella y compara sus puntos únicos con los guardados.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo puede un sensor tan pequeño reconocer tu dedo entre millones? Hoy abrimos el lector de huella por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Arriba está la piel del dedo. Abajo, el sensor: una grilla de miles de celdas diminutas sobre un chip. Al lado, la imagen que se va a formar."
+},
+{
+"cue": "crestas",
+"nombre": "Crestas",
+"texto": "La piel de la yema no es lisa. Tiene líneas en relieve llamadas crestas, y entre ellas, surcos llamados valles. Cuando apoyas el dedo, las crestas tocan el sensor y los valles quedan con un poquito de aire."
+},
+{
+"cue": "celdas",
+"nombre": "Celdas",
+"texto": "Cada celda funciona como una pequeña placa eléctrica. Detecta qué tan cerca tiene la piel: si hay una cresta encima, la señal es fuerte; si hay un valle, es débil."
+},
+{
+"cue": "imagen",
+"nombre": "Imagen",
+"texto": "Juntando la lectura de todas las celdas, el chip arma una imagen de tu huella, línea por línea, en una fracción de segundo."
+},
+{
+"cue": "minucias",
+"nombre": "Puntos únicos",
+"texto": "No guarda toda la foto. Busca puntos únicos: donde una cresta se corta o se divide en dos. Su posición forma un mapa que nadie más tiene."
+},
+{
+"cue": "comparar",
+"nombre": "Comparar",
+"texto": "Ese mapa se compara con el que guardaste al registrar tu dedo. Si suficientes puntos coinciden, el teléfono se desbloquea."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el sensor mide crestas y valles, arma una imagen de la huella y compara sus puntos únicos con los guardados."
+}
+]
+},
+{
+"id": "dron",
+"n": 50,
+"titulo": "El dron",
+"cat": "Tecnología",
+"gancho": "¿Cómo vuela un dron si no tiene alas ni timón?",
+"corto": [
+"¿Cómo vuela un dron si no tiene alas ni timón?",
+"Tiene cuatro hélices: dos giran a un lado y dos al otro, así no da vueltas.",
+"Para avanzar, las de atrás aceleran y el dron se inclina hacia adelante.",
+"Y unos sensores lo corrigen cientos de veces por segundo.",
+"Dale like, suscríbete y comenta: ¿alguna vez volaste uno?"
+],
+"largo": [
+"¿Cómo hace un dron para subir, avanzar y girar si solo tiene cuatro hélices fijas?",
+"Hoy abrimos el dron por dentro.",
+"Mira el plano. Cuatro brazos sostienen cuatro motores con sus hélices. En el centro van la batería, la placa que controla todo, el GPS y abajo, la cámara.",
+"Cada hélice está inclinada como un ventilador. Al girar, empuja aire hacia abajo, y ese empujón levanta al dron hacia arriba.",
+"Pero si las cuatro giraran igual, el cuerpo empezaría a dar vueltas al revés. Por eso dos giran en un sentido y dos en el otro: sus fuerzas se cancelan y el dron se queda quieto.",
+"Para subir, las cuatro hélices aceleran a la vez. Más aire hacia abajo, más fuerza hacia arriba.",
+"Para avanzar, las de atrás giran más rápido que las de adelante. El dron se inclina, y parte del empuje lo lleva hacia adelante.",
+"Para girar sobre sí mismo, acelera las dos hélices que giran en un sentido y frena las otras. El equilibrio se rompe y el cuerpo rota.",
+"Nada de esto lo haces tú a mano. Un giroscopio y otros sensores miden la inclinación cientos de veces por segundo, y la placa ajusta cada motor para mantenerlo estable.",
+"En resumen: las hélices empujan aire, sus giros opuestos se equilibran, y cambiando la velocidad de cada una el dron sube, avanza o gira.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo hace un dron para subir, avanzar y girar si solo tiene cuatro hélices fijas? Hoy abrimos el dron por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Cuatro brazos sostienen cuatro motores con sus hélices. En el centro van la batería, la placa que controla todo, el GPS y abajo, la cámara."
+},
+{
+"cue": "helices",
+"nombre": "Hélices",
+"texto": "Cada hélice está inclinada como un ventilador. Al girar, empuja aire hacia abajo, y ese empujón levanta al dron hacia arriba."
+},
+{
+"cue": "sentidos",
+"nombre": "Sentidos",
+"texto": "Pero si las cuatro giraran igual, el cuerpo empezaría a dar vueltas al revés. Por eso dos giran en un sentido y dos en el otro: sus fuerzas se cancelan y el dron se queda quieto."
+},
+{
+"cue": "subir",
+"nombre": "Subir",
+"texto": "Para subir, las cuatro hélices aceleran a la vez. Más aire hacia abajo, más fuerza hacia arriba."
+},
+{
+"cue": "avanzar",
+"nombre": "Avanzar",
+"texto": "Para avanzar, las de atrás giran más rápido que las de adelante. El dron se inclina, y parte del empuje lo lleva hacia adelante."
+},
+{
+"cue": "girar",
+"nombre": "Girar",
+"texto": "Para girar sobre sí mismo, acelera las dos hélices que giran en un sentido y frena las otras. El equilibrio se rompe y el cuerpo rota."
+},
+{
+"cue": "sensores",
+"nombre": "Sensores",
+"texto": "Nada de esto lo haces tú a mano. Un giroscopio y otros sensores miden la inclinación cientos de veces por segundo, y la placa ajusta cada motor para mantenerlo estable."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: las hélices empujan aire, sus giros opuestos se equilibran, y cambiando la velocidad de cada una el dron sube, avanza o gira."
 }
 ]
 }
