@@ -206,17 +206,20 @@
  {
   "video": "inodoro_corto",
   "fecha": "2026-12-16",
-  "hora": "13:00"
+  "hora": "13:00",
+  "ya": true
  },
  {
   "video": "inodoro_largo",
   "fecha": "2026-12-16",
-  "hora": "19:00"
+  "hora": "19:00",
+  "ya": true
  },
  {
   "video": "inodoro_s1_corto",
   "fecha": "2026-12-16",
-  "hora": "21:00"
+  "hora": "21:00",
+  "ya": true
  },
  {
   "video": "olla_presion_corto",
