@@ -775,5 +775,50 @@
   "video": "dron_s1_corto",
   "fecha": "2027-01-22",
   "hora": "21:00"
+ },
+ {
+  "video": "represa_corto",
+  "fecha": "2027-01-23",
+  "hora": "13:00"
+ },
+ {
+  "video": "represa_largo",
+  "fecha": "2027-01-23",
+  "hora": "19:00"
+ },
+ {
+  "video": "represa_s1_corto",
+  "fecha": "2027-01-23",
+  "hora": "21:00"
+ },
+ {
+  "video": "tunel_corto",
+  "fecha": "2027-01-24",
+  "hora": "13:00"
+ },
+ {
+  "video": "tunel_largo",
+  "fecha": "2027-01-24",
+  "hora": "19:00"
+ },
+ {
+  "video": "tunel_s1_corto",
+  "fecha": "2027-01-24",
+  "hora": "21:00"
+ },
+ {
+  "video": "grua_torre_corto",
+  "fecha": "2027-01-25",
+  "hora": "13:00"
+ },
+ {
+  "video": "grua_torre_largo",
+  "fecha": "2027-01-25",
+  "hora": "19:00"
+ },
+ {
+  "video": "grua_torre_s1_corto",
+  "fecha": "2027-01-25",
+  "hora": "21:00"
  }
 ]

@@ -884,5 +884,47 @@
  "dron_largo": {
   "titulo": "Cómo funciona el dron por dentro | Animación 3D",
   "desc": "¿Cómo hace un dron para subir, avanzar y girar si solo tiene cuatro hélices fijas?\n\nEn este video abrimos el dron por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#dron\n\nCapítulos:\n· Inicio\n· Plano\n· Las hélices\n· Giros opuestos\n· Subir\n· Avanzar\n· Girar\n· Sensores\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Drones"
+ },
+ "represa_corto": {
+  "titulo": "¿Cómo sale electricidad de un lago quieto? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo sale electricidad de un lago quieto?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#represa\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "represa_largo"
+ },
+ "represa_s1_corto": {
+  "titulo": "¿Por qué las represas son más gruesas abajo que arriba? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué las represas son más gruesas abajo que arriba?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#represa\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "represa_largo"
+ },
+ "represa_largo": {
+  "titulo": "Cómo funciona una represa hidroeléctrica por dentro | Animación 3D",
+  "desc": "¿Cómo puede un lago quieto darle luz a una ciudad entera?\n\nEn este video abrimos una represa hidroeléctrica por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#represa\n\nCapítulos:\n· Inicio\n· Plano\n· La presión\n· La toma\n· La tubería forzada\n· La turbina\n· El generador\n· Las líneas\n· El aliviadero\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "tunel_corto": {
+  "titulo": "¿Cómo se excava un túnel bajo una ciudad sin derrumbarla? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo se excava un túnel bajo una ciudad sin derrumbarla?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#tunel\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "tunel_largo"
+ },
+ "tunel_s1_corto": {
+  "titulo": "¿Cómo avanza una tuneladora si no tiene ruedas? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo avanza una tuneladora si no tiene ruedas?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#tunel\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "tunel_largo"
+ },
+ "tunel_largo": {
+  "titulo": "Cómo se excava un túnel: la tuneladora por dentro | Animación 3D",
+  "desc": "¿Cómo se excava un túnel de kilómetros bajo una ciudad, sin que nada se derrumbe arriba?\n\nEn este video abrimos una tuneladora por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#tunel\n\nCapítulos:\n· Inicio\n· Plano\n· La cabeza de corte\n· La rezaga\n· El empuje\n· El anillo\n· El avance\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
+ },
+ "grua_torre_corto": {
+  "titulo": "¿Por qué una grúa tan alta y tan flaca no se cae al levantar toneladas? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Por qué una grúa tan alta y tan flaca no se cae al levantar toneladas?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#grua_torre\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "grua_torre_largo"
+ },
+ "grua_torre_s1_corto": {
+  "titulo": "¿Cómo hace una grúa torre para crecer junto con el edificio? #shorts",
+  "desc": "▶ Video completo en YouTube: {{LARGO}}\n\n¿Cómo hace una grúa torre para crecer junto con el edificio?\n\n▶ Simulador 3D y plano: https://isaiasestebam-ui.github.io/kienmeexplica/#grua_torre\n\nSuscríbete a @KienMeExplica: videos nuevos todos los días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts",
+  "largo": "grua_torre_largo"
+ },
+ "grua_torre_largo": {
+  "titulo": "Cómo funciona la grúa torre por dentro | Animación 3D",
+  "desc": "¿Cómo hace una grúa tan alta y delgada para levantar toneladas sin caerse?\n\nEn este video abrimos la grúa torre por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: https://isaiasestebam-ui.github.io/kienmeexplica/#grua_torre\n\nCapítulos:\n· Inicio\n· Plano\n· La base\n· El mástil\n· El contrapeso\n· El carro\n· El gancho\n· El giro\n· Resumen\n\nSi te sirvió, dale like, suscríbete a @KienMeExplica y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria"
  }
 }
