@@ -3765,5 +3765,227 @@ window.TEMAS = [
 "texto": "En resumen: las hélices empujan aire, sus giros opuestos se equilibran, y cambiando la velocidad de cada una el dron sube, avanza o gira."
 }
 ]
+},
+{
+"id": "represa",
+"n": 51,
+"titulo": "La represa hidroeléctrica",
+"cat": "Construcción",
+"gancho": "¿Cómo sale electricidad de un lago quieto?",
+"corto": [
+"¿Cómo sale electricidad de un lago quieto?",
+"El agua cae por un tubo dentro de la presa y gana velocidad…",
+"…empuja una turbina que hace girar unos imanes…",
+"…y los imanes girando crean electricidad para tu ciudad.",
+"Dale like, suscríbete y comenta: ¿conoces alguna represa en tu país?"
+],
+"largo": [
+"¿Cómo puede un lago quieto darle luz a una ciudad entera?",
+"Hoy abrimos una represa hidroeléctrica por dentro.",
+"Mira el plano. La presa es un muro de concreto que retiene el agua del río y forma un embalse. Por dentro pasa una tubería forzada que baja hasta la casa de máquinas, donde están la turbina y el generador. Al final salen las líneas eléctricas.",
+"Fíjate en la forma del muro: es más grueso abajo. Mientras más profunda está el agua, más fuerte empuja. Por eso la base debe resistir mucho más que la parte de arriba.",
+"Cuando se necesita energía, se abre la compuerta de la toma y el agua entra a la tubería.",
+"La tubería baja con fuerte pendiente. El agua cae decenas de metros y llega abajo a gran velocidad y con mucha presión.",
+"Ese chorro golpea los álabes de la turbina, una rueda gigante que empieza a girar.",
+"La turbina está unida por un eje al generador. Arriba, unos imanes giran dentro de bobinas de cobre, y ese movimiento crea corriente eléctrica.",
+"Un transformador eleva el voltaje para que la energía viaje lejos sin perderse, y las torres la llevan hasta las ciudades.",
+"Y si llueve mucho y el embalse se llena demasiado, el agua extra sale por el aliviadero, por encima del muro, para que la presa no corra peligro.",
+"En resumen: el agua del embalse cae por la tubería, mueve la turbina, el generador la convierte en electricidad y las líneas la llevan a la ciudad.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo puede un lago quieto darle luz a una ciudad entera? Hoy abrimos una represa hidroeléctrica por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. La presa es un muro de concreto que retiene el agua del río y forma un embalse. Por dentro pasa una tubería forzada que baja hasta la casa de máquinas, donde están la turbina y el generador. Al final salen las líneas eléctricas."
+},
+{
+"cue": "presion",
+"nombre": "Gas a presión",
+"texto": "Fíjate en la forma del muro: es más grueso abajo. Mientras más profunda está el agua, más fuerte empuja. Por eso la base debe resistir mucho más que la parte de arriba."
+},
+{
+"cue": "toma",
+"nombre": "Toma",
+"texto": "Cuando se necesita energía, se abre la compuerta de la toma y el agua entra a la tubería."
+},
+{
+"cue": "tuberia",
+"nombre": "Tubería",
+"texto": "La tubería baja con fuerte pendiente. El agua cae decenas de metros y llega abajo a gran velocidad y con mucha presión."
+},
+{
+"cue": "turbina",
+"nombre": "Turbina",
+"texto": "Ese chorro golpea los álabes de la turbina, una rueda gigante que empieza a girar."
+},
+{
+"cue": "generador",
+"nombre": "Generador",
+"texto": "La turbina está unida por un eje al generador. Arriba, unos imanes giran dentro de bobinas de cobre, y ese movimiento crea corriente eléctrica."
+},
+{
+"cue": "lineas",
+"nombre": "Líneas",
+"texto": "Un transformador eleva el voltaje para que la energía viaje lejos sin perderse, y las torres la llevan hasta las ciudades."
+},
+{
+"cue": "aliviadero",
+"nombre": "Aliviadero",
+"texto": "Y si llueve mucho y el embalse se llena demasiado, el agua extra sale por el aliviadero, por encima del muro, para que la presa no corra peligro."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: el agua del embalse cae por la tubería, mueve la turbina, el generador la convierte en electricidad y las líneas la llevan a la ciudad."
+}
+]
+},
+{
+"id": "tunel",
+"n": 52,
+"titulo": "La tuneladora",
+"cat": "Construcción",
+"gancho": "¿Cómo se excava un túnel bajo una ciudad sin derrumbarla?",
+"corto": [
+"¿Cómo se excava un túnel bajo una ciudad sin derrumbarla?",
+"Una máquina gigante gira una rueda con discos que trituran la roca.",
+"Se empuja contra el túnel ya terminado para avanzar…",
+"…y detrás va armando anillos de concreto que sostienen todo.",
+"Dale like, suscríbete y comenta: ¿qué túnel conoces?"
+],
+"largo": [
+"¿Cómo se excava un túnel de kilómetros bajo una ciudad, sin que nada se derrumbe arriba?",
+"Hoy abrimos una tuneladora por dentro.",
+"Mira el plano. Adelante está la cabeza de corte. Detrás, un escudo de acero que protege a la máquina. Más atrás, los cilindros de empuje, la cinta que saca la rezaga y los anillos de concreto que forman el túnel.",
+"La cabeza de corte gira lentamente mientras la máquina la aprieta contra la roca. Sus discos de acero ruedan sobre la roca y la parten en pedazos.",
+"Los escombros, llamados rezaga, entran por aberturas de la cabeza y una cinta transportadora los lleva hacia atrás, hasta los vagones que los sacan del túnel.",
+"Para avanzar, la máquina no tiene ruedas. Unos cilindros hidráulicos se apoyan en el último anillo ya colocado y empujan toda la máquina hacia adelante.",
+"Cuando avanza lo suficiente, un brazo llamado erector toma piezas curvas de concreto, las dovelas, y las coloca una por una hasta cerrar un anillo nuevo.",
+"Y el ciclo se repite: cortar, empujar, armar un anillo. Así avanza varios metros por día, dejando el túnel ya revestido detrás.",
+"En resumen: la cabeza tritura la roca, la cinta saca los escombros, los cilindros empujan contra el túnel ya hecho y el erector lo reviste con anillos de concreto.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo se excava un túnel de kilómetros bajo una ciudad, sin que nada se derrumbe arriba? Hoy abrimos una tuneladora por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Adelante está la cabeza de corte. Detrás, un escudo de acero que protege a la máquina. Más atrás, los cilindros de empuje, la cinta que saca la rezaga y los anillos de concreto que forman el túnel."
+},
+{
+"cue": "corte",
+"nombre": "Corte",
+"texto": "La cabeza de corte gira lentamente mientras la máquina la aprieta contra la roca. Sus discos de acero ruedan sobre la roca y la parten en pedazos."
+},
+{
+"cue": "rezaga",
+"nombre": "Rezaga",
+"texto": "Los escombros, llamados rezaga, entran por aberturas de la cabeza y una cinta transportadora los lleva hacia atrás, hasta los vagones que los sacan del túnel."
+},
+{
+"cue": "empuje",
+"nombre": "El empuje",
+"texto": "Para avanzar, la máquina no tiene ruedas. Unos cilindros hidráulicos se apoyan en el último anillo ya colocado y empujan toda la máquina hacia adelante."
+},
+{
+"cue": "anillo",
+"nombre": "Anillo",
+"texto": "Cuando avanza lo suficiente, un brazo llamado erector toma piezas curvas de concreto, las dovelas, y las coloca una por una hasta cerrar un anillo nuevo."
+},
+{
+"cue": "avance",
+"nombre": "Avance",
+"texto": "Y el ciclo se repite: cortar, empujar, armar un anillo. Así avanza varios metros por día, dejando el túnel ya revestido detrás."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: la cabeza tritura la roca, la cinta saca los escombros, los cilindros empujan contra el túnel ya hecho y el erector lo reviste con anillos de concreto."
+}
+]
+},
+{
+"id": "grua_torre",
+"n": 53,
+"titulo": "La grúa torre",
+"cat": "Construcción",
+"gancho": "¿Por qué una grúa tan alta y tan flaca no se cae al levantar toneladas?",
+"corto": [
+"¿Por qué una grúa tan alta y tan flaca no se cae al levantar toneladas?",
+"Del otro lado tiene bloques de concreto que hacen de contrapeso, como una balanza.",
+"Por eso, mientras más lejos lleva la carga, menos peso puede levantar.",
+"Y abajo está anclada a una enorme base de concreto.",
+"Dale like, suscríbete y comenta: ¿cuántas grúas ves en tu ciudad?"
+],
+"largo": [
+"¿Cómo hace una grúa tan alta y delgada para levantar toneladas sin caerse?",
+"Hoy abrimos la grúa torre por dentro.",
+"Mira el plano. Abajo, una base de concreto. Encima, el mástil, hecho de tramos de acero. Arriba gira la parte superior: la cabina, la pluma larga con el carro y el gancho, y la contrapluma con los contrapesos.",
+"Todo empieza bajo tierra. La grúa se ancla con pernos a una zapata de concreto de muchas toneladas, que impide que se vuelque.",
+"El mástil se arma por tramos iguales, como bloques. Cuando el edificio crece, la grúa sube y se le agregan tramos nuevos para que crezca con él.",
+"Arriba funciona como una balanza. La carga tira de un lado y los bloques de concreto de la contrapluma tiran del otro, así el mástil no se dobla.",
+"El carro corre a lo largo de la pluma. Mientras más lejos lleva la carga, más fuerza hace sobre el mástil. Por eso cada grúa tiene una tabla: cerca puede levantar mucho; en la punta, bastante menos.",
+"Un motor llamado cabrestante enrolla el cable, y el gancho sube o baja la carga.",
+"Y toda la parte de arriba gira sobre una corona dentada, para dejar la carga en cualquier punto de la obra.",
+"En resumen: una base firme la sostiene, el contrapeso la equilibra, y el carro, el gancho y el giro llevan la carga donde se necesita.",
+"Si te sirvió, dale like, suscríbete y comenta qué abrimos en el próximo video."
+],
+"pasos": [
+{
+"cue": "intro",
+"nombre": "Inicio",
+"texto": "¿Cómo hace una grúa tan alta y delgada para levantar toneladas sin caerse? Hoy abrimos la grúa torre por dentro."
+},
+{
+"cue": "plano",
+"nombre": "Plano",
+"texto": "Mira el plano. Abajo, una base de concreto. Encima, el mástil, hecho de tramos de acero. Arriba gira la parte superior: la cabina, la pluma larga con el carro y el gancho, y la contrapluma con los contrapesos."
+},
+{
+"cue": "base",
+"nombre": "Base",
+"texto": "Todo empieza bajo tierra. La grúa se ancla con pernos a una zapata de concreto de muchas toneladas, que impide que se vuelque."
+},
+{
+"cue": "mastil",
+"nombre": "Mástil",
+"texto": "El mástil se arma por tramos iguales, como bloques. Cuando el edificio crece, la grúa sube y se le agregan tramos nuevos para que crezca con él."
+},
+{
+"cue": "contrapeso",
+"nombre": "Contrapeso",
+"texto": "Arriba funciona como una balanza. La carga tira de un lado y los bloques de concreto de la contrapluma tiran del otro, así el mástil no se dobla."
+},
+{
+"cue": "carro",
+"nombre": "Carro",
+"texto": "El carro corre a lo largo de la pluma. Mientras más lejos lleva la carga, más fuerza hace sobre el mástil. Por eso cada grúa tiene una tabla: cerca puede levantar mucho; en la punta, bastante menos."
+},
+{
+"cue": "gancho",
+"nombre": "Gancho",
+"texto": "Un motor llamado cabrestante enrolla el cable, y el gancho sube o baja la carga."
+},
+{
+"cue": "giro",
+"nombre": "Giro",
+"texto": "Y toda la parte de arriba gira sobre una corona dentada, para dejar la carga en cualquier punto de la obra."
+},
+{
+"cue": "resumen",
+"nombre": "Resumen",
+"texto": "En resumen: una base firme la sostiene, el contrapeso la equilibra, y el carro, el gancho y el giro llevan la carga donde se necesita."
+}
+]
 }
 ];
