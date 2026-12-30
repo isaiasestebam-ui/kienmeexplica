@@ -17,7 +17,7 @@ Web del canal **¿Kien me explica?**: 20 temas, cada uno con un Reel corto (vert
    videos/*.mp4        ← copias comprimidas para la web
    ```
 3. En el repositorio: **Settings → Pages → Build and deployment → Deploy from a branch**, rama `main`, carpeta `/ (root)`.
-4. La web se ve en `https://kienmeexplica.pages.dev/` (Cloudflare Pages, proyecto `kienmeexplica`), que toma los archivos de este repositorio: un cambio en `main` aparece allí en unos 10 minutos. La dirección de GitHub Pages solo reenvía a la nueva; no la desactives, porque la nueva lee de ahí.
+4. La web se ve en `https://kienmeexplica.pages.dev/` (Cloudflare Pages, proyecto `kienmeexplica`), con sus propios archivos subidos a Cloudflare. No depende de este repositorio: un cambio aquí no aparece solo en la web.
 
 No subas la carpeta `video/salida/`: son los videos en calidad completa (para YouTube y Reels). GitHub Pages admite como máximo 1 GB por sitio; las copias de `videos/` ocupan mucho menos.
 
