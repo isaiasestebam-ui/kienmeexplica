@@ -68,17 +68,17 @@ button.acc{background:var(--acc);color:#1a1a1a;border-color:var(--acc)}
   function textos(t, c) {
     const url = web() + '#' + t.id, h = $('#handle').value.trim() || '@KienMeExplica';
     const corto = {
-      titulo: `${t.corto[0].replace(/\s*$/, '')} #shorts`,
+      titulo: `${t.gancho.replace(/\s*$/, '')} #shorts`,
       desc: `${t.gancho}\n\n▶ Explicación completa, simulador 3D y plano: ${url}\n${c.yt_largo ? '▶ Versión detallada: https://youtu.be/' + c.yt_largo + '\n' : ''}\nSuscríbete a ${h}: un tema nuevo cada 2 días.\n\n#KienMeExplica #ComoFunciona #Ciencia #Shorts`,
     };
     const largo = {
       titulo: `Cómo funciona ${t.titulo.charAt(0).toLowerCase() + t.titulo.slice(1)} por dentro | Animación 3D`,
-      desc: `${t.gancho}\n\nEn este video abrimos ${t.titulo.charAt(0).toLowerCase() + t.titulo.slice(1)} por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo, plano y guion: ${url}\n${c.yt_corto ? '▶ Versión corta: https://youtube.com/shorts/' + c.yt_corto + '\n' : ''}\nCapítulos:\n${t.pasos.map(p => '· ' + p.nombre).join('\n')}\n\nSi te sirvió, dale like, suscríbete a ${h} y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria`,
+      desc: `${t.gancho}\n\nEn este video abrimos ${t.titulo.charAt(0).toLowerCase() + t.titulo.slice(1)} por dentro con animación 3D, plano y explicación paso a paso.\n\n▶ Simulador 3D interactivo y plano: ${url}\n${c.yt_corto ? '▶ Versión corta: https://youtube.com/shorts/' + c.yt_corto + '\n' : ''}\nCapítulos:\n${t.pasos.map(p => '· ' + p.nombre).join('\n')}\n\nSi te sirvió, dale like, suscríbete a ${h} y comenta qué quieres que abramos.\n\n#KienMeExplica #ComoFunciona #Ingenieria`,
     };
     return { corto, largo };
   }
   function pintar() {
-    $('#descCanal').textContent = `¿Cómo funcionan las cosas por dentro? En ¿Kien me explica? abrimos aparatos, edificios y máquinas con animaciones 3D y lo explicamos en simple, en español.\n\nCada tema tiene un Short de menos de un minuto y una versión detallada. Un tema nuevo cada 2 días.\n\nSimuladores 3D, planos y guiones de cada video: ${web()}\n\nIdeas para el próximo video: déjalas en los comentarios.`;
+    $('#descCanal').textContent = `¿Cómo funcionan las cosas por dentro? En ¿Kien me explica? abrimos aparatos, edificios y máquinas con animaciones 3D y lo explicamos en simple, en español.\n\nCada tema tiene un Short de menos de un minuto y una versión detallada. Un tema nuevo cada 2 días.\n\nSimuladores 3D y planos de cada video: ${web()}\n\nIdeas para el próximo video: déjalas en los comentarios.`;
     $('#lista').innerHTML = T.map(t => {
       const c = porId[t.id], x = textos(t, c);
       const bloque = (tipo, v, et) => `<div class="vid"><b>${et}</b>

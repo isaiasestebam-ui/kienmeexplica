@@ -1,6 +1,6 @@
 # ¿Kien me explica? · Cómo funcionan las cosas
 
-Web del canal **¿Kien me explica?**: 20 temas, cada uno con un Reel corto (vertical), una versión detallada (horizontal), un simulador 3D con vista de plano y los guiones.
+Web del canal **¿Kien me explica?**: 20 temas, cada uno con un Reel corto (vertical), una versión detallada (horizontal), y un simulador 3D con vista de plano. Los guiones no se publican.
 
 ## Publicar en GitHub Pages
 

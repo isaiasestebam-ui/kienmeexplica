@@ -48,7 +48,7 @@ small{color:var(--mute)}
   <h2>Qué mirar (en este orden)</h2>
   <ol>
     <li><b>Atrasados = 0.</b> Un tema atrasado ya pasó su fecha pero no está en YouTube: la web lo mantiene bloqueado hasta que se suba.</li>
-    <li><b>Archivos con ✗ = 0.</b> Cada tema debe tener escena 3D, Short y video en la web, y guion.</li>
+    <li><b>Archivos con ✗ = 0.</b> Cada tema debe tener escena 3D, Short y video en la web, y explicación.</li>
     <li><b>El próximo estreno tiene sus dos piezas en YouTube</b> (columnas Short y Video con fecha), al menos un día antes.</li>
     <li><b>«En la web» coincide con lo publicado en YouTube Studio.</b> Si un video está en YouTube pero aquí no, falta su enlace en el calendario.</li>
     <li>Abre el último tema activo en la web y comprueba que el video de YouTube se reproduce.</li>
@@ -57,7 +57,7 @@ small{color:var(--mute)}
 
 <div class="filtros" id="filtros"></div>
 <div class="tabla"><table>
-  <thead><tr><th>#</th><th>Tema</th><th>Escena</th><th>Short web</th><th>Video web</th><th>Guion</th><th>Short en YouTube</th><th>Video en YouTube</th><th>Estado</th></tr></thead>
+  <thead><tr><th>#</th><th>Tema</th><th>Escena</th><th>Short web</th><th>Video web</th><th>Explicación</th><th>Short en YouTube</th><th>Video en YouTube</th><th>Estado</th></tr></thead>
   <tbody id="filas"></tbody>
 </table></div>
 <p><small>El estado sale de js/datos.js y js/calendario.js. Los archivos se comprueban en el propio sitio.</small></p>
@@ -84,7 +84,7 @@ small{color:var(--mute)}
     else if (s.id || v.id) estado = 'prog';
     else if (fecha && fecha <= ahora) estado = 'atr';
     else estado = 'sin';
-    return { t, c, s, v, fecha, estado, arch: { escena: null, corto: null, largo: null }, guion: !!(t.corto && t.corto.length && t.largo && t.largo.length && t.pasos && t.pasos.length) };
+    return { t, c, s, v, fecha, estado, arch: { escena: null, corto: null, largo: null }, guion: !!(t.pasos && t.pasos.length) };
   });
   const NOM = { web: 'En la web', prog: 'Programado', sin: 'Por subir a YouTube', atr: 'Atrasado' };
   let filtro = 'Todos';
@@ -97,7 +97,7 @@ small{color:var(--mute)}
     const prox = filas.filter(r => r.estado !== 'web' && r.fecha).sort((a, b) => a.fecha - b.fecha)[0];
     $('#kpis').innerHTML = [
       [T.length, 'temas creados'], [n('web'), 'en la web (publicados)'], [n('prog'), 'programados en YouTube'],
-      [n('sin'), 'por subir a YouTube'], [n('atr'), 'atrasados', n('atr') ? 'no' : 'si'], [fal, 'con archivos o guion faltante', fal ? 'no' : 'si'],
+      [n('sin'), 'por subir a YouTube'], [n('atr'), 'atrasados', n('atr') ? 'no' : 'si'], [fal, 'con archivos o explicación faltante', fal ? 'no' : 'si'],
       [prox ? esc(prox.t.titulo) : '—', prox ? 'próximo estreno: ' + esc(f(prox.fecha)) : 'sin estrenos pendientes']
     ].map(([b, s, cl]) => `<div class="kpi"><b class="${cl || ''}" style="${typeof b === 'string' && b.length > 6 ? 'font-size:17px' : ''}">${b}</b><span>${s}</span></div>`).join('');
     $('#filtros').innerHTML = FILTROS.map(x => `<button aria-pressed="${x === filtro}" data-f="${x}">${x}</button>`).join('');

@@ -19,7 +19,7 @@
 :root{color-scheme:dark;--bg:#151a22;--bg2:#1d2430;--plano:#0f3a66;--ink:#eef2f7;--mute:#9aa7b8;--acc:#ffd23f;--rojo:#e0453c;--linea:#2c3646}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Fira Sans",system-ui,sans-serif;overflow-x:clip;-webkit-user-select:none;user-select:none}
 a{color:var(--acc)}
 button{font:inherit;cursor:pointer}
 .band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
@@ -109,9 +109,6 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--linea)}
   <div class="pasos" id="pasos"></div>
   <div class="sim"><iframe id="simTema" title="Simulador 3D"></iframe><span class="pista">Arrastra para girar · toca un paso</span></div>
   <p class="subt" id="subt"></p>
-  <h3 class="sec">Guiones</h3>
-  <details><summary>Reel corto</summary><ol id="gCorto"></ol><button class="btn" data-copiar="gCorto">Copiar guion</button></details>
-  <details><summary>Versión detallada</summary><ol id="gLargo"></ol><button class="btn" data-copiar="gLargo">Copiar guion</button></details>
 </main>
 
 <footer class="band">
@@ -119,7 +116,7 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--linea)}
   <p>Las cifras son de divulgación y están redondeadas. La voz del simulador usa la voz de tu navegador.</p>
 </footer>
 
-<script src="js/datos.js"></script>
+<script src="js/datos.js?v=2"></script>
 <script src="js/calendario.js"></script>
 <script>
 {
@@ -162,6 +159,7 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--linea)}
 
   // ---------- vista de tema ----------
   let actual = null;
+  const frase = p => new TextDecoder().decode(Uint8Array.from(atob([...p.v].reverse().join('')), c => c.charCodeAt(0)));
   const sim = () => $('#simTema').contentWindow;
   function irPaso(cue) {
     try { sim().postMessage({ irA: cue }, '*'); } catch (e) {}
@@ -182,36 +180,31 @@ footer{color:var(--mute);font-size:14px;border-top:1px solid var(--linea)}
     $('#vidCorto').innerHTML = video(t.id, 'corto'); $('#vidLargo').innerHTML = video(t.id, 'largo');
     $('#pasos').innerHTML = t.pasos.map(p => `<button class="paso" data-cue="${esc(p.cue)}">${esc(p.nombre)}</button>`).join('');
     $('#simTema').src = `video/escena.html?escena=${encodeURIComponent(t.id)}&interactivo=1&cue=intro`;
-    $('#subt').textContent = t.pasos[0] ? t.pasos[0].texto : '';
-    $('#gCorto').innerHTML = t.corto.map(x => `<li>${esc(x)}</li>`).join('');
-    $('#gLargo').innerHTML = t.largo.map(x => `<li>${esc(x)}</li>`).join('');
+    $('#subt').textContent = '';
     document.title = `${t.titulo} · ¿Kien me explica?`;
   }
   $('#pasos').addEventListener('click', ev => {
     const b = ev.target.closest('.paso'); if (!b || !actual) return;
     parar(); irPaso(b.dataset.cue);
-    const p = actual.pasos.find(x => x.cue === b.dataset.cue); $('#subt').textContent = p ? p.texto : '';
   });
-  $('#btnPlano').addEventListener('click', () => { if (!actual) return; parar(); irPaso('plano'); const p = actual.pasos.find(x => x.cue === 'plano'); $('#subt').textContent = p ? p.texto : 'Vista de plano'; });
+  $('#btnPlano').addEventListener('click', () => { if (!actual) return; parar(); irPaso('plano'); });
   $('#btnVoz').addEventListener('click', () => {
     if (!actual) return;
-    if (!voz) { $('#subt').textContent = 'Tu navegador no tiene voz. Lee el guion abajo.'; return; }
+    if (!voz) { $('#subt').textContent = 'Tu navegador no tiene voz. Mira la explicación en el video.'; return; }
     if (hablando) { parar(); return; }
     hablando = true; $('#btnVoz').textContent = '■ Detener';
-    const pasos = actual.pasos.concat([{ cue: 'cierre', texto: 'Si te sirvió, dale like, suscríbete y comenta qué quieres que abramos en el próximo video.' }]);
+    const pasos = actual.pasos.map(p => ({ cue: p.cue, texto: frase(p) })).concat([{ cue: 'cierre', texto: 'Si te sirvió, dale like, suscríbete y comenta qué quieres que abramos en el próximo video.' }]);
     pasos.forEach((p, i) => {
       const u = new SpeechSynthesisUtterance(p.texto);
       u.lang = vozES ? vozES.lang : 'es-PE'; if (vozES) u.voice = vozES; u.rate = 1.02; u.pitch = 1.05;
-      u.onstart = () => { irPaso(p.cue); $('#subt').textContent = p.texto; };
+      u.onstart = () => { irPaso(p.cue); };
       if (i === pasos.length - 1) u.onend = () => parar();
       voz.speak(u);
     });
   });
-  document.querySelectorAll('[data-copiar]').forEach(b => b.addEventListener('click', async () => {
-    const txt = [...document.querySelectorAll('#' + b.dataset.copiar + ' li')].map(li => li.textContent).join('\n');
-    try { await navigator.clipboard.writeText(txt); b.textContent = 'Copiado'; } catch (e) { b.textContent = 'No se pudo copiar'; }
-    setTimeout(() => b.textContent = 'Copiar guion', 1600);
-  }));
+  // los textos no se seleccionan ni se copian; los enlaces conservan su menú
+  ['copy', 'cut', 'selectstart', 'dragstart'].forEach(n => document.addEventListener(n, ev => ev.preventDefault()));
+  document.addEventListener('contextmenu', ev => { if (!ev.target.closest('a')) ev.preventDefault(); });
 
   // ---------- rutas por #id ----------
   function ruta() {
