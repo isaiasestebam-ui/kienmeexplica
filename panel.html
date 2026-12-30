@@ -36,8 +36,8 @@ button.acc{background:var(--acc);color:#1a1a1a;border-color:var(--acc)}
   <p class="nota">Textos listos para YouTube y el archivo de calendario de la web. Este panel no se publica en ningún lado: es solo para ti.</p>
 
   <h2>1. Tus datos</h2>
-  <label for="usuario">Usuario de GitHub (la web queda en usuario.github.io/kienmeexplica)</label>
-  <input id="usuario" value="isaiasestebam-ui" placeholder="tuusuario" autocomplete="off">
+  <p class="nota">Web: https://kienmeexplica.pages.dev/</p>
+  <input type="hidden" id="usuario" value="">
   <label for="handle">@ del canal de YouTube</label>
   <input id="handle" value="@KienMeExplica" autocomplete="off">
 
@@ -62,7 +62,7 @@ button.acc{background:var(--acc);color:#1a1a1a;border-color:var(--acc)}
   const porId = Object.fromEntries(CAL.map(c => [c.id, c]));
   const guardar = () => { try { localStorage.setItem('pd-panel', JSON.stringify({ u: $('#usuario').value, h: $('#handle').value, ids: CAL.map(c => [c.id, c.yt_corto, c.yt_largo]) })); } catch (e) {} };
   try { const g = JSON.parse(localStorage.getItem('pd-panel') || 'null'); if (g) { $('#usuario').value = g.u || ''; $('#handle').value = g.h || '@KienMeExplica'; (g.ids || []).forEach(([id, a, b]) => { if (porId[id]) { porId[id].yt_corto = a || porId[id].yt_corto; porId[id].yt_largo = b || porId[id].yt_largo; } }); } } catch (e) {}
-  const web = () => `https://${($('#usuario').value || 'tuusuario').trim()}.github.io/kienmeexplica/`;
+  const web = () => 'https://kienmeexplica.pages.dev/';
   const fechaTxt = c => new Date(`${c.fecha}T${c.hora}:00-05:00`).toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Lima' }) + ', ' + c.hora + ' (Lima)';
   const TAGS = 'cómo funciona, quién me explica, kien me explica, por dentro, animación 3D, ciencia, ingeniería, tecnología, explicación sencilla, curiosidades, Perú, educación';
   function textos(t, c) {
